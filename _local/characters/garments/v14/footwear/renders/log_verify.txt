@@ -1,0 +1,118 @@
+FBX version: 7400
+VERIFY {
+ "fbx": "garments/v14/footwear/export/MariaElder_Footwear_v14.fbx",
+ "fbx_size_mb": 1.14,
+ "objects": [
+  [
+   "Footwear",
+   "MESH",
+   [
+    1.0,
+    1.0,
+    1.0
+   ]
+  ],
+  [
+   "root",
+   "ARMATURE",
+   [
+    0.01,
+    0.01,
+    0.01
+   ]
+  ]
+ ],
+ "armature": "root",
+ "bones": 341,
+ "meshes": [
+  {
+   "name": "Footwear",
+   "parent": "root",
+   "modifiers": [
+    [
+     "ARMATURE",
+     "root"
+    ]
+   ],
+   "slots": [
+    "M_slipper",
+    "M_sole",
+    "M_sock"
+   ],
+   "slot_tris": {
+    "M_slipper": 7276,
+    "M_sole": 2016,
+    "M_sock": 3756
+   },
+   "uv_layers": [
+    "UVMap"
+   ],
+   "tris": 13048,
+   "verts": 6828,
+   "vgroups": [
+    "foot_r",
+    "ball_r",
+    "ankle_bck_r",
+    "ankle_fwd_r",
+    "calf_twist_02_r",
+    "calf_twistCor_02_r",
+    "calf_twist_01_r",
+    "foot_l",
+    "ball_l",
+    "ankle_bck_l",
+    "ankle_fwd_l",
+    "calf_twist_02_l",
+    "calf_twistCor_02_l",
+    "calf_twist_01_l"
+   ],
+   "vgroups_missing_bone": [],
+   "vgroups_used": [
+    "ankle_bck_l",
+    "ankle_bck_r",
+    "ankle_fwd_l",
+    "ankle_fwd_r",
+    "ball_l",
+    "ball_r",
+    "calf_twistCor_02_l",
+    "calf_twistCor_02_r",
+    "calf_twist_01_l",
+    "calf_twist_01_r",
+    "calf_twist_02_l",
+    "calf_twist_02_r",
+    "foot_l",
+    "foot_r"
+   ],
+   "verts_weight_sum_lt_0.99": 0,
+   "smooth_faces": 10025,
+   "faces": 10025,
+   "lowest_armature_space_units": [
+    -20.2933,
+    -12.3921,
+    -6.5752
+   ],
+   "bbox_min": [
+    -20.527,
+    -19.584,
+    -6.575
+   ],
+   "bbox_max": [
+    20.531,
+    6.153,
+    15.289
+   ]
+  }
+ ],
+ "armature_scale": [
+  0.01,
+  0.01,
+  0.01
+ ],
+ "lowest_sole_bind_armature_cm": [
+  -20.2933,
+  -12.3921,
+  -6.5752
+ ]
+}
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+
+Blender quit

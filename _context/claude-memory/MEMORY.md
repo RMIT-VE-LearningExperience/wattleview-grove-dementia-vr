@@ -1,0 +1,4 @@
+- [Star chat plans, side chats work](star-chat-plans-side-chats-work.md) — star chat = plan and conversation only; start side agent chats for the tasks
+- [Decide yourself, be self-critical](decide-yourself-be-self-critical.md) — star chat decides working questions and reviews its own work hard; only spend, purchases and irreversible steps go to the user
+- [Script dictates the look](script-dictates-look-neda-is-inspiration.md) — judge characters against the script target first; Neda's 2D designs are inspiration only
+- [Realism is the point of UE](realism-is-the-point-of-ue.md) — characters must be accurate and refined at viewing distance; "good for a game" does not pass

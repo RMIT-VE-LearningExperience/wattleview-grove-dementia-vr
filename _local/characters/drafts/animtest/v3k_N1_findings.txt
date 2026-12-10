@@ -1,0 +1,46 @@
+v3k N1 findings - nape lip diagnosis (2026-11-23). Diagnosis only. Nothing saved to disk in the editor except LS_V3Proof (re-bound by use_seq).
+
+1. SET-UP FACTS
+- AnimDriver = SkeletalMeshActor with the Body mesh, ANIMATION_CUSTOM_MODE, AnimSequencerInstance (LS_V3Proof plays the anim).
+- ABP_Body_PostProcess_C runs on AnimDriver. It drives 205 body helper bones by pose drivers (spine_05, clavicle_scap/pec/out, latissimus, arm and leg correctives, twists, finger helpers).
+- R3 Body and Face components use leader pose = AnimDriver. Body and Face poses of shared bones are identical (diff 0.0).
+- Face has NO post-process ABP and no anim instance. /MetaHumanCharacter/Face/ABP_Face_PostProcess exists but is not assigned.
+- The 843 FACIAL_* bones (incl. neck correctives NeckBackA*/B*, NeckA*/B*, AdamsA*) are not in the leader. They stay rigid at ref local on neck_01/neck_02/head (deviation 0.000). SUSPECT CONFIRMED as a fact: the nape face correctives are frozen.
+- The sequence keys hold the body bones only (342 tracks). Helper values in the editor come from the Body PP ABP, not from keys.
+
+2. LIP BONES (40 Face verts at the lip, v3k f150)
+bone                          meanW  follows    Body comp local vs ref (cm,deg,scale) Face comp local vs ref         note
+spine_04                      0.519  spine_04   dT 0.00 dR 3.16 s 1.000        dT 0.00 dR 3.16                keyed body=face
+FACIAL_C_12IPV_NeckBackB2     0.368  neck_01    (not in Body)                  dT 0.000 dR 0.000 in neck_01 frame FROZEN at ref (rigid with neck_01; no face PP ABP)
+clavicle_scap_l               0.040  clavicle_scap_l dT 0.35 dR 1.22 s 0.997        dT 0.35 dR 1.22                PP-driven body=face
+clavicle_scap_r               0.040  clavicle_scap_r dT 0.59 dR 1.79 s 0.994        dT 0.59 dR 1.79                PP-driven body=face
+
+3. BUMP ISOLATION (offline LBS model; profile = mid-sagittal back curve; lip at z +4.2 cm over neck_01; window +-6 cm)
+BUMP = max distance (cm) of the mid-sagittal back profile behind the chord, lip +-6 cm; rmin = smallest radius (cm, 2 cm 3-point)
+R ref                                bump  1.30  rmin   1.97
+K full                               bump  1.31  rmin   1.79
+R + a (spine_01-05)                  bump  1.48  rmin   2.10
+R + b (neck_01/02+head rot)          bump  1.00  rmin   1.59
+R + c (head scale)                   bump  1.42  rmin   1.96
+R + d (clavicle_l/r)                 bump  1.31  rmin   2.12
+R + e (upperarm and below)           bump  1.27  rmin   1.97
+R + f (PP-driven helpers)            bump  1.33  rmin   1.92
+R + g (root/pelvis/legs)             bump  1.30  rmin   1.96
+K - a (spine_01-05)                  bump  1.11  rmin   1.66
+K - b (neck_01/02+head rot)          bump  1.58  rmin   2.22
+K - c (head scale)                   bump  1.20  rmin   1.79
+K - d (clavicle_l/r)                 bump  1.29  rmin   1.65
+K - e (upperarm and below)           bump  1.35  rmin   1.79
+K - f (PP-driven helpers)            bump  1.29  rmin   1.83
+K - g (root/pelvis/legs)             bump  1.31  rmin   1.80- Editor check: ref pose baked in memory (RT_N1ref), dumped in the editor: bones match the mesh ref (0.000), editor ref bump 1.30.
+- RESULT: the REFERENCE POSE has the same lip (1.30 vs 1.31 at v3k). No bone group removes it. The best case (R + neck/head rot) only lowers it to 1.00.
+- Plot: v3k_N1_profiles.png. Shots: v3k_T2_ref_nape/side.png (ref pose), v3k_N1_case_Rb_nape.png, v3k_N1_case_Ka_nape.png. All show the same knob.
+
+4. CAUSE
+- The lip is in the rest mesh shape (Face neck back over the Body upper back), not in the pose, the keys or the helpers.
+- The frozen face neck correctives are real but cannot make the ref lip: in ref they are at rest anyway.
+
+5. FIX PROPOSAL (not mine to do: mesh / MetaHuman asset)
+- Smooth the nape-to-upper-back corner in the Maria R3 sculpt (body/neck shape in the MetaHuman Character, or the elder sculpt targets, see scripts/elder_targets*.py): one slope from the occiput into the upper back, about 1.0-1.3 cm fill under the corner, lip at z about +4 cm over neck_01, mid-line +-3 cm.
+- Second, smaller step: assign ABP_Face_PostProcess (or a copy) to the Face mesh, so the neck correctives follow the posed neck. This does not remove the ref lip.
+- No pose or set-up change inside /Game/_Local/ removes the lip, so no fix gate shot (v3k_N1_fix_gate_nape.png) was made.

@@ -1,0 +1,177 @@
+[v10     1s] objs [('Blouse', False, 9693), ('Body', True, 32334), ('Cardigan', False, 25000), ('FaceHead', False, 34657), ('FaceRef', False, 2181), ('FitBody', False, 31376), ('Trousers', False, 11302)]
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\v14_final_p2b.blend"
+Fra:1 Mem:111.23M (Peak 122.15M) | Time:00:02.21 | Rendering 1 / 16 samples
+Fra:1 Mem:111.23M (Peak 122.15M) | Time:00:02.47 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_hem_front_real.png'
+Time: 00:02.64 (Saving: 00:00.08)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_hem_front_id.png'
+Time: 00:00.16 (Saving: 00:00.05)
+
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.16 | Rendering 1 / 16 samples
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.44 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_hem_left_real.png'
+Time: 00:00.60 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_hem_left_id.png'
+Time: 00:00.15 (Saving: 00:00.05)
+
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.18 | Rendering 1 / 16 samples
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.36 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_hem_right_real.png'
+Time: 00:00.55 (Saving: 00:00.09)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_hem_right_id.png'
+Time: 00:00.11 (Saving: 00:00.06)
+
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.16 | Rendering 1 / 16 samples
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.20 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_cuff_l_real.png'
+Time: 00:00.30 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_cuff_l_id.png'
+Time: 00:00.14 (Saving: 00:00.06)
+
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.15 | Rendering 1 / 16 samples
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.42 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_cuffin_l_real.png'
+Time: 00:00.54 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_cuffin_l_id.png'
+Time: 00:00.14 (Saving: 00:00.05)
+
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.17 | Rendering 1 / 16 samples
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.47 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_cuff_r_real.png'
+Time: 00:00.57 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_cuff_r_id.png'
+Time: 00:00.15 (Saving: 00:00.05)
+
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.18 | Rendering 1 / 16 samples
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.45 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_cuffin_r_real.png'
+Time: 00:00.56 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\rest_cuffin_r_id.png'
+Time: 00:00.15 (Saving: 00:00.05)
+
+[v10     8s] frame rest done
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.15 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.20 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_hem_front_real.png'
+Time: 00:00.31 (Saving: 00:00.08)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_hem_front_id.png'
+Time: 00:00.10 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.11 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_hem_left_real.png'
+Time: 00:00.30 (Saving: 00:00.08)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_hem_left_id.png'
+Time: 00:00.17 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.17 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.45 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_hem_right_real.png'
+Time: 00:00.56 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_hem_right_id.png'
+Time: 00:00.14 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.14 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.39 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_cuff_l_real.png'
+Time: 00:00.49 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_cuff_l_id.png'
+Time: 00:00.13 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.15 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.33 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_cuffin_l_real.png'
+Time: 00:00.47 (Saving: 00:00.09)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_cuffin_l_id.png'
+Time: 00:00.10 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.12 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.17 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_cuff_r_real.png'
+Time: 00:00.27 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_cuff_r_id.png'
+Time: 00:00.13 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.16 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.40 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_cuffin_r_real.png'
+Time: 00:00.50 (Saving: 00:00.05)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0000_cuffin_r_id.png'
+Time: 00:00.12 (Saving: 00:00.05)
+
+[v10    12s] frame 0 done
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.14 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.44 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_hem_front_real.png'
+Time: 00:00.56 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_hem_front_id.png'
+Time: 00:00.15 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.16 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.40 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_hem_left_real.png'
+Time: 00:00.50 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_hem_left_id.png'
+Time: 00:00.11 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.12 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.17 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_hem_right_real.png'
+Time: 00:00.26 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_hem_right_id.png'
+Time: 00:00.12 (Saving: 00:00.06)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.16 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.43 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_cuff_l_real.png'
+Time: 00:00.56 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_cuff_l_id.png'
+Time: 00:00.16 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.16 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.47 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_cuffin_l_real.png'
+Time: 00:00.60 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_cuffin_l_id.png'
+Time: 00:00.17 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.18 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.45 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_cuff_r_real.png'
+Time: 00:00.57 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_cuff_r_id.png'
+Time: 00:00.15 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.17 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.22 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_cuffin_r_real.png'
+Time: 00:00.35 (Saving: 00:00.08)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_p2b\p2shots\f0240_cuffin_r_id.png'
+Time: 00:00.13 (Saving: 00:00.06)
+
+[v10    17s] frame 240 done
+[v10    17s] DONE 16.8
+
+Blender quit

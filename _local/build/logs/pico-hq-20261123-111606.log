@@ -1,0 +1,1273 @@
+﻿Running AutomationTool...
+Using bundled DotNet SDK version: 8.0.412 win-x64
+Starting AutomationTool...
+Parsing command line: BuildCookRun -project="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject" -noP4 -platform=Android -clientconfig=Development -serverconfig=Development -cook -allmaps -build -stage -pak -package -archive -archivedirectory="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Build\Profiles\PICO-HQ\Development\20261123-111606" -compressed -prereqs -cookflavor=ASTC -unattended -utf8output -nocompileeditor -unrealexe=UnrealEditor-Cmd.exe -AdditionalCookerOptions=-cvarsini=C:\Users\homie\AppData\Local\WattleviewGrove\cook_cvars.ini
+Initializing script modules...
+Total script module initialization time: 0.24 s.
+Using C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\ThirdParty\DotNet\8.0.412\win-x64\dotnet.exe
+Executing commands...
+Setting up ProjectParams for C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject
+********** BUILD COMMAND STARTED **********
+Running: C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\ThirdParty\DotNet\8.0.412\win-x64\dotnet.exe "C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" WattleviewGrove Android Development -Project="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject"  -remoteini="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove"  -skipdeploy  -log="C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\UBA-WattleviewGrove-Android-Development.txt"
+Log file: C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\UBA-WattleviewGrove-Android-Development.txt
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\homie\Documents\Unreal Projects\WattleviewGrove).
+Invalidating makefile for WattleviewGrove (DefaultEngine.ini modified)
+Android (12470979, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: C:/Users/homie/AppData/Local/Android/Sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/windows-x86_64/bin
+Android (12470979, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: C:/Users/homie/AppData/Local/Android/Sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/windows-x86_64/bin
+NDK toolchain: r27c, NDK version: 270300, ClangVersion: 18.0.3
+UHT compiled-in object format Default
+Compiling Native 64-bit code with NDK API 'android-26'
+Link: C:\Users\homie\AppData\Local\Android\Sdk\ndk\27.2.12479018\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --gcc-toolchain="C:/Users/homie/AppData/Local/Android/Sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/windows-x86_64" --sysroot="C:/Users/homie/AppData/Local/Android/Sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/windows-x86_64/sysroot" -static-libstdc++ -no-canonical-prefixes -shared -Wl,-Bsymbolic -Wl,--no-undefined -Wl,--gc-sections -gz --target=aarch64-none-linux-android26 -DANDROID=1 -march=armv8-a -Wl,-no-pie -fuse-ld=lld -Wl,-soname,libUnreal.so -Wl,--version-script="C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Build/Android/a/WattleviewGrove/Development/ExportSymbols.ldscript" -Wl,--build-id=sha1 -Wl,--pack-dyn-relocs=android+relr,--use-android-relr-tags -Wl,--hash-style=gnu -z max-page-size=16384 -fdiagnostics-absolute-paths -fdiagnostics-color -fdiagnostics-format=msvc -o "C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Binaries/Android/WattleviewGrove-arm64.so" @"C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Build/Android/a/WattleviewGrove/Development/WattleviewGrove-arm64.so.rsp"
+Target is up to date
+
+Result: Succeeded
+Total execution time: 4.60 seconds
+Took 4.80s to run dotnet.exe, ExitCode=0
+No build products were made
+Build command time: 4.81 s
+********** BUILD COMMAND COMPLETED **********
+********** COOK COMMAND STARTED **********
+Running UnrealEditor Cook for project C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject
+Commandlet log file is C:\Program Files\Epic Games\UE_5.7\Engine\Programs\AutomationTool\Saved\Cook-2026.11.23-11.16.14.txt
+Running: C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\Win64\UnrealEditor-Cmd.exe "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject" -run=Cook  -TargetPlatform=Android_ASTC  -unversioned -cvarsini=C:\Users\homie\AppData\Local\WattleviewGrove\cook_cvars.ini -fileopenlog -abslog="C:\Program Files\Epic Games\UE_5.7\Engine\Programs\AutomationTool\Saved\Cook-2026.11.23-11.16.14.txt" -stdout -CrashForUAT -unattended -NoLogTimes
+LogInit: Display: Running engine for game: WattleviewGrove
+LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark,screenshot,region'
+LogTrace: Display: Control listening on port 1985
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.7-CL-51494982"
+LogCsvProfiler: Display: Metadata set : engineversion="5.7.4-51494982+++UE5+Release-5.7"
+LogCsvProfiler: Display: Metadata set : enginereleaseversion="5.7.4"
+LogCsvProfiler: Display: Metadata set : os="Windows 11 (26H2) [10.0.26300.9974] "
+LogCsvProfiler: Display: Metadata set : cpu="AuthenticAMD|AMD Ryzen 7 5800H with Radeon Graphics"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : pgoprofilingenabled="0"
+LogCsvProfiler: Display: Metadata set : ltoenabled="0"
+LogCsvProfiler: Display: Metadata set : asan="0"
+LogCsvProfiler: Display: Metadata set : mergedmodules="0"
+LogCsvProfiler: Display: Metadata set : commandline="" "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject" -run=Cook -TargetPlatform=Android_ASTC -unversioned -cvarsini=C:\Users\homie\AppData\Local\WattleviewGrove\cook_cvars.ini -fileopenlog -abslog="C:\Program Files\Epic Games\UE_5.7\Engine\Programs\AutomationTool\Saved\Cook-2026.11.23-11.16.14.txt" -stdout -CrashForUAT -unattended -NoLogTimes""
+LogCsvProfiler: Display: Metadata set : loginid="6e6d29d369454c34a8d44e1c7e93bf6e"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogCsvProfiler: Display: Metadata set : systemresolution.resx="1280"
+LogCsvProfiler: Display: Metadata set : systemresolution.resy="720"
+LogAudio: Display: Audio Device Manager not initializing due to all audio being disabled. If this is not intentional, please check command line arguments for "-nosound".
+LogAssetRegistry: Display: PlatformFileJournal journal has wrapped for volume 'C:'. AssetRegistry discovery of files on this volume will be uncached. Notes on wrapping:
+
+NTFS Journal has wrapped for volume 'C:'; the number of files written to this volume exceeded the buffer size of the journal and some entries were dropped.
+
+If this happens frequently increase the buffer size of the journal:
+
+Launch cmd.exe as admin and run command `fsutil usn createJournal C: m=<SizeInBytes>`
+
+<SizeInBytes> defaults to 33554432 (32MB), Recommended <SizeInBytes> is 0x40000000 (1GB). You can see the current value via `fsutil usn queryJournal C:`, 'Maximum Size' field.
+LogConfig: Display: Loading VulkanPC ini files took 0.07 seconds
+LogConfig: Display: Loading IOS ini files took 0.07 seconds
+LogConfig: Display: Loading Mac ini files took 0.07 seconds
+LogConfig: Display: Loading Android ini files took 0.07 seconds
+LogConfig: Display: Loading Unix ini files took 0.08 seconds
+LogConfig: Display: Loading Windows ini files took 0.08 seconds
+LogConfig: Display: Loading VisionOS ini files took 0.08 seconds
+LogConfig: Display: Loading TVOS ini files took 0.09 seconds
+LogConfig: Display: Loading Linux ini files took 0.09 seconds
+RenderDocPlugin: Display: RenderDoc plugin will not be loaded. Use '-AttachRenderDoc' on the cmd line or enable 'renderdoc.AutoAttach' in the plugin settings.
+LogHAL: Display: Platform has ~ 28 GB [29909643264 / 34359738368 / 28], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+LogConfig: Warning: GConfig::Find attempting to access config with non-normalized path C:\Users\homie\AppData\Local\WattleviewGrove\cook_cvars.ini. Please use FConfigCacheIni::NormalizeConfigIniPath (which would make generate C:/Users/homie/AppData/Local/WattleviewGrove/cook_cvars.ini) before accessing INI files through ConfigCache.
+LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+LogTextureFormatASTC: Display: ASTCEnc version 5.0.1 library loaded
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.14
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.14.dll
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.5.dll
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_OpenXR'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_OpenXRClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxEditor'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Mac'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacEditor'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacServer'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+LogTargetPlatformManager: Display: Building Assets For Android_ASTC
+LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+LogObj: Display: Attempting to load config data for Default__SlateThemeManager before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+Error [GENERAL |  | OpenXR-Loader] : RuntimeManifestFile::FindManifestFiles - failed to find active runtime file in registry
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - unknown error
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - failed to load a runtime
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed to find default runtime with RuntimeInterface::LoadRuntime()
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed querying extension properties
+LogCsvProfiler: Display: Metadata set : verbatimrhiname="Null"
+LogCsvProfiler: Display: Metadata set : rhiname="Null"
+LogCsvProfiler: Display: Metadata set : rhifeaturelevel="SM6"
+LogCsvProfiler: Display: Metadata set : shaderplatform="PCD3D_SM6"
+LogDerivedDataCache: Display: Memory: Max Cache Size: -1 MB
+LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1729 MiB)
+LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/homie/AppData/Local/UnrealEngine/5.7/Saved/Zen/zen.version', version: '5.7.6-202510061608-windows-x64-release-9a1ebb9'
+LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Install/zen.version', version: '5.8.13-202605190912-windows-x64-release-094f62c2'
+LogZenServiceInstance: Display: Installed service at 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is up to date
+LogZenServiceInstance: Display: Launching executable 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe', working dir 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Install', data dir 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Data', args '--port 8558 --data-dir C:\Users\homie\AppData\Local\UnrealEngine\Common\Zen\Data --http asio --gc-cache-duration-seconds 1209600 --gc-interval-seconds 21600 --gc-low-diskspace-threshold 2147483648 --cache-bucket-limit-overwrites --quiet --http-forceloopback --owner-pid 15956  --child-id Zen_15956_Startup'
+LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at http://[::1]:8558 status: OK!.
+LogDerivedDataCache: Display: ZenLocal: Using ZenServer HTTP service at [::1] with namespace ue.ddc status: OK!.
+LogDerivedDataCache: Display: C:/Users/homie/AppData/Local/UnrealEngine/Common/DerivedDataCache: Performance: Latency=0.03ms. RandomReadSpeed=138.00MBs, RandomWriteSpeed=122.74MBs. Assigned SpeedClass 'Local'
+LogUbaHorde: Display: UBA/Horde Configuration [Uba.Provider.Horde]: Not Enabled
+LogShaderCompilers: Display: No distributed shader compiler controller found
+LogShaderCompilers: Display: Using 13 local workers for shader compilation
+LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+LogEditorDomain: Display: EditorDomain is Disabled
+LogAssetRegistry: Display: AssetDataGatherer spent 0.000s loading caches ../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/CachedAssetRegistry_*.bin.
+LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/WorldGridMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/WorldGridMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultPostProcessMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/DefaultLightFunctionMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultPostProcessMaterial because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultPostProcessMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/DefaultDeferredDecalMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultLightFunctionMaterial because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/WorldGridMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultDeferredDecalMaterial because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/WorldGridMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/EngineMaterials/WorldGridMaterial because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/WorldGridMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogTextureEncodingSettings: Display: Texture Encode Speed: Final (cook).
+LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+LogMeshReduction: Display: No distributed automatic mesh merging module available
+LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 2.441 ms
+LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+LogAudio: Display: Registering Engine Module Parameter Interfaces...
+LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+LogCook: Display: CookProcessCount=1. CookMultiprocess is disabled and the cooker is running as a single process.
+LogCook: Display: CookSettings for Memory:
+	MemoryMaxUsedVirtual 0MiB
+	MemoryMaxUsedPhysical 0MiB
+	MemoryMinFreeVirtual 2048MiB
+	MemoryMinFreePhysical 2048MiB
+	MemoryTriggerGCAtPressureLevel None
+	SoftGCMemoryUseTrigger disabled
+	SoftGCTimeBudgetTrigger enabled (0.05 budget, 30s min period)
+LogCook: Display: SkipOnlyEditorOnly is enabled, unsolicited packages will not be cooked unless they are referenced from the cooked version of the instigator package.
+LogAssetRegistry: Display: Package C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Content/Characters/Doctor.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+LogAssetRegistry: Display: Package C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Content/Characters/Laura.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+LogAssetRegistry: Display: Package C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Content/Characters/Maria.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+LogAssetRegistry: Display: Package C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Content/Characters/Nurse.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+LogAssetRegistry: Display: Package C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Content/Characters/Pharmacist.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+LogEditorDomain: Display: Cycle detected in parents of class /Script/RigVMDeveloper.RigVMUnitNode. Allow flags for editordomain and incremental cooking will be invalid.
+LogEditorDomain: Display: Cycle detected in parents of class /Script/LiveLinkGraphNode.K2Node_EvaluateLiveLinkFrameWithSpecificRole. Allow flags for editordomain and incremental cooking will be invalid.
+LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+LogZenStore: Display: Establishing oplog 'WattleviewGrove.69cb5ef5/EditorDomain'
+LogZenStore: Display: Zen project 'WattleviewGrove.69cb5ef5' already exists
+LogZenStore: Display: Zen oplog 'WattleviewGrove.69cb5ef5/EditorDomain' already exists
+LogCook: Display: Waiting for Asset Registry
+LogAssetRegistry: Display: Starting OnFilesLoaded.Broadcast
+LogPlacementMode: Display: The Asset Registry is done with its initial scan, the list of placeable classes has been updated.
+LogAssetRegistry: Display: Completed OnFilesLoaded.Broadcast: -0.951s
+LogCook: Display: INCREMENTAL COOK DEPENDENCIES: Disabled. Incremental Cook Dependencies are disabled because the cooker is not using ZenStore, and we do not yet support storage of Incremental Cook dependency data with loose cooked packages. Falling back to legacy iterative cook mode.
+LogCook: Display: CalculateGlobalDependenciesHash(Android_ASTC):
+LogCook: Display: 	[Engine]:Core.System.CanStripEditorOnlyExportsAndImports = True
+LogCook: Display: 	[Engine]:Core.System.CanSkipEditorReferencedPackagesWhenCooking = False
+LogCook: Display: 	CanUseUnversionedPropertySerialization = True
+LogCook: Display: 	[Editor]:CookSettings.AutomaticOptionalInclusionAssetType = /Script/Niagara.NiagaraScript, /Script/Niagara.NiagaraEmitter, /Script/Niagara.NiagaraSystem, /Script/NiagaraEditor.NiagaraParameterDefinitions, /Script/Niagara.NiagaraEffectType, /Script/Niagara.NiagaraValidationRuleSet
+LogCook: Display: 	IsCookFlagSet(ECookInitializationFlags::Unversioned) = True
+LogCook: Display: 	FCoreRedirects::AppendHashOfGlobalRedirects = 5495f238aa41fa3d3790fa1e316affc772670ff24a6103b92deaac477dc40cdd
+LogCook: Display: 	GlobalDependenciesHash(Android_ASTC) = ea909deb6483236c48308af945be4b7b1a055833e3c8bd4da141bf918ed1b0c0
+LogCook: Display: FULL COOK: Incremental Cook Dependencies are disabled, and -legacyiterative was not specified. Deleting previously cooked packages for platform Android_ASTC and recooking all packages discovered in the current cook.
+LogCook: Display: Sandbox cleanup took 0.078 seconds for platforms Android_ASTC
+LogCook: Display: Compiling global changed shaders for platform 'Android_ASTC'
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'Global' (SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 1, Unique Shadermaps: 162 (16200.00%)
+LogShaderLibrary: Display: Total Shaders: 2022, Unique Shaders: 2018 (99.80%)
+LogShaderLibrary: Display: Total Shader Size: 7.47mb, Unique Shaders Size: 7.47mb (99.97%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 3
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 373
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     3, 2, 2, 1, 1, 1, 1, 1, 1, 1
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Compute: 1141 shaders (56.54%), compressed size: 4.88 MB (4.38 KB avg per shader), uncompressed size: 17.19 MB (15.43 KB avg per shader)
+LogShaderLibrary: Display: SF_Pixel: 794 shaders (39.35%), compressed size: 2.50 MB (3.23 KB avg per shader), uncompressed size: 8.11 MB (10.46 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 83 shaders (4.11%), compressed size: 0.08 MB (1.04 KB avg per shader), uncompressed size: 0.19 MB (2.30 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/Saved/Shaders/SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID/ShaderDebug-Global-SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID/Dump.txt'
+LogShaderLibrary: Display: =================
+LogCook: Display: Discovering localized assets for cultures: en
+LogCook: Display: Found 0 localized assets
+LogCook: Display: Cooked packages 0 Packages Remain 458 Total 458
+LogCook: Display: Cook Diagnostics: OpenFileHandles=286, VirtualMemory=1481MiB, VirtualMemoryAvailable=13776MiB
+LogCook: Display: Package /Game/Maps/HospitalRoom has a dependency on package /Game/Maps/HospitalRoom_BuiltData which does not exist.
+LogSkinnedAsset: Display: Waiting for skinned assets to be ready 0/1 (SKM_Maria_FaceMesh) ...
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: No duration data.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 8 Packages Remain 907 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Facial_Hair in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: d52ee7fe795810a6fdd78a09dc818fd7b9848129), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_EyeL_Baked in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: 43b9a159065e334f493472d6de52312b4f1f1d21), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_EyeL_Baked in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: 8467b2bbee38528f12333d5bfdd5239b288a0f97), compiling.
+LogMaterial: Display: Missing cached shadermap for M_top_crewneckt in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 743bff3c22338e525d3eec20055f6dcf4e1b8e26), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_EyeL_Baked in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 3f20c5efb7efc3b45219a222d1caacadd7af3db1), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_EyeL_Baked in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 3f20c5efb7efc3b45219a222d1caacadd7af3db1), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Body_Baked in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: b3dc3b8dd3c1b17e8e4717c92d22fbe2b7de59bb), compiling.
+LogMaterial: Display: Missing cached shadermap for M_skin_unified_baked in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: da8eb44f8ec8f8368598b7cc6f4b96d0e4630d72), compiling.
+LogMaterial: Display: Missing cached shadermap for M_DG_bodyShapeB_Shirt in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: c25cdea61aa0f740bad6b4953a1555828503f351), compiling.
+LogMaterial: Display: Missing cached shadermap for M_DG_bodyShapeB_Short in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 2a51432fc31197320a980e2cfee71a86467ed684), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_EyeL_Baked in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: c046bd2315652b2c6a86892e72ae9e27af18e0a8), compiling.
+LogCook: Display: Cooked packages 36 Packages Remain 879 Total 915
+LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (PassthroughButton)  does not have a valid matching component!
+LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (RestartButton)  does not have a valid matching component!
+LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (ResetOrientationButton)  does not have a valid matching component!
+LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (ExitButton)  does not have a valid matching component!
+LogMaterial: Display: Missing cached shadermap for MI_EyeL_Baked in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: c046bd2315652b2c6a86892e72ae9e27af18e0a8), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD1 in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: 524f665beecc6f22530890c920f63254d0a412c7), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Manny_02 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: e37111fb11515a086d29795b61f4e05f49cff7ce), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Body_Baked in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: 5cfed485a268b03d5a3dbce3c6a7db6ff98fdfc5), compiling.
+LogMaterial: Display: Missing cached shadermap for M_skin_unified_baked in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: a9c10737c1f70bf0f190345880f3a9af652e2b97), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Manny_01 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 628a7e319fe5ec018309ced0e5a3c8c36e4abe3f), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ClearCoat_Mask_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 6b72026ce07f6c1d0804ba7d547ecf5c1b9be273), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ClearCoat_Opaque_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 894a789562e7059bb429eab814611c0dbc3d9bcc), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ClearCoat_Blend in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: bc4802a5595f7d020a96ecea25568974c112c60f), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ClearCoat_Mask in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: d54dc050d023ebe65ed1fa6b02d8bb629cf9102b), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD1 in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: c822bbc793edf8ca47427129464cafcfd63fb95c), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Default_Mask_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 558dbdaff492ed4c078cc01b68f4c2184baaf3ad), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Default_Opaque_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 7973b8a8093e37fbb0992d4b44dd1824d1179dd6), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Default_Blend in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 834bca26cd4f2732ad82ddc9f2363ea66832c440), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Default_Mask in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: a389addec81471f89738a3b5bd83a5bc2dced7bf), compiling.
+LogMaterial: Display: Missing cached shadermap for M_ClearCoat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: cfaa906e202d142078593094958ab8f46c64a0a9), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Default_Blend_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 75a846478194d82cb3337884163ae3e686142f5c), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Default in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 924a8dd8bb799cc8971354ffc2a282eff9135ac5), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ClearCoat_Blend_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 74464eb12559cda617048069c6d29aa32135f127), compiling.
+LogMaterial: Display: Missing cached shadermap for M_SpecularGlossiness in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: bc3e9ecc310a3a0f2e5019f3fbad47eeec69b919), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Transmission_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 3df97fcc790d1a28763e80f53bcfcc8be9d8a3e8), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Transmission in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 2498ea4b2efb5b7278959d4e36588c33caf6ac59), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Sheen_Blend_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 4aff0f2668a15b92b94dc5cda286eb23febaae90), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Sheen_Mask in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 4c25cc18b9e651356ab381a95665f694291f2c26), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Sheen in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 35b23f617f0fbf36c08a75b3d4e887ddf8bf7a9a), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Sheen_Mask_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 9c224b257147514bf634621e0c06d6abf5c35e5a), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Sheen_Opaque_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: bc9e0f195c018171ae90a0c28f683d0c3cdee6f8), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Unlit_Mask in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: e5e0906886eedb97fcd3145c2c76caad05692751), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Sheen_Blend in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: bebe817ddd5bc2803593dd9d6961ff7a72824521), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_SpecularGlossiness_Mask in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: f62ffe122c5979446d3a78eb2a3c5f6143c80349), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_SpecularGlossiness_Mask_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 347b4ec13b48c0c6cee4a5dc2d80a86aef89045e), compiling.
+LogCook: Display: Cooked packages 79 Packages Remain 837 Total 916
+LogMaterial: Display: Missing cached shadermap for MI_eye_eyeball_unified_MH_preset_left in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: ce13c657b4f72caac0f371b0ebc7af3edf73f08a), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_eye_eyeball_unified_MH_preset_left in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: 8c7c433662110ffd7f18b81fcc87733e72fd0677), compiling.
+LogMaterial: Display: Missing cached shadermap for M_fabric_simpler in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 1336ece39ab2e2774c546527bfc952663c49925e), compiling.
+LogMaterial: Display: Missing cached shadermap for M_TeleportCylinder in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 95297357adaaf3e72b50ad5f3946f5011a1e3b1b), compiling.
+LogMaterial: Display: Missing cached shadermap for M_TeleportNoise in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 7a1a1be455faa553cb4ac377dedb52510e763fdb), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Eyelashes_Cards in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 5d30e17d18813323e869ac1003469c69db40d356), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_eye_eyeball_unified_MH_preset_left in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: cb6d57d66b30bbb3a9387336ea19365725b0c026), compiling.
+LogMaterial: Display: Missing cached shadermap for M_eye_eyeball_unified in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: d7d52a6d76449f763007d9b2212c4ebc478466f8), compiling.
+LogMaterial: Display: Missing cached shadermap for M_eye_eyeball_unified in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: cea32e8e187c40bce2fe33781466262a56ed081f), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Unlit_Mask_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 15772a17448488aa256d9350a6d5f9a98e77acd5), compiling.
+LogMaterial: Display: Missing cached shadermap for M_StdTranslucentFrostedGlass in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 6264e15dca5481c88ecb54300c023fe53035aa25), compiling.
+LogMaterial: Display: Missing cached shadermap for M_eye_eyeball_unified in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: a9e6c0af3b444508f5bc73fdff511ed715ce7aac), compiling.
+LogCook: Display: Cooked packages 199 Packages Remain 717 Total 916
+LogMaterial: Display: Missing cached shadermap for MI_eye_eyeball_unified_MH_preset_left in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: bf94ca1d1c7509d4fa11bcc908ceea6fd2cd5ced), compiling.
+LogMaterial: Display: Missing cached shadermap for M_eye_eyeball_unified in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: a8a87171e7481853959bd80104d9a6ba88b2ab8f), compiling.
+LogCook: Display: Cooked packages 379 Packages Remain 537 Total 916
+LogCook: Display: Cooked packages 510 Packages Remain 406 Total 916
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_White_C_VT.T_Flat_White_C_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_White_C_VT.T_Flat_White_C_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Grey_C_VT.T_Flat_Grey_C_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Grey_C_VT.T_Flat_Grey_C_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Black_M_VT.T_Flat_Black_M_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Black_M_VT.T_Flat_Black_M_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_N_VT.T_Flat_N_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_N_VT.T_Flat_N_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogCook: Display: Cooked packages 624 Packages Remain 292 Total 916
+LogCook: Display: Cooking /NNEDenoiser/NNEDT_Oidn2-3_Balanced_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDT_Oidn2-3_Balanced -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTOM_Output_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTOM_Output_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTIM_ColorAlbedoNormal_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTIM_ColorAlbedoNormal_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDOM_Output_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDOM_Output_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_HighQuality_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_HighQuality_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_ColorAlbedoNormal_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_ColorAlbedoNormal_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Balanced -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_calb_cnrm_large__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_calb_cnrm_large__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm_small__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm_small__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_HighQuality_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_HighQuality -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Fast_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Fast -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Balanced_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooked packages 812 Packages Remain 104 Total 916
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultSceneAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultAudioPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultTexturePipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultMaterialPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFPipeline -> Rejected PlatformSpecificNeverCook
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenDiffuseMap_VT.BaseFlattenDiffuseMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenDiffuseMap_VT.BaseFlattenDiffuseMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenEmissiveMap_VT.BaseFlattenEmissiveMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenEmissiveMap_VT.BaseFlattenEmissiveMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenGrayscaleMap_VT.BaseFlattenGrayscaleMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenGrayscaleMap_VT.BaseFlattenGrayscaleMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenLinearColor_VT.BaseFlattenLinearColor_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenLinearColor_VT.BaseFlattenLinearColor_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenNormalMap_VT.BaseFlattenNormalMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenNormalMap_VT.BaseFlattenNormalMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/Black_1x1_EXR_Texture_VT.Black_1x1_EXR_Texture_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/Black_1x1_EXR_Texture_VT.Black_1x1_EXR_Texture_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultMaterialXPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFSceneAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultSceneLevelPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooked packages 912 Packages Remain 4 Total 916
+LogShaderCompilers: Warning: Failed to compile Material /DatasmithContent/Materials/StdTranslucent/M_StdTranslucentFrostedGlass.M_StdTranslucentFrostedGlass for platform SF_VULKAN_ES31_ANDROID, Default Material will be used in game.
+C:\Program Files\Epic Games\UE_5.7\Engine\Shaders\Private\MaterialTemplate.ush(3702,8): Shader TMobileBasePassPSTLightMapPolicyLQLOCAL_LIGHTS_DISABLED, Permutation 0, VF FLocalVertexFactory:
+	/Engine/Generated/Material.ush:3702:8: error: use of undeclared identifier 'DecodeSceneColorForMaterialNode'
+return DecodeSceneColorForMaterialNode(NewUV);
+       ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Shaders\Private\MaterialTemplate.ush(3719,13): Shader TMobileBasePassPSTLightMapPolicyLQLOCAL_LIGHTS_DISABLED, Permutation 0, VF FLocalVertexFactory:
+	/Engine/Generated/Material.ush:3719:13: error: use of undeclared identifier 'DecodeSceneColorForMaterialNode'
+CurColor += DecodeSceneColorForMaterialNode(NewUV);
+            ^
+
+LogMaterial: Warning: Cooking a material resource (in M_StdTranslucentFrostedGlass hierarchy) that doesn't have a valid ShaderMap! Shadermap pointer is null.
+LogCook: Display: Cooked packages 913 Packages Remain 3 Total 916
+LogMaterial: Display: Missing cached shadermap for MI_Body_Baked in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 10dcc505194a69fbe09ccd889dc8244a31b79b3e), compiling.
+LogMaterial: Display: Missing cached shadermap for M_skin_unified_baked in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 9f64058177c36378fbaf69276e98bbbfc9a7b1dc), compiling.
+LogCook: Display: Cooked packages 913 Packages Remain 3 Total 916
+LogMaterial: Display: Missing cached shadermap for MI_Body_Baked in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 0f4cc6cd399ba9a5402f90da0e6eb1ce1242e4ae), compiling.
+LogMaterial: Display: Missing cached shadermap for M_skin_unified_baked in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 0ee34a0b92d2fa7397c374fe9e72f91d8b43b6e9), compiling.
+LogCook: Display: Cook Diagnostics: OpenFileHandles=5955, VirtualMemory=2408MiB, VirtualMemoryAvailable=11731MiB
+LogCook: Display: Cooked packages 915 Packages Remain 1 Total 916
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD1 in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 8f70c87933c1bb5da72041186ea6bae178a46efe), compiling.
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.001. CurrentTimeBudget == 1.579. ExpectedDuration == 0.016.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD1 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: a464d706b9dcf0ff06309db38d3a737243989679), compiling.
+LogCook: Display: Cooked packages 916 Packages Remain 0 Total 916
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2201, VirtualMemory=2332MiB, VirtualMemoryAvailable=11885MiB
+LogShaderCompilers: Display: ================================================
+LogShaderCompilers: Display: === FShaderJobCache stats ===
+LogShaderCompilers: Display: Total job queries 1,830, among them cache hits 648 (35.41%), DDC hits 914 (49.95%), Duplicates 202 (11.04%)
+LogShaderCompilers: Display: Tracking 980 distinct input hashes that result in 770 distinct outputs (78.57%)
+LogShaderCompilers: Display: RAM used: 7.88 MiB of 1.40 GiB budget. Usage: 0.55%
+LogShaderCompilers: Display: === Shader Compilation stats ===
+LogShaderCompilers: Display: Shaders Compiled: 66
+LogShaderCompilers: Display: Jobs assigned 66, completed 66 (100%)
+LogShaderCompilers: Display: Average time worker was idle: 0.00 s
+LogShaderCompilers: Display: Time job spent in pending queue: average 7.18 s, longest 20.36 s
+LogShaderCompilers: Display: Job execution time: average 12.63 s, max 21.98 s
+LogShaderCompilers: Display: Job life time (pending + execution): average 19.81 s, max 25.27
+LogShaderCompilers: Display: Shader code size: total 1.435 MiB, numShaders 66, average 22.27 KiB, min 103 B, max 39.979 KiB
+LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 25.85 s
+LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.07%
+LogShaderCompilers: Display: Jobs were issued in 32 batches (only local compilation was used), average 2.06 jobs/batch
+LogShaderCompilers: Display: Average processing rate: 2.55 jobs/sec
+LogShaderCompilers: Display: Total thread time: 288.224 s
+LogShaderCompilers: Display: Total thread preprocess time: 41.439 s
+LogShaderCompilers: Display: Percentage time preprocessing: 14.38%
+LogShaderCompilers: Display: Effective parallelization: 11.15 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.929174
+LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightCSMAndSHIndirectPolicyLOCAL_LIGHTS_ENABLED (compiled    6 times, average 6.68 sec, max 9.27 sec, min 4.48 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndCSMPolicyLOCAL_LIGHTS_ENABLED (compiled    6 times, average 6.41 sec, max 9.31 sec, min 4.57 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndSHIndirectPolicyLOCAL_LIGHTS_ENABLED (compiled    8 times, average 5.99 sec, max 9.81 sec, min 0.06 sec)
+LogShaderCompilers: Display:       TMobileBasePassPSFNoLightMapPolicyLOCAL_LIGHTS_ENABLED (compiled    8 times, average 5.05 sec, max 9.40 sec, min 0.07 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightCSMAndSHIndirectPolicyLOCAL_LIGHTS_DISABLED (compiled    6 times, average 4.23 sec, max 6.15 sec, min 3.10 sec)
+LogShaderCompilers: Display: Top 5 shader types by total compile time:
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndSHIndirectPolicyLOCAL_LIGHTS_ENABLED - 16.62% of total time (compiled    8 times, average 5.99 sec, max 9.81 sec, min 0.06 sec)
+LogShaderCompilers: Display:       TMobileBasePassPSFNoLightMapPolicyLOCAL_LIGHTS_ENABLED - 14.02% of total time (compiled    8 times, average 5.05 sec, max 9.40 sec, min 0.07 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightCSMAndSHIndirectPolicyLOCAL_LIGHTS_ENABLED - 13.91% of total time (compiled    6 times, average 6.68 sec, max 9.27 sec, min 4.48 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndCSMPolicyLOCAL_LIGHTS_ENABLED - 13.34% of total time (compiled    6 times, average 6.41 sec, max 9.31 sec, min 4.57 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndSHIndirectPolicyLOCAL_LIGHTS_DISABLED - 10.69% of total time (compiled    8 times, average 3.85 sec, max 5.96 sec, min 0.06 sec)
+LogShaderCompilers: Display: === Material stats ===
+LogShaderCompilers: Display: Materials Cooked:        207
+LogShaderCompilers: Display: Materials Translated:    62
+LogShaderCompilers: Display: Material Total Translate Time: 0.43 s
+LogShaderCompilers: Display: Material Translation Only: 0.39 s (91%)
+LogShaderCompilers: Display: Material DDC Serialization Only: 0.01 s (1%)
+LogShaderCompilers: Display: Material Cache Hits: 31 (50%)
+LogShaderCompilers: Display: ================================================
+LogAssetRegistryGenerator: Display: Saving asset registry v22.
+LogAssetRegistryGenerator: Display: Generated development asset registry C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Saved/Cooked/Android_ASTC/WattleviewGrove/Metadata/DevelopmentAssetRegistry.bin num assets 939, size is 998.71kb, XxHash64[LE] = 0xC239083CBB6482C5, waited on hash 0.00 seconds
+LogAssetRegistryGenerator: Display: Generated asset registry num assets 898, size is 563.46kb
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'WattleviewGrove' (SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 164, Unique Shadermaps: 150 (91.46%)
+LogShaderLibrary: Display: Total Shaders: 2541, Unique Shaders: 2079 (81.82%)
+LogShaderLibrary: Display: Total Shader Size: 15.56mb, Unique Shaders Size: 14.09mb (90.57%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 11
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 244
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     43, 28, 20, 15, 15, 14, 14, 14, 11, 11
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Pixel: 1665 shaders (80.09%), compressed size: 12.48 MB (7.68 KB avg per shader), uncompressed size: 49.11 MB (30.20 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 269 shaders (12.94%), compressed size: 1.09 MB (4.17 KB avg per shader), uncompressed size: 3.86 MB (14.68 KB avg per shader)
+LogShaderLibrary: Display: SF_Compute: 145 shaders (6.97%), compressed size: 0.51 MB (3.60 KB avg per shader), uncompressed size: 1.86 MB (13.17 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/Saved/Shaders/SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID/ShaderDebug-WattleviewGrove-SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID/Dump.txt'
+LogShaderLibrary: Display: =================
+LogCook: Display: Dependent plugin "SteamShared" referenced by "EOS Shared" wasn't found in enabled plugins list when creating cook metadata file... skipping
+LogCook: Display: Dependent plugin "ConcertSyncClient" referenced by "Live Link" wasn't found in enabled plugins list when creating cook metadata file... skipping
+LogCook: Display: Finalize package store(s)...
+LogCook: Display: Cook by the book total time in tick 34.781609s total time 36.494884
+LogCook: Display: Peak Used virtual 2439 MiB Peak Used physical 2562 MiB
+LogCook: Display: Packages Cooked: 875, Packages Incrementally Skipped: 0, Packages Skipped by Platform: 41, Total Packages: 916
+LogCookStats: Display: Hierarchy Timer Information:
+LogCookStats: Display:   Root: 0.000s (0)
+LogCookStats: Display:     CleanSandbox: 0.078s (1)
+LogCookStats: Display:     CollectFilesToCook: 0.005s (1)
+LogCookStats: Display:       CookModificationDelegate: 0.000s (1)
+LogCookStats: Display:     GenerateLongPackageName: 0.001s (1)
+LogCookStats: Display:     TickMainCookLoop: 34.782s (3)
+LogCookStats: Display:       PumpPollables: 0.015s (9)
+LogCookStats: Display:       PumpRequests: 0.023s (29)
+LogCookStats: Display:       LoadPackageForCooking: 5.231s (4436)
+LogCookStats: Display:       ValidateSourcePackage: 0.000s (916)
+LogCookStats: Display:       SavingPackages: 14.285s (1630)
+LogCookStats: Display:         PollPendingCookedPlatformDatas: 2.635s (7117)
+LogCookStats: Display:         PrepareSave: 3.648s (6378)
+LogCookStats: Display:         PrecachePlatformDataForNextPackage: 4.991s (915)
+LogCookStats: Display:           PrepareSave: 4.990s (1300)
+LogCookStats: Display:         SaveCookedPackage: 2.888s (916)
+LogCookStats: Display:           GEditorSavePackage: 2.754s (882)
+LogCookStats: Display:             VerifyCanCookPackage: 0.012s (875)
+LogCookStats: Display:         ClearAllCachedCookedPlatformData: 0.067s (916)
+LogCookStats: Display:       PostLoadPackageFixup: 0.000s (2)
+LogCookStats: Display:       WaitForAsync: 14.663s (420376)
+LogCookStats: Display:     CookByTheBookFinished: 0.222s (1)
+LogCookStats: Display:       SavingCurrentIniSettings: 0.034s (1)
+LogCookStats: Display:         ProcessingAccessedStrings: 0.002s (1)
+LogCookStats: Display:       ChunkGeneration: 0.013s (1)
+LogCookStats: Display:       CalculateReferencedSet: 0.000s (1)
+LogCookStats: Display:       FinishPopulateShaderLibrary: 0.001s (1)
+LogCookStats: Display:       GeneratorPreSave: 0.000s (1)
+LogCookStats: Display:       BuildChunkManifest: 0.027s (1)
+LogCookStats: Display:         FixupPackageDependenciesForChunks: 0.007s (1)
+LogCookStats: Display:       SaveManifests: 0.000s (1)
+LogCookStats: Display:       SaveAssetRegistry: 0.054s (1)
+LogCookStats: Display:       WriteCookerOpenOrder: 0.039s (1)
+LogCookStats: Display:       WriteCookMetadata: 0.002s (1)
+LogCookStats: Display:       WriteReferencedSet: 0.001s (1)
+LogCookStats: Display:       FinalizePackageStore: 0.002s (1)
+LogCookStats: Display: Misc Cook Stats
+LogCookStats: Display: ===============
+LogCookStats: Display: Niagara
+LogCookStats: Display:     NiagaraScriptTranslationCount=0
+LogCookStats: Display:     NiagaraCpuScriptCompileCount=0
+LogCookStats: Display:     NiagaraCpuScriptDdcCacheHitCount=18
+LogCookStats: Display:     NiagaraCpuScriptDdcCacheMissCount=0
+LogCookStats: Display:     NiagaraGpuScriptCompileCount=0
+LogCookStats: Display:     NiagaraGpuScriptDdcCacheHitCount=0
+LogCookStats: Display:     NiagaraGpuScriptDdcCacheMissCount=0
+LogCookStats: Display:     NiagaraSystemWaitForCompilationCompleteTime=0.000136
+LogCookStats: Display: ComputeKernelShader.Misc
+LogCookStats: Display:     ShadersCompiled=0
+LogCookStats: Display: NiagaraShader.Misc
+LogCookStats: Display:     ShadersCompiled=0
+LogCookStats: Display: ShaderCompiler
+LogCookStats: Display:     BlockingTimeSec=0.000093
+LogCookStats: Display:     AsyncCompileTimeSec=303.645896
+LogCookStats: Display:     GlobalBeginCompileShaderTimeSec=0.445123
+LogCookStats: Display:     GlobalBeginCompileShaderCalls=1830
+LogCookStats: Display:     ProcessAsyncResultsTimeSec=0.430660
+LogCookStats: Display: GlobalShader.Misc
+LogCookStats: Display:     ShadersCompiled=0
+LogCookStats: Display: Material
+LogCookStats: Display:     FinishCacheShadersSec=1.514648
+LogCookStats: Display: Package.Load
+LogCookStats: Display:     NumRequestedLoads=3284
+LogCookStats: Display:     NumPackagesLoaded=3843
+LogCookStats: Display:     NumInlineLoads=559
+LogCookStats: Display:     LoadPackageTimeSec=5.707010
+LogCookStats: Display: Package.Save
+LogCookStats: Display:     NumPackagesIncrementallySkipped=0
+LogCookStats: Display:     NumPackagesSaved=882
+LogCookStats: Display:     SavePackageTimeSec=2.595802
+LogCookStats: Display:     TagPackageExportsPresaveTimeSec=0.000000
+LogCookStats: Display:     TagPackageExportsTimeSec=0.000000
+LogCookStats: Display:     FullyLoadLoadersTimeSec=0.000000
+LogCookStats: Display:     ResetLoadersTimeSec=0.000000
+LogCookStats: Display:     TagPackageExportsGetObjectsWithOuter=0.000000
+LogCookStats: Display:     TagPackageExportsGetObjectsWithMarks=0.000000
+LogCookStats: Display:     SerializeImportsTimeSec=0.000000
+LogCookStats: Display:     SortExportsSeekfreeInnerTimeSec=0.000000
+LogCookStats: Display:     SerializeExportsTimeSec=0.000000
+LogCookStats: Display:     SerializeBulkDataTimeSec=0.010770
+LogCookStats: Display:     AsyncWriteTimeSec=0.000000
+LogCookStats: Display:     MBWritten=0.000000
+LogCookStats: Display: CookOnTheFlyServer
+LogCookStats: Display:     PeakRequestQueueSize=915
+LogCookStats: Display:     PeakLoadQueueSize=96
+LogCookStats: Display:     PeakSaveQueueSize=49
+LogCookStats: Display: Package.DifferentPackagesSizeMBPerAsset
+LogCookStats: Display: Package.NumberOfDifferencesInPackagesPerAsset
+LogCookStats: Display: Package.PackageDifferencesSizeMBPerAsset
+LogCookStats: Display: Package.DiffTotal
+LogCookStats: Display:     NumberOfDifferentPackages=0
+LogCookStats: Display:     DifferentPackagesSizeMB=0.000000
+LogCookStats: Display:     NumberOfDifferencesInPackages=0
+LogCookStats: Display:     PackageDifferencesSizeMB=0.000000
+LogCookStats: Display: UnversionedProperties
+LogCookStats: Display:     SavedStructs=0
+LogCookStats: Display:     SavedMB=0
+LogCookStats: Display:     EquivalentTaggedMB=0
+LogCookStats: Display:     CompressionRatio=-nan(ind)
+LogCookStats: Display:     BitfieldWasteKB=0
+LogCookStats: Display:
+LogCookStats: Display: Cook Profile
+LogCookStats: Display: ============
+LogCookStats: Display:  0.CookWallTimeSec=45.030985
+LogCookStats: Display:  0. 0.StartupWallTimeSec=7.541691
+LogCookStats: Display:  0. 1.StartCookByTheBookTimeSec=2.340522
+LogCookStats: Display:  0. 1. 0.BlockOnAssetRegistryTimeSec=0.039097
+LogCookStats: Display:  0. 1. 1.GameCookModificationDelegateTimeSec=0.000061
+LogCookStats: Display:  0. 2.TickCookOnTheSideTimeSec=31.764519
+LogCookStats: Display:  0. 2. 0.TickCookOnTheSideLoadPackagesTimeSec=5.233075
+LogCookStats: Display:  0. 2. 1.TickCookOnTheSideSaveCookedPackageTimeSec=2.887822
+LogCookStats: Display:  0. 2. 1. 0.TickCookOnTheSideResolveRedirectorsTimeSec=0.000000
+LogCookStats: Display:  0. 2. 2.TickCookOnTheSidePrepareSaveTimeSec=8.639234
+LogCookStats: Display:  0. 3.TickLoopGCTimeSec=0.141187
+LogCookStats: Display:  0. 4.TickLoopRecompileShaderRequestsTimeSec=0.000000
+LogCookStats: Display:  0. 5.TickLoopShaderProcessAsyncResultsTimeSec=0.006176
+LogCookStats: Display:  0. 6.TickLoopProcessDeferredCommandsTimeSec=0.000014
+LogCookStats: Display:  0. 7.TickLoopTickCommandletStatsTimeSec=0.000003
+LogCookStats: Display:  0. 8.TickLoopFlushRenderingCommandsTimeSec=0.009166
+LogCookStats: Display:  0. 9.ShaderFlushTimeSec=0.000000
+LogCookStats: Display:  0. 10.ValidationTimeSec=0.000296
+LogCookStats: Display:  1.CookParameters=
+LogCookStats: Display:  1. 0.TargetPlatforms=Android_ASTC
+LogCookStats: Display:  1. 1.CookProject=WattleviewGrove
+LogCookStats: Display:  1. 2.CookCultures=
+LogCookStats: Display:  1. 3.IsCookAll=false
+LogCookStats: Display:  1. 4.IsCookOnTheFly=false
+LogCookStats: Display:  1. 5.IsIterativeCook=false
+LogCookStats: Display:  1. 6.IsUnversioned=true
+LogCookStats: Display:  1. 7.CookLabel=
+LogCookStats: Display:  1. 8.IsFastCook=false
+LogCookStats: Display:
+LogCookStats: Display: DDC Summary Stats
+LogCookStats: Display: =================
+LogCookStats: Display: BackEnd         =InstalledDerivedDataBackendGraph
+LogCookStats: Display: HasLocalCache   =      true
+LogCookStats: Display: HasSharedCache  =     false
+LogCookStats: Display: HasCloudCache   =     false
+LogCookStats: Display: HasZenCache     =      true
+LogCookStats: Display: TotalGetHits    =      6785
+LogCookStats: Display: TotalGetMisses  =       148
+LogCookStats: Display: TotalGets       =      6933
+LogCookStats: Display: TotalGetHitPct  =  0.978653
+LogCookStats: Display: GetMissPct      =  0.021347
+LogCookStats: Display: TotalPutHits    =       135
+LogCookStats: Display: TotalPutMisses  =         0
+LogCookStats: Display: TotalPuts       =       135
+LogCookStats: Display: TotalPutHitPct  =  1.000000
+LogCookStats: Display: PutMissPct      =  0.000000
+LogCookStats: Display: LocalGetHits    =      6215
+LogCookStats: Display: LocalGetMisses  =       148
+LogCookStats: Display: LocalGetTotal   =      6363
+LogCookStats: Display: LocalGetHitPct  =  0.976741
+LogCookStats: Display: SharedGetHits   =         0
+LogCookStats: Display: SharedGetTotal  =         0
+LogCookStats: Display: SharedGetHitPct =  0.000000
+LogCookStats: Display: ZenLocalGetHits =      6215
+LogCookStats: Display: ZenLocalGetTotal=      6363
+LogCookStats: Display: ZenLocalGetHitPct=  0.976741
+LogCookStats: Display: ZenRemoteGetHits=         0
+LogCookStats: Display: ZenRemoteGetTotal=         0
+LogCookStats: Display: ZenRemoteGetHitPct=  0.000000
+LogCookStats: Display: ZenRemoteReadSpeed=  0.000000
+LogCookStats: Display: ZenRemoteWriteSpeed=  0.000000
+LogCookStats: Display: ZenRemoteLatency=  0.000000
+LogCookStats: Display: CloudGetHits    =         0
+LogCookStats: Display: CloudGetTotal   =         0
+LogCookStats: Display: CloudGetHitPct  =  0.000000
+LogCookStats: Display: LocalLatency    =  0.321432
+LogCookStats: Display: LocalReadSpeed  = 62.827465
+LogCookStats: Display: LocalWriteSpeed =  9.353862
+LogCookStats: Display: SharedLatency   =  0.000000
+LogCookStats: Display: SharedReadSpeed =  0.000000
+LogCookStats: Display: SharedWriteSpeed=  0.000000
+LogCookStats: Display: CloudLatency    =  0.000000
+LogCookStats: Display: CloudReadSpeed  =  0.000000
+LogCookStats: Display: CloudWriteSpeed =  0.000000
+LogCookStats: Display:
+LogCookStats: Display: DDC Resource Stats
+LogCookStats: Display: =======================================================================================================
+LogCookStats: Display: Asset Type                          Total Time (Sec)  GameThread Time (Sec)  Assets Built  MB Processed
+LogCookStats: Display: ----------------------------------  ----------------  ---------------------  ------------  ------------
+LogCookStats: Display: MaterialShader                                  0.63                   0.88            61         13.21
+LogCookStats: Display: BulkDataList                                    0.09                   0.00             0          0.60
+LogCookStats: Display: Shader                                          0.08                   0.00            54          8.01
+LogCookStats: Display: StaticMesh                                      0.04                   0.10             0         15.14
+LogCookStats: Display: Texture                                         0.04                   0.59             0        173.93
+LogCookStats: Display: CardRepresentation                              0.01                   0.00             0          0.03
+LogCookStats: Display: MaterialTranslation                             0.01                   0.00            20          0.32
+LogCookStats: Display: NavCollision                                    0.01                   0.00             0          0.58
+LogCookStats: Display: BodySetup                                       0.00                   0.00             0          2.89
+LogCookStats: Display: GROOMBINDING                                    0.00                   0.00             0         12.51
+LogCookStats: Display: GlobalShader                                    0.00                   0.01             0          7.99
+LogCookStats: Display: STREAMEDAUDIO                                   0.00                   0.00             0          0.09
+LogCookStats: Display: GROOM                                           0.00                   0.00             0         28.34
+LogCookStats: Display: SkeletalMesh                                    0.00                   0.00             0        101.17
+LogCookStats: Display: NiagaraScript                                   0.00                   0.00             0          0.09
+LogCookStats: Display: Audio                                           0.00                   0.00             0          0.08
+LogCookStats: Display: AnimationSequence                               0.00                   0.00             0          0.10
+LogCookStats: Display: CKERSM                                          0.00                   0.00             0          0.29
+LogCookStats: Display: BulkDataPayloadId                               0.00                   0.00             0          0.00
+LogPackageBuildDependencyTracker: Display: Package Accesses (479 referencing packages with a total of 5641 unique accesses)
+LogConfigBuildDependencyTracker: Display: Config Accesses (612 referencing packages with a total of 4187 unique accesses). 1652 unique accesses that were not associated with a package.
+LogCook: Display: Done!
+LogSavePackage: Display: Took 0.001461s to verify the EDL loading graph.
+LogInit: Display:
+LogInit: Display: Warning/Error Summary (Unique only)
+LogInit: Display: -----------------------------------
+LogInit: Display: LogConfig: Warning: GConfig::Find attempting to access config with non-normalized path C:\Users\homie\AppData\Local\WattleviewGrove\cook_cvars.ini. Please use FConfigCacheIni::NormalizeConfigIniPath (which would make generate C:/Users/homie/AppData/Local/WattleviewGrove/cook_cvars.ini) before accessing INI files through ConfigCache.
+LogInit: Display: LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogInit: Display: LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (PassthroughButton)  does not have a valid matching component!
+LogInit: Display: LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (RestartButton)  does not have a valid matching component!
+LogInit: Display: LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (ResetOrientationButton)  does not have a valid matching component!
+LogInit: Display: LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (ExitButton)  does not have a valid matching component!
+LogInit: Display: LogShaderCompilers: Warning: Failed to compile Material /DatasmithContent/Materials/StdTranslucent/M_StdTranslucentFrostedGlass.M_StdTranslucentFrostedGlass for platform SF_VULKAN_ES31_ANDROID, Default Material will be used in game.
+C:\Program Files\Epic Games\UE_5.7\Engine\Shaders\Private\MaterialTemplate.ush(3702,8): Shader TMobileBasePassPSTLightMapPolicyLQLOCAL_LIGHTS_DISABLED, Permutation 0, VF FLocalVertexFactory:
+	/Engine/Generated/Material.ush:3702:8: error: use of undeclared identifier 'DecodeSceneColorForMaterialNode'
+return DecodeSceneColorForMaterialNode(NewUV);
+       ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Shaders\Private\MaterialTemplate.ush(3719,13): Shader TMobileBasePassPSTLightMapPolicyLQLOCAL_LIGHTS_DISABLED, Permutation 0, VF FLocalVertexFactory:
+	/Engine/Generated/Material.ush:3719:13: error: use of undeclared identifier 'DecodeSceneColorForMaterialNode'
+CurColor += DecodeSceneColorForMaterialNode(NewUV);
+            ^
+
+LogInit: Display: LogMaterial: Warning: Cooking a material resource (in M_StdTranslucentFrostedGlass hierarchy) that doesn't have a valid ShaderMap! Shadermap pointer is null.
+LogInit: Display:
+LogInit: Display: Success - 0 error(s), 13 warning(s)
+LogInit: Display:
+
+Execution of commandlet took:  37.50 seconds
+LogShaderCompilers: Display: Shaders left to compile 0
+Took 48.11s to run UnrealEditor-Cmd.exe, ExitCode=0
+Cook command time: 48.12 s
+********** COOK COMMAND COMPLETED **********
+********** STAGE COMMAND STARTED **********
+Creating UECommandLine.txt
+Creating Staging Manifest...
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Localization\Editor.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Localization\Keywords.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Localization\WordCount.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseEditor.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Localization\PortableObjectImport.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BasePakFileRules.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Localization\RepairData.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseSourceControlSettings.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseEditorSettings.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Localization\Category.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Localization\Engine.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseLightmass.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Localization\PortableObjectExport.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseEditorKeyBindings.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Localization\PropertyNames.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Localization\ToolTips.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseUnrealInsightsSettings.ini
+Excluding config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseEditorPerProjectUserSettings.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\ConfigRedirects.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseGame.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseEngine.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseScalability.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseRuntimeOptions.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\VulkanPC\DataDrivenPlatformInfo.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Android\AndroidEngine.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\PluginBase.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\ConsoleVariables.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseMaterialExpressions.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseInstallBundle.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Android\BaseAndroidGame.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Android\BaseAndroidEngine.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Android\AndroidScalability.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Android\DataDrivenPlatformInfo.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Android\BaseAndroidInstallBundle.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Android\BaseAndroidInput.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseDeviceProfiles.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseCompat.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Base.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseInput.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseHardware.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\BaseGameUserSettings.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Layouts\UE4ClassicLayout.ini
+Including config file C:\Program Files\Epic Games\UE_5.7\Engine\Config\Layouts\DefaultLayout.ini
+Excluding config file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Config\DefaultEditor.ini
+Including config file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Config\DefaultInput.ini
+Including config file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Config\DefaultGame.ini
+Including config file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Config\Android\AndroidEngine.ini
+Including config file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Config\DefaultEngine.ini
+Cleaning Stage Directory: C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\StagedBuilds\Android_ASTC
+Creating pak using staging manifest.
+DumpManifest: C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\PrePak_Android_ASTC_NonUFSFiles.txt, NumItems: 13
+DumpManifest: C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\PrePak_Android_ASTC_NonUFSFilesDebug.txt, NumItems: 5
+DumpManifest: C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\PrePak_Android_ASTC_UFSFiles.txt, NumItems: 3684
+Excluding C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\Engine\Content\EngineMaterials\DefaultBloomKernel.uasset from pak files
+Excluding C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\Engine\Content\EngineMaterials\DefaultBloomKernel.uexp from pak files
+Excluding C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\Engine\Content\EngineMaterials\PPM_DefaultCalibrationColor.uasset from pak files
+Excluding C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\Engine\Content\EngineMaterials\DefaultCalibrationColor.uasset from pak files
+Excluding C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\Engine\Content\EngineMaterials\DefaultCalibrationColor.uexp from pak files
+Excluding C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\Engine\Content\EngineMaterials\DefaultCalibrationGrayscale.uasset from pak files
+Excluding C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\Engine\Content\EngineMaterials\DefaultCalibrationGrayscale.uexp from pak files
+Excluding C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\Engine\Content\EngineMaterials\PPM_DefaultCalibrationColor.uexp from pak files
+Excluding C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\Engine\Content\EngineMaterials\PPM_DefaultCalibrationGrayscale.uasset from pak files
+Excluding C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\Engine\Content\EngineMaterials\PPM_DefaultCalibrationGrayscale.uexp from pak files
+Using 0 pak order files:
+Running UnrealPak with arguments: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject"  -cryptokeys="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\WattleviewGrove\Metadata\Crypto.json" -unattended -patchpaddingalign=0 -AlignForMemoryMapping=16 -compressionformats=Oodle -compresslevel=4 -compressmethod=Mermaid  -platform=Android  -CreateMultiple="C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\PakCommands.txt"
+Running: C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\Win64\UnrealPak.exe "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject"  -cryptokeys="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\WattleviewGrove\Metadata\Crypto.json" -unattended -patchpaddingalign=0 -AlignForMemoryMapping=16 -compressionformats=Oodle -compresslevel=4 -compressmethod=Mermaid  -platform=Android  -CreateMultiple="C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\PakCommands.txt"
+LogPakFile: Display: ProjectDir: ../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/
+LogPakFile: Display: Parsing crypto keys from a crypto key cache file
+LogPakFile: Display: CompressionFormats in priority order: Oodle, Zlib
+LogPakFile: Display: Oodle enabled on 'NoPluginCompression' files
+LogPakFile: Display: Loading response file C:\Program Files\Epic Games\UE_5.7\Engine\Programs\AutomationTool\Saved\ResponseFiles\PakList_WattleviewGrove-Android_ASTC.txt
+LogPakFile: Display: Added 1673 entries to add to pak file.
+LogPakFile: Display: Collecting files to add to pak file...
+LogPakFile: Display: Collected 1673 files in 0.01s.
+LogPakFile: Display: Creating pak C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Saved/StagedBuilds/Android_ASTC/WattleviewGrove/Content/Paks/WattleviewGrove-Android_ASTC.pak.
+OodleDataCompression: Display: Oodle v2.9.14 format for pak/iostore with method=Mermaid, level=4=Normal
+LogPakFile: Display: Created pak file: C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Saved/StagedBuilds/Android_ASTC/WattleviewGrove/Content/Paks/WattleviewGrove-Android_ASTC.pak
+LogPakFile: Display: CompressionFormat 0 [Oodle] : 359 files, 22075748 -> 9086242 bytes
+LogPakFile: Display: CompressionFormat 2 [None] : 1314 files, 1177344 -> 1177344 bytes
+LogPakFile: Display: Added 1673 files, 10492750 bytes total
+LogPakFile: Display: PrimaryIndex size: 22886 bytes
+LogPakFile: Display: PathHashIndex size: 51316 bytes
+LogPakFile: Display: FullDirectoryIndex size: 54380 bytes
+LogPakFile: Display: Compression summary: 41.16% of original size. Compressed Size 9086242 bytes, Original Size 22075748 bytes.
+LogPakFile: Display: Encryption - DISABLED
+LogPakFile: Display:
+LogPakFile: Display: Writer and Compression Threads exited.
+LogPakFile: Display: UnrealPak executed in 0.195950 seconds
+Took 1.05s to run UnrealPak.exe, ExitCode=0
+Running UnrealPak with arguments: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject" -CreateGlobalContainer="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\StagedBuilds\Android_ASTC\WattleviewGrove\Content\Paks\global.utoc" -PackageStoreManifest="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\WattleviewGrove\Metadata\packagestore.manifest" -CookedDirectory="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC" -Commands="C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\IoStoreCommands.txt" -ScriptObjects="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\WattleviewGrove\Metadata\scriptobjects.bin" -patchpaddingalign=0 -AlignForMemoryMapping=16 -compressionformats=Oodle -compresslevel=4 -compressmethod=Mermaid   -cryptokeys="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\WattleviewGrove\Metadata\Crypto.json" -compressionMinBytesSaved=1024 -compressionMinPercentSaved=5 -WriteBackMetadataToAssetRegistry=Disabled -platform=Android  -unattended
+Running: C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\Win64\UnrealPak.exe "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject" -CreateGlobalContainer="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\StagedBuilds\Android_ASTC\WattleviewGrove\Content\Paks\global.utoc" -PackageStoreManifest="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\WattleviewGrove\Metadata\packagestore.manifest" -CookedDirectory="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC" -Commands="C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\IoStoreCommands.txt" -ScriptObjects="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\WattleviewGrove\Metadata\scriptobjects.bin" -patchpaddingalign=0 -AlignForMemoryMapping=16 -compressionformats=Oodle -compresslevel=4 -compressmethod=Mermaid   -cryptokeys="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\WattleviewGrove\Metadata\Crypto.json" -compressionMinBytesSaved=1024 -compressionMinPercentSaved=5 -WriteBackMetadataToAssetRegistry=Disabled -platform=Android  -unattended
+LogPakFile: Display: ProjectDir: ../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/
+LogIoStore: Display: ==================== IoStore Utils ====================
+LogIoStore: Display: Parsing crypto keys from a crypto key cache file 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC\WattleviewGrove\Metadata\Crypto.json'
+LogIoStore: Display: Container signing - DISABLED
+LogIoStore: Display: Directory index - ENABLED
+LogIoStore: Display: Using compression format 'Oodle'
+LogConfig: Display: Read in platform Android ini files took 0.03 seconds
+LogIoStore: Display: Using memory mapping alignment '16'
+LogIoStore: Display: Using compression block size '65536'
+LogIoStore: Display: Using compression block alignment '0'
+LogIoStore: Display: Using compression min bytes saved '1024'
+LogIoStore: Display: Using compression min percent saved '5'
+LogIoStore: Display: Using max partition size '0'
+LogIoStore: Display: Not using DDC for compression
+LogIoStore: Display: Using command list file: 'C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\IoStoreCommands.txt'
+LogIoStore: Display: Selected Oodle level 4 (Normal) from command line for shaders
+LogIoStore: Display: Fetched 882 oplog items from Manifest in 0.00 seconds
+LogIoStore: Display: Parsed 882 oplog items 0.00 seconds, 1134 chunks
+LogIoStore: Display: Using input asset registry: C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Saved/Cooked/Android_ASTC/WattleviewGrove/Metadata/DevelopmentAssetRegistry.bin
+LogIoStore: Display: Loaded 252 chunk hashes from AssetRegistry in 0.01 seconds, 252 hashes updated in 0.00 seconds
+LogIoStore: Display: Searching for cooked assets in folder 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\Cooked\Android_ASTC'
+LogIoStore: Display: Found '2013' files
+LogIoStore: Display: Creating container targets...
+OodleDataCompression: Display: Oodle v2.9.14 format for pak/iostore with method=Mermaid, level=4=Normal
+LogIoStore: Display: Parsing packages...
+LogIoStore: Display: Reading package assets...
+LogIoStore: Display: Packages read 870 files in 0.01 seconds, 2,061,507 total bytes, 180,884,722 bytes per second
+LogIoStore: Display: Processing shader libraries, compressing with Oodle Mermaid, level 4 (Normal)
+LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 180 groups (69 of them didn't need new indices), average uncompressed size 148498 bytes, min 493 bytes, max 963055 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+LogIoStore: Display: Global-SF_VULKAN_ES31_ANDROID(VULKAN_ES3_1_ANDROID): Recompressed 2018 shaders as 180 groups. Library size changed from 7644 KB (3.41 : 1 ratio) to 4825 KB (5.41 : 1 ratio), 63.13% of previous.
+LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 221 groups (73 of them didn't need new indices), average uncompressed size 260138 bytes, min 329 bytes, max 1022944 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+LogIoStore: Display: WattleviewGrove-SF_VULKAN_ES31_ANDROID(VULKAN_ES3_1_ANDROID): Recompressed 2079 shaders as 221 groups. Library size changed from 14428 KB (3.89 : 1 ratio) to 9420 KB (5.96 : 1 ratio), 65.29% of previous.
+LogIoStore: Display: Shaders processed in 0.30 seconds
+LogIoStore: Display: Initialized WriteRequestManager with MaxConcurrentSourceReads=8 (16 cores), MaxSourceBufferMemory=3072MiB
+LogIoStore: Display: Processing redirects...
+LogIoStore: Display: Creating disk layout...
+LogIoStore: Display: Ordered 870 packages using fallback bundle order
+LogIoStore: Display: Serializing container(s)...
+LogIoStore: Display: Writing and compressing took 0.56 seconds, writes to disk took 0.22 seconds for 239,420,912 bytes @ 1,073,880,527 bytes per second.
+LogIoStore: Display: global: Found perfect hashmap for 1 items.
+LogIoStore: Display: WattleviewGrove-Android_ASTC: Found perfect hashmap for 1533 items.
+LogIoStore: Display: Finalize took 0.0 seconds for 2 writers to write 230,794 bytes, 28,377,125 bytes per second
+LogIoStore: Display: Writing tocs... [Physical: 825 MiB, Virtual: 3538 MiB]
+LogIoStore: Display: 252 / 1,534 hashes were loaded from the hash database, by type:
+LogIoStore: Display:     BulkData                   251
+LogIoStore: Display:     OptionalBulkData           1
+LogIoStore: Display: 1,122 / 1,534 chunks attempted to compress, by type:
+LogIoStore: Display:     ExportBundleData           870 / 870
+LogIoStore: Display:     BulkData                   251 / 251
+LogIoStore: Display:     OptionalBulkData           1 / 1
+LogIoStore: Display:     MemoryMappedBulkData       0 / 7
+LogIoStore: Display:     ScriptObjects              0 / 1
+LogIoStore: Display:     ContainerHeader            0 / 1
+LogIoStore: Display:     ShaderCodeLibrary          0 / 2
+LogIoStore: Display:     ShaderCode                 0 / 401
+LogIoStore: Display: Source bytes read:
+LogIoStore: Display:     Zen:                                  0
+LogIoStore: Display:     Loose File:                 620,081,978
+LogIoStore: Display:         ExportBundleData        326,661,714 bytes over 1,740 reads
+LogIoStore: Display:         BulkData                263,271,240 bytes over 251 reads
+LogIoStore: Display:         OptionalBulkData         29,855,296 bytes over 1 reads
+LogIoStore: Display:         MemoryMappedBulkData        293,728 bytes over 14 reads
+LogIoStore: Display:     Memory:                      29,512,390
+LogIoStore: Display:         ShaderCodeLibrary           337,432 bytes over 4 reads
+LogIoStore: Display:         ShaderCode               29,174,958 bytes over 802 reads
+LogIoStore: Display: Calculating stats...
+LogIoStore: Display:
+LogIoStore: Display: Container Summary
+LogIoStore: Display: ==================
+LogIoStore: Display:
+LogIoStore: Display: Container                                               Flags      Chunk(s) #       TOC (KiB)       Raw Size (MiB)           Size (MiB)
+LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+LogIoStore: Display: global                                              -/-/-/-/-               1            0.68                 2.61                 2.61 -
+LogIoStore: Display: WattleviewGrove-Android_ASTC                        C/-/-/I/-            1533          224.70               451.00               225.72 (49.95% Oodle)
+LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+LogIoStore: Display: Total                                                                    1534          225.38               453.60               228.33
+LogIoStore: Display:
+LogIoStore: Display: ** Flags: (C)ompressed / (E)ncrypted / (S)igned) / (I)ndexed) / (O)nDemand **
+LogIoStore: Display:
+LogIoStore: Display: Compression block padding:     0.00 MiB
+LogIoStore: Display:
+LogIoStore: Display: Container Directory Index
+LogIoStore: Display: ==========================
+LogIoStore: Display:
+LogIoStore: Display: Container                                          Size (KiB)
+LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+LogIoStore: Display: global                                                   0.00
+LogIoStore: Display: WattleviewGrove-Android_ASTC                            53.41
+LogIoStore: Display:
+LogIoStore: Display: Container Patch Report
+LogIoStore: Display: ========================
+LogIoStore: Display:
+LogIoStore: Display: Container                                             Total #       Modified #          Added #   Modified (MiB)      Added (MiB)
+LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+LogIoStore: Display: global                                                      1                0                0             0.00             0.00
+LogIoStore: Display: WattleviewGrove-Android_ASTC                             1533                0             1533             0.00           225.72
+LogIoStore: Display:
+LogIoStore: Display: PackageStore
+LogIoStore: Display: =============
+LogIoStore: Display:
+LogIoStore: Display: Container                                          Size (KiB)      Packages #     Localized #
+LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+LogIoStore: Display: WattleviewGrove-Android_ASTC                               26             870               0
+LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+LogIoStore: Display: Total                                                      26             870               0
+LogIoStore: Display:
+LogIoStore: Display:
+LogIoStore: Display: Input:       870 Packages
+LogIoStore: Display: Input:    155.76 MiB UExp
+LogIoStore: Display: Input:      1.97 MiB UAsset
+LogIoStore: Display: Input:    279.69 MiB UBulk
+LogIoStore: Display: Input:      4.71 MiB for 180 Global shaders
+LogIoStore: Display: Input:      1.15 MiB for 81 Shared shaders
+LogIoStore: Display: Input:      3.04 KiB for 2 Unique shaders
+LogIoStore: Display: Input:      8.05 MiB for 138 Inline shaders
+LogIoStore: Display:
+LogIoStore: Display: Output:    22298 Name map entries
+LogIoStore: Display: Output:     1126 Imported package entries
+LogIoStore: Display: Output:      528 Packages without imports
+LogIoStore: Display: Output:        0 Public runtime script objects
+LogIoStore: Display: Output:     1.44 MiB HeaderData
+LogIoStore: Display: Output:     2.61 MiB InitialLoadData
+LogIoStore: Display:
+LogIoStore: Display: Success
+LogPakFile: Display: UnrealPak executed in 1.068885 seconds
+Took 1.36s to run UnrealPak.exe, ExitCode=0
+DumpManifest: C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\FinalCopyAndroid_UFSFiles.txt, NumItems: 3685
+DumpManifest: C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\FinalCopyAndroid_NonUFSFiles.txt, NumItems: 13
+DumpManifest: C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\FinalCopyAndroid_NonUFSFilesDebug.txt, NumItems: 5
+Copying NonUFSFiles to staging directory: C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\StagedBuilds\Android_ASTC
+Copying DebugFiles to staging directory: C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\StagedBuilds\Android_ASTC
+Stage command time: 3.41 s
+********** STAGE COMMAND COMPLETED **********
+********** PACKAGE COMMAND STARTED **********
+BaseApkName = C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Binaries/Android\WattleviewGrove.apk
+Creating C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\StagedBuilds\Android_ASTC.obb from C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\StagedBuilds\Android_ASTC
+[1/1] Adding Engine/Binaries/ThirdParty/Vulkan/Android/16kb_page_support.patch to OBB
+[2/2] Adding Engine/Config/StagedBuild_WattleviewGrove.ini to OBB
+[3/3] Adding Engine/Content/Renderer/TessellationTable.bin to OBB
+[4/4] Adding Engine/Content/SlateDebug/Fonts/LastResort.tps to OBB
+[5/5] Adding Engine/Content/SlateDebug/Fonts/LastResort.ttf to OBB
+[6/6] Adding Engine/Extras/GPUDumpViewer/GPUDumpViewer.html to OBB
+[7/7] Adding Engine/Extras/GPUDumpViewer/OpenGPUDumpViewer.bat to OBB
+[8/8] Adding Engine/Extras/GPUDumpViewer/OpenGPUDumpViewer.sh to OBB
+[9/9] Adding WattleviewGrove/Content/Paks/global.ucas to OBB
+[10/10] Adding WattleviewGrove/Content/Paks/global.utoc to OBB
+[11/11] Adding WattleviewGrove/Content/Paks/WattleviewGrove-Android_ASTC.pak to OBB
+[12/12] Adding WattleviewGrove/Content/Paks/WattleviewGrove-Android_ASTC.ucas to OBB
+[13/13] Adding WattleviewGrove/Content/Paks/WattleviewGrove-Android_ASTC.utoc to OBB
+AndroidPlugin: Plugins\Runtime\AndroidPermission\Source\AndroidPermission\AndroidPermission_APL.xml
+AndroidPlugin: Plugins\Online\Android\OnlineSubsystemGooglePlay\Source\OnlineSubsystemGooglePlay_UPL.xml
+AndroidPlugin: Plugins\Runtime\AndroidFileServer\Source\AndroidFileServer\AndroidFileServer_UPL.xml
+AndroidPlugin: Plugins\Runtime\GoogleCloudMessaging\Source\GoogleCloudMessaging\GoogleCloudMessaging_UPL.xml
+AndroidPlugin: Plugins\Runtime\GooglePAD\Source\GooglePAD\GooglePAD_APL.xml
+AndroidPlugin: Source\Runtime\Core\Core_APL.xml
+AndroidPlugin: Source\Runtime\Online\Voice\AndroidVoiceImpl_UPL.xml
+AndroidPlugin: Source\ThirdParty\Oculus\OculusOpenXRLoader\OculusOpenXRLoader/OculusOpenXRLoader_APL.xml
+AndroidPlugin: Source/ThirdParty/OpenXR/OpenXR_APL.xml
+AndroidPlugin: Plugins\Marketplace\PICOOpenfe9bc3609ba1V9\Source\ThirdParty\PICOMobile_APL.xml
+AndroidPlugin: Source\ThirdParty\vkquality\VKQuality_UPL.xml
+AndroidPlugin: Source\ThirdParty\libGPUCounters\libGPUCounters_UPL.xml
+AndroidPlugin: Source\ThirdParty\heapprofd\heapprofd_UPL.xml
+UPL: Engine\Plugins/Runtime/AndroidPermission/Source/AndroidPermission/AndroidPermission_APL.xml
+UPL: Engine\Plugins/Online/Android/OnlineSubsystemGooglePlay/Source/OnlineSubsystemGooglePlay_UPL.xml
+UPL: Engine\Plugins/Runtime/AndroidFileServer/Source/AndroidFileServer/AndroidFileServer_UPL.xml
+UPL: Engine\Plugins/Runtime/GoogleCloudMessaging/Source/GoogleCloudMessaging/GoogleCloudMessaging_UPL.xml
+UPL: Engine\Plugins/Runtime/GooglePAD/Source/GooglePAD/GooglePAD_APL.xml
+UPL: Engine\Source/Runtime/Core/Core_APL.xml
+UPL: Engine\Source/Runtime/Online/Voice/AndroidVoiceImpl_UPL.xml
+UPL: Engine\Source/ThirdParty/Oculus/OculusOpenXRLoader/OculusOpenXRLoader/OculusOpenXRLoader_APL.xml
+UPL: Engine\Source/ThirdParty/OpenXR/OpenXR_APL.xml
+UPL: Engine\Plugins/Marketplace/PICOOpenfe9bc3609ba1V9/Source/ThirdParty/PICOMobile_APL.xml
+UPL: Engine\Source/ThirdParty/vkquality/VKQuality_UPL.xml
+UPL: Engine\Source/ThirdParty/libGPUCounters/libGPUCounters_UPL.xml
+UPL: Engine\Source/ThirdParty/heapprofd/heapprofd_UPL.xml
+Target SDK Version 32
+Android (12470979, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: C:/Users/homie/AppData/Local/Android/Sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/windows-x86_64/bin
+Using package name: 'com.rmit.wattleviewgrove'
+GotStoreVersion found v1. (bUseChangeListAsStoreVersion=False IsBuildMachine=False EngineChangeList=0)
+Writing packageInfo pkgName:com.rmit.wattleviewgrove storeVersion:1 versionDisplayName:0.1.0 to C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Binaries\Android\packageInfo.txt
+
+====23/11/2026 11:17:07 AM====PREPARING TO MAKE APK=================================================================
+bBuildForES31: false
+bSupportsVulkan: true
+The SDK API requested 'android-35' not installed in C:\Users\homie\AppData\Local\Android\Sdk\platforms; Gradle will attempt to download it.
+Building Java with SDK API level 'android-35'
+Building with Build Tools version '36.0.0'
+
+==== Writing to OBB data file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Build\Android\src\com\rmit\wattleviewgrove\OBBData.java ====
+
+==== Writing to shim file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Build\Android\src\com\epicgames\unreal\DownloadShim.java ====
+
+==== Writing to template target file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Build\Android\src\com\rmit\wattleviewgrove\AlarmReceiver.java ====
+
+==== Writing to template target file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Build\Android\src\com\rmit\wattleviewgrove\DownloaderActivity.java ====
+
+==== Writing to template target file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Build\Android\src\com\rmit\wattleviewgrove\OBBDownloaderService.java ====
+Cleaning up files based on template dir C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Build\Android\src\com\rmit\wattleviewgrove
+bDontBundleLibrariesInAPK is set to false, due to an archive build.
+Application display name is different than last build, forcing repackage.
+UPL Init: arm64-v8a
+Android Permission Plugin Init
+Subsystem Google Play SDK Android init
+Context: 'Engine/Plugins/Online/Android/OnlineSubsystemGooglePlay/Source' using Architecture='arm64-v8a', NodeName='init', Input=''
+Variables:
+	bool bEnableGooglePlaySupport = false
+
+	bool bSupportsInAppPurchasing = false
+
+	int RequestCodeForPlayGamesActivities = 80002
+
+	string PluginDir = Engine/Plugins/Online/Android/OnlineSubsystemGooglePlay/Source
+
+	string AbsPluginDir = C:/Program Files/Epic Games/UE_5.7/Engine/Plugins/Online/Android/OnlineSubsystemGooglePlay/Source
+
+	string UnrealArch = arm64
+
+	string Architecture = arm64-v8a
+
+	string BuildDir = C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64
+
+	string AbsBuildDir = C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64
+
+
+AndroidFileServer Plugin Init
+Google Cloud Messaging init
+GCMClientSenderID set: false
+GooglePAD Plugin Init
+GooglePAD enabled: false
+Core UPL init
+Android Voice init
+OculusOpenXRLoader
+OpenXRLoader
+VKQuality init
+libGPUCounters init
+heapprofd init
+On build machine.
+OpenXR: manifest updates for com.epicgames.unreal.GameActivity
+Copying C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\StagedBuilds\Android_ASTC\UECommandLine.txt to C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\UECommandLine.txt
+
+====23/11/2026 11:17:07 AM====PREPARING NATIVE CODE=====arm64============================================================
+bPackageDataInsideApk = False
+UnrealCommandLine.txt exists...
+Copying C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Saved\StagedBuilds\Android_ASTC\UECommandLine.txt to C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\arm64\assets\UECommandLine.txt
+AddRepositories: Directory C:\Users\homie\AppData\Local\Android\Sdk\extras not found; ignored
+AARImports: com.google.android.gms, play-services-auth, 20.7.0
+AARImports: com.google.android.gms, play-services-games-v2, 19.0.0
+Copying permission_library directory to staging before build
+
+Directory C:/Program Files/Epic Games/UE_5.7/Engine/Source/ThirdParty/AndroidPermission/permission_library copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/JavaLibs/permission_library (True)
+
+==== Writing to OBB data file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\arm64\src\com\rmit\wattleviewgrove\OBBData.java ====
+
+==== OBB data file up to date so not writing. ====
+Compile SDK is 35+, adding Android Profiler access.
+
+==== Writing new GameActivity.java file to C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\arm64\src\com\epicgames\unreal\GameActivity.java ====
+
+==== Writing new GameApplication.java file to C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\arm64\src\com\epicgames\unreal\GameApplication.java ====
+Copying libVkLayer_khronos_validation.so vulkan layer from C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\ThirdParty\Vulkan\Android\arm64-v8a
+DebugVulkanLayerDirectory 
+File Engine/Plugins/Runtime/AndroidFileServer/Source/AndroidFileServer/Android/java/com/epicgames/unreal/RemoteFileManager.java copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/src/com/epicgames/unreal/RemoteFileManager.java
+File Engine/Plugins/Runtime/AndroidFileServer/Source/AndroidFileServer/Android/java/com/epicgames/unreal/IAndroidFileServerSetup.java copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/src/com/epicgames/unreal/IAndroidFileServerSetup.java
+File Engine/Plugins/Runtime/AndroidFileServer/Source/AndroidFileServer/Android/java/com/epicgames/unreal/RemoteFileManagerActivity.java copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/src/com/epicgames/unreal/RemoteFileManagerActivity.java
+File Engine/Plugins/Runtime/AndroidFileServer/Source/AndroidFileServer/Android/java/com/epicgames/unreal/RemoteFileManagerService.java copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/src/com/epicgames/unreal/RemoteFileManagerService.java
+File C:/Program Files/Epic Games/UE_5.7/Engine/Source/Runtime/Core/Private/Android/Java/ProfilerAccessor.java copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/src/com/epicgames/unreal/androidprofiling/ProfilerAccessor.java
+Copying libopenxr_loader.so
+File C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/ThirdParty/OpenXR/Android/arm64-v8a/libopenxr_loader.so copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/libs/arm64-v8a/libopenxr_loader.so
+Copying libopenxr_loader_pico.so
+File Engine/Plugins/Marketplace/PICOOpenfe9bc3609ba1V9/Source/ThirdParty/PICOOpenXRLoader/libs/arm64-v8a/libopenxr_loader_pico.so copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/libs/arm64-v8a/libopenxr_loader_pico.so
+File C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/../../../pico_splash.png does not exist, not copied!
+File C:/Program Files/Epic Games/UE_5.7/Engine/Source/ThirdParty/vkquality/libs/arm64-v8a/libvkquality.so copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/libs/arm64-v8a/libvkquality.so
+Copying libvkquality.so
+File C:/Program Files/Epic Games/UE_5.7/Engine/Source/ThirdParty/vkquality/vkq_library/vkquality/src/main/assets/vkqualitydata.vkq copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/assets/vkqualitydata.vkq
+Copying vkqualitydata.vkq
+File C:/Program Files/Epic Games/UE_5.7/Engine/Source/ThirdParty/libGPUCounters/lib/arm64-v8a/libGPUCounters.so copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/libs/arm64-v8a/libGPUCounters.so
+Copying libGPUCounters.so
+File C:/Program Files/Epic Games/UE_5.7/Engine/Source/ThirdParty/heapprofd/arm64-v8a/libheapprofd_standalone_client.so copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/libs/arm64-v8a/libheapprofd_standalone_client.so
+Copying heapprofd_standalone_client.so
+
+====23/11/2026 11:17:07 AM====PERFORMING FINAL APK PACKAGE OPERATION=====arm64===========================================
+Copying C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\arm64\AndroidManifest.xml to C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\arm64\gradle\app\src\main\AndroidManifest.xml
+Copied file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\arm64\gradle\app\src\main\jniLibs\Android.mk.
+Copied file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\arm64\gradle\app\src\main\jniLibs\Application.mk.
+Copied file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\arm64\gradle\app\src\main\jniLibs\arm64-v8a\libpsoservice.so.
+Copied file C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Android\arm64\gradle\app\src\main\jniLibs\arm64-v8a\libswappy.so.
+
+Directory Engine/Plugins/Runtime/AndroidFileServer/Source/AndroidFileServer/../AFSStub copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/gradle/AFSProject (True)
+
+Directory Engine/Plugins/Runtime/AndroidFileServer/Source/AndroidFileServer/Android copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/gradle/AFSProject/app/src/main (True)
+
+Directory C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/gradle/app/src/main/res copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/gradle/AFSProject/app/src/main/res (True)
+
+Directory C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/gradle/gradle copied to C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Android/arm64/gradle/AFSProject/gradle (True)
+
+Creating rungradle.bat to work around commandline length limit (using unused drive letter Z:)
+Making .apk with Gradle...
+Downloading https://services.gradle.org/distributions/gradle-8.7-all.zip
+......................................................................................................................................................................................................................
+Unzipping C:\Users\homie\.gradle\wrapper\dists\gradle-8.7-all\aan3ydargesu18aqyqjwhr3pc\gradle-8.7-all.zip to C:\Users\homie\.gradle\wrapper\dists\gradle-8.7-all\aan3ydargesu18aqyqjwhr3pc
+
+Welcome to Gradle 8.7!
+
+Here are the highlights of this release:
+ - Compiling and testing with Java 22
+ - Cacheable Groovy script compilation
+ - New methods in lazy collection properties
+
+For more details see https://docs.gradle.org/8.7/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+Checking the license for package Android SDK Platform 35 in C:\Users\homie\AppData\Local\Android\Sdk\licenses
+License for package Android SDK Platform 35 accepted.
+Preparing "Install Android SDK Platform 35 (revision 2)".
+"Install Android SDK Platform 35 (revision 2)" ready.
+Installing Android SDK Platform 35 in C:\Users\homie\AppData\Local\Android\Sdk\platforms\android-35
+"Install Android SDK Platform 35 (revision 2)" complete.
+"Install Android SDK Platform 35 (revision 2)" finished.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugBuildConfig
+> Task :app:compileDebugAidl
+> Task :downloader_library:preBuild UP-TO-DATE
+> Task :downloader_library:preDebugBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :permission_library:preBuild UP-TO-DATE
+> Task :permission_library:preDebugBuild UP-TO-DATE
+> Task :permission_library:writeDebugAarMetadata
+> Task :downloader_library:writeDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :downloader_library:generateDebugResValues
+> Task :app:checkDebugAarMetadata
+> Task :downloader_library:generateDebugResources
+> Task :downloader_library:packageDebugResources
+> Task :permission_library:generateDebugResValues
+> Task :permission_library:generateDebugResources
+> Task :permission_library:packageDebugResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:mergeDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :downloader_library:extractDeepLinksDebug
+> Task :permission_library:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :permission_library:processDebugManifest
+> Task :downloader_library:processDebugManifest
+> Task :downloader_library:compileDebugLibraryResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :permission_library:compileDebugLibraryResources
+> Task :downloader_library:parseDebugLocalResources
+> Task :permission_library:parseDebugLocalResources
+> Task :downloader_library:javaPreCompileDebug
+> Task :permission_library:javaPreCompileDebug
+> Task :permission_library:generateDebugRFile
+> Task :downloader_library:generateDebugRFile
+> Task :app:mergeDebugShaders
+> Task :downloader_library:compileDebugJavaWithJavac
+> Task :downloader_library:bundleLibCompileToJarDebug
+
+> Task :permission_library:compileDebugJavaWithJavac
+Note: Z:\permission_library\src\main\java\com\google\vr\sdk\samples\permission\PermissionFragment.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :permission_library:bundleLibCompileToJarDebug
+> Task :downloader_library:mergeDebugShaders
+> Task :downloader_library:compileDebugShaders NO-SOURCE
+> Task :downloader_library:generateDebugAssets UP-TO-DATE
+> Task :downloader_library:packageDebugAssets
+> Task :permission_library:mergeDebugShaders
+> Task :permission_library:compileDebugShaders NO-SOURCE
+> Task :permission_library:generateDebugAssets UP-TO-DATE
+> Task :permission_library:packageDebugAssets
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :downloader_library:bundleLibRuntimeToJarDebug
+> Task :permission_library:bundleLibRuntimeToJarDebug
+> Task :app:desugarDebugFileDependencies
+> Task :app:processDebugManifestForPackage
+> Task :downloader_library:processDebugJavaRes NO-SOURCE
+> Task :permission_library:processDebugJavaRes NO-SOURCE
+> Task :app:l8DexDesugarLibDebug
+> Task :app:processDebugResources
+> Task :app:checkDebugDuplicateClasses
+
+> Task :app:compileDebugJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Z:\app\src\main\java\com\epicgames\unreal\GameActivity.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:processDebugJavaRes
+> Task :downloader_library:bundleLibRuntimeToDirDebug
+> Task :permission_library:bundleLibRuntimeToDirDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeDebugJavaResource
+> Task :app:mergeDebugJniLibFolders
+> Task :downloader_library:mergeDebugJniLibFolders
+> Task :downloader_library:mergeDebugNativeLibs NO-SOURCE
+> Task :downloader_library:copyDebugJniLibsProjectOnly
+> Task :permission_library:mergeDebugJniLibFolders
+> Task :permission_library:mergeDebugNativeLibs NO-SOURCE
+> Task :permission_library:copyDebugJniLibsProjectOnly
+> Task :app:mergeExtDexDebug
+> Task :app:validateSigningDebug
+> Task :app:mergeLibDexDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:mergeDebugNativeLibs
+> Task :app:stripDebugDebugSymbols
+> Task :app:ueCleanDebugAPK
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :app:ueCompleteDebug
+
+BUILD SUCCESSFUL in 2m 42s
+76 actionable tasks: 76 executed
+Writing symbols to C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Binaries\Android\WattleviewGrove_Symbols_v1\WattleviewGrovearm64\libUnreal.so
+
+====23/11/2026 11:19:50 AM====COMPLETED MAKE APK=======================================================================
+Using this aapt: C:\Users\homie\AppData\Local\Android\Sdk\build-tools\36.0.0\aapt.exe
+GetPackageInfo ReturnValue: com.rmit.wattleviewgrove
+GetPackageInfo ReturnValue: 1
+GetPackageInfo ReturnValue: com.rmit.wattleviewgrove
+GetPackageInfo ReturnValue: com.rmit.wattleviewgrove
+GetPackageInfo ReturnValue: 1
+GetPackageInfo ReturnValue: com.rmit.wattleviewgrove
+Writing bat for install with separate OBB
+Writing bat for uninstall with separate OBB
+Writing bat for symbolize
+GetPackageInfo ReturnValue: 1
+Package command time: 165.27 s
+********** PACKAGE COMMAND COMPLETED **********
+********** ARCHIVE COMMAND STARTED **********
+Archiving to C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Build\Profiles\PICO-HQ\Development\20261123-111606
+GetPackageInfo ReturnValue: com.rmit.wattleviewgrove
+GetPackageInfo ReturnValue: 1
+GetPackageInfo ReturnValue: com.rmit.wattleviewgrove
+GetPackageInfo ReturnValue: 1
+GetPackageInfo ReturnValue: 1
+Archive command time: 0.41 s
+********** ARCHIVE COMMAND COMPLETED **********
+BuildCookRun time: 223.98 s
+BUILD SUCCESSFUL
+AutomationTool executed for 0h 3m 44s
+AutomationTool exiting with ExitCode=0 (Success)
+
+Name                                   Length LastWriteTime         
+----                                   ------ -------------         
+WattleviewGrove-arm64.apk           106621795 23/11/2026 11:19:50 AM
+main.1.com.rmit.wattleviewgrove.obb 255994026 23/11/2026 11:19:51 AM
+Manifest: C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Build\Profiles\PICO-HQ\Development\20261123-111606\Android_ASTC\build-manifest.json
+Latest: Development\20261123-111606\Android_ASTC
+
+

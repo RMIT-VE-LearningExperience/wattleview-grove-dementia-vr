@@ -1,0 +1,90 @@
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok base
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_0 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_1 nv 30455 bones 342
+ok r3
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb44
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb41
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb47a
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nl6.5
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nl8
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nk33
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nk34
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nk33
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nl65
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb39_5
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_sh
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nk33_nl65
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nl8
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38r
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nl65r
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nl8_nk31
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb39_5_nl8
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nl8r
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok base_s
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok A_s
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok B_s
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nl65_nk31
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nl8_nk32
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nl8_nk31r
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok nb38_nl8_nk32r
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok C_s
+Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875
+Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342
+ok D_s

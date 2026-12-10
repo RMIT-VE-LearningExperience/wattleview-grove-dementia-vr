@@ -1,0 +1,99 @@
+Info: Saved as "footwear_v14_t8.blend"
+[v10     1s] saved C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\footwear_v14_t8.blend
+[v10     1s] {"start": "03:50", "throat_s_cm": {"l": 12.451702339094837, "r": 12.447017469516325}, "foot_L_cm": {"l": 22.880291321635877, "r": 22.878077491747412}, "solidify_spikes_fixed": {"l": 0, "r": 0}, "sole_bottom_z_blender_cm": {"l": -6.574, "r": -6.575}, "sock_pushed": {"l": 26, "r": 26}, "sock_groups": {"l": ["ankle_bck_l", "ankle_fwd_l", "calf_twistCor_02_l", "calf_twist_01_l", "calf_twist_02_l", "foot_l"], "r": ["ankle_bck_r", "ankle_fwd_r", "calf_twistCor_02_r", "calf_twist_01_r", "calf_twist_02_r", "foot_r"]}, "ball_s_cm": {"l": 16.757119622699886, "r": 16.7547600715885}, "tris": {"upper_l": 2496, "binding_l": 1152, "sole_l": 1008, "sock_l": 1878, "upper_r": 2476, "binding_r": 1152, "sole_r": 1008, "sock_r": 1878, "total": 13048}, "slots": ["M_slipper", "M_sole", "M_sock"], "uv_layers": ["UVMap"], "vgroups": ["ankle_bck_l", "ankle_bck_r", "ankle_fwd_l", "ankle_fwd_r", "ball_l", "ball_r", "calf_twistCor_02_l", "calf_twistCor_02_r", "calf_twist_01_l", "calf_twist_01_r", "calf_twist_02_l", "calf_twist_02_r", "foot_l", "foot_r"], "uv_cm_per_unit": {"M_slipper": 72.11, "M_sole": 47.3, "M_sock": 33.52}, "frames": {"l": {"zmin_cm": -5.524, "L_cm": 22.88}, "r": {"zmin_cm": -5.525, "L_cm": 22.88}}, "sock_skin_cm": {"min": 0.28, "p5": 0.299, "max": 0.3}, "upper_skin_cm": {"min": 0.121, "p5": 0.42}, "lowest_point_rest_blender_cm": [-19.944, -12.414, -6.575], "trousers_vs_footwear": {"l": {"trouser_verts_low": 1099, "trouser_min_h_cm": 6.0, "trouser_closer_than_sock_n": 0, "trouser_closer_than_sock_h": [], "trouser_below_collar_n": 83, "trouser_below_collar_h": [6.0, 6.0, 6.0, 6.0, 6.0, 6.01, 6.01, 6.01, 6.02, 6.02, 6.02, 6.03], "trouser_inside_slipper_n": 7, "trouser_inside_slipper_s_h_d": [[10.1, 6.0, 0.13], [10.8, 6.5, 0.12], [11.4, 6.4, 0.11], [11.5, 6.0, 0.04], [12.0, 7.1, 0.06], [12.1, 7.0, 0.17], [12.7, 7.6, 0.2]]}, "r": {"trouser_verts_low": 1206, "trouser_min_h_cm": 6.0, "trouser_closer_than_sock_n": 0, "trouser_closer_than_sock_h": [], "trouser_below_collar_n": 93, "trouser_below_collar_h": [6.0, 6.0, 6.0, 6.01, 6.01, 6.01, 6.01, 6.01, 6.01, 6.02, 6.02, 6.02], "trouser_inside_slipper_n": 14, "trouser_inside_slipper_s_h_d": [[9.9, 6.0, 0.06], [10.6, 6.0, 0.02], [11.2, 6.6, 0.2], [11.3, 6.1, 0.12], [11.3, 6.1, 0.2], [11.3, 6.5, 0.16], [11.8, 7.3, 0.09], [12.2, 7.3, 0.01], [12.2, 7.4, 0.06], [12.5, 7.1, 0.1], [12.7, 7.6, 0.01], [12.8, 7.7, 0.09], [12.8, 7.8, 0.21], [12.8, 7.9, 0.05]]}}}
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\v13_final.blend"
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\footwear_v14_t8.blend"
+Fra:1 Mem:124.24M (Peak 134.77M) | Time:00:01.81 | Rendering 1 / 48 samples
+Fra:1 Mem:124.24M (Peak 134.77M) | Time:00:02.66 | Rendering 25 / 48 samples
+Fra:1 Mem:124.24M (Peak 134.77M) | Time:00:03.51 | Rendering 48 / 48 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\rest_front.png'
+Time: 00:03.79 (Saving: 00:00.19)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\marker\rest_front.png'
+Time: 00:00.18 (Saving: 00:00.13)
+
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.12 | Rendering 1 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:01.10 | Rendering 25 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:02.04 | Rendering 48 / 48 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\rest_q34_left.png'
+Time: 00:02.31 (Saving: 00:00.17)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\marker\rest_q34_left.png'
+Time: 00:00.16 (Saving: 00:00.12)
+
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.11 | Rendering 1 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:01.07 | Rendering 25 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:02.00 | Rendering 48 / 48 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\rest_q34_right.png'
+Time: 00:02.27 (Saving: 00:00.17)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\marker\rest_q34_right.png'
+Time: 00:00.17 (Saving: 00:00.12)
+
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.11 | Rendering 1 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.88 | Rendering 25 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:01.64 | Rendering 48 / 48 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\rest_side_left.png'
+Time: 00:01.88 (Saving: 00:00.16)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\marker\rest_side_left.png'
+Time: 00:00.17 (Saving: 00:00.13)
+
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.12 | Rendering 1 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.87 | Rendering 25 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:01.61 | Rendering 48 / 48 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\rest_side_right.png'
+Time: 00:01.86 (Saving: 00:00.16)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\marker\rest_side_right.png'
+Time: 00:00.16 (Saving: 00:00.12)
+
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.11 | Rendering 1 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:01.01 | Rendering 25 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:01.88 | Rendering 48 / 48 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\rest_back.png'
+Time: 00:02.14 (Saving: 00:00.17)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\marker\rest_back.png'
+Time: 00:00.16 (Saving: 00:00.12)
+
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.10 | Rendering 1 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.94 | Rendering 25 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:01.73 | Rendering 48 / 48 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\rest_top.png'
+Time: 00:01.99 (Saving: 00:00.17)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\marker\rest_top.png'
+Time: 00:00.17 (Saving: 00:00.13)
+
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.11 | Rendering 1 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.67 | Rendering 25 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:01.21 | Rendering 48 / 48 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\rest_floor_side.png'
+Time: 00:01.43 (Saving: 00:00.14)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\marker\rest_floor_side.png'
+Time: 00:00.17 (Saving: 00:00.12)
+
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.10 | Rendering 1 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.97 | Rendering 25 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:01.77 | Rendering 48 / 48 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\rest_close_l.png'
+Time: 00:02.03 (Saving: 00:00.17)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\marker\rest_close_l.png'
+Time: 00:00.17 (Saving: 00:00.13)
+
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.10 | Rendering 1 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:00.94 | Rendering 25 / 48 samples
+Fra:1 Mem:127.17M (Peak 136.39M) | Time:00:01.74 | Rendering 48 / 48 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\rest_close_r.png'
+Time: 00:02.01 (Saving: 00:00.18)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\footwear\renders_t8\marker\rest_close_r.png'
+Time: 00:00.19 (Saving: 00:00.15)
+
+[v10    25s] end
+
+Blender quit

@@ -1,0 +1,98 @@
+[v10     4s] covered 2124 faces to remove 560
+[v10     5s] REST {"src": "v13_final.blend", "rest_covered_verts": 2124, "faces_removed_cut1": 243, "faces_removed_cut2": 317, "rest_gap_covered_before_cm": {"min": 0.0, "p5": 0.081, "under_0p3": 318}, "faces_removed": 560, "border_verts": 461, "band_verts": 1788, "rest_border_width_cm": {"min": 0.6, "p5": 0.8}, "rest_gap_band_before_cm": {"min": 0.0, "p5": 0.085}, "tris": {"before": 53252, "after": 52139}, "verts": {"before": 26636, "after": 26300}, "push": {"moved": 1015, "max_mm": 9.97, "limited": 110}, "rest_gap_band_after_cm": {"min": 0.0, "p5": 0.241, "under_0p3_deep": 55, "under_0p3_all": 60, "under_0p35_all": 74}, "rest_gap_pushed_zone_cm": {"verts": 467, "min": 0.078, "p5": 0.469, "under_0p3": 15}, "rest_band_body_clear_min_mm": 3.53}
+Info: Saved as "v13c_final_t2.blend"
+[v10     7s] POSE turnL20 {"border_width_min_cm": 0.6, "border_width_p5_cm": 0.8, "border_under_0p8": 20, "band_gap_min_cm": 0.0, "band_gap_p5_cm": 0.194, "band_under_0p3": 67, "band_uncovered": 7, "under_0p8_at": [[-71.0, 1.202], [-119.0, 1.212], [138.0, 1.204], [119.0, 1.216], [69.0, 1.212], [-111.0, 1.226], [-50.0, 1.193], [-50.0, 1.193], [-118.0, 1.21], [137.0, 1.203], [118.0, 1.214], [101.0, 1.233]]}
+[v10     7s] POSE turnR20 {"border_width_min_cm": 0.4, "border_width_p5_cm": 0.6, "border_under_0p8": 41, "band_gap_min_cm": 0.0, "band_gap_p5_cm": 0.184, "band_under_0p3": 74, "band_uncovered": 1, "under_0p8_at": [[-123.0, 1.213], [64.0, 1.198], [135.0, 1.204], [115.0, 1.214], [-87.0, 1.223], [-71.0, 1.205], [111.0, 1.226], [-69.0, 1.212], [96.0, 1.231], [106.0, 1.235], [112.0, 1.233], [-74.0, 1.211]]}
+[v10     7s] POSE shrug8 {"border_width_min_cm": 0.6, "border_width_p5_cm": 0.6, "border_under_0p8": 45, "band_gap_min_cm": 0.008, "band_gap_p5_cm": 0.192, "band_under_0p3": 76, "band_uncovered": 2, "under_0p8_at": [[-74.0, 1.209], [-122.0, 1.235], [-122.0, 1.216], [137.0, 1.206], [118.0, 1.22], [76.0, 1.213], [78.0, 1.223], [77.0, 1.222], [77.0, 1.224], [-81.0, 1.224], [-75.0, 1.219], [-77.0, 1.222]]}
+[v10     7s] POSE turnL20_shrug8 {"border_width_min_cm": 0.6, "border_width_p5_cm": 0.6, "border_under_0p8": 44, "band_gap_min_cm": 0.005, "band_gap_p5_cm": 0.191, "band_under_0p3": 77, "band_uncovered": 6, "under_0p8_at": [[-70.0, 1.208], [-113.0, 1.224], [-117.0, 1.234], [-120.0, 1.216], [75.0, 1.215], [139.0, 1.207], [120.0, 1.221], [80.0, 1.214], [83.0, 1.224], [82.0, 1.225], [69.0, 1.213], [-112.0, 1.228]]}
+[v10     8s] POSE turnL20_clavL3f {"border_width_min_cm": 0.6, "border_width_p5_cm": 0.8, "border_under_0p8": 22, "band_gap_min_cm": 0.0, "band_gap_p5_cm": 0.19, "band_under_0p3": 72, "band_uncovered": 6, "under_0p8_at": [[-71.0, 1.202], [-119.0, 1.212], [137.0, 1.205], [118.0, 1.218], [78.0, 1.21], [68.0, 1.213], [-111.0, 1.226], [-50.0, 1.193], [-50.0, 1.193], [-118.0, 1.21], [136.0, 1.204], [117.0, 1.216]]}
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\v13_final.blend"
+Fra:1 Mem:129.44M (Peak 136.97M) | Time:00:01.82 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.97M) | Time:00:01.87 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\rest_01_front_bust.png'
+Time: 00:02.01 (Saving: 00:00.10)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.11 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\rest_03_q34_right.png'
+Time: 00:00.26 (Saving: 00:00.07)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.11 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.23 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\rest_13_leaf_left_close.png'
+Time: 00:00.35 (Saving: 00:00.08)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.12 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.18 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnL20_01_front_bust.png'
+Time: 00:00.27 (Saving: 00:00.07)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnL20_03_q34_right.png'
+Time: 00:00.24 (Saving: 00:00.06)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnL20_13_leaf_left_close.png'
+Time: 00:00.25 (Saving: 00:00.06)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnR20_01_front_bust.png'
+Time: 00:00.24 (Saving: 00:00.07)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnR20_03_q34_right.png'
+Time: 00:00.24 (Saving: 00:00.07)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.12 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.23 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnR20_13_leaf_left_close.png'
+Time: 00:00.34 (Saving: 00:00.07)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnL20_shrug8_01_front_bust.png'
+Time: 00:00.25 (Saving: 00:00.06)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnL20_shrug8_03_q34_right.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnL20_shrug8_13_leaf_left_close.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnL20_clavL3f_01_front_bust.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnL20_clavL3f_03_q34_right.png'
+Time: 00:00.24 (Saving: 00:00.07)
+
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.11 | Rendering 1 / 16 samples
+Fra:1 Mem:129.44M (Peak 136.98M) | Time:00:00.19 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\turnL20_clavL3f_13_leaf_left_close.png'
+Time: 00:00.29 (Saving: 00:00.06)
+
+Fra:1 Mem:127.56M (Peak 134.31M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:127.56M (Peak 134.31M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\marker_hole_top.png'
+Time: 00:00.24 (Saving: 00:00.06)
+
+Fra:1 Mem:127.56M (Peak 134.31M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:127.56M (Peak 134.31M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13c_t2\marker_hole_left.png'
+Time: 00:00.24 (Saving: 00:00.07)
+
+[v10    14s] DONE 14.3
+
+Blender quit

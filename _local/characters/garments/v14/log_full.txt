@@ -1,0 +1,22 @@
+[v10     1s] objs [('Blouse', False, 9693), ('Body', True, 32334), ('Cardigan', False, 25000), ('FaceHead', False, 34657), ('FaceRef', False, 2181), ('FitBody', False, 31376), ('Trousers', False, 11302)]
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\v14_final.blend"
+Fra:1 Mem:111.23M (Peak 122.15M) | Time:00:02.41 | Rendering 1 / 16 samples
+Fra:1 Mem:111.23M (Peak 122.15M) | Time:00:02.61 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\full\rest_full_front_real.png'
+Time: 00:02.71 (Saving: 00:00.06)
+
+Fra:1 Mem:111.23M (Peak 122.16M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:1 Mem:111.23M (Peak 122.16M) | Time:00:00.36 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\full\rest_full_q34_left_real.png'
+Time: 00:00.48 (Saving: 00:00.05)
+
+Fra:1 Mem:111.23M (Peak 122.16M) | Time:00:00.17 | Rendering 1 / 16 samples
+Fra:1 Mem:111.23M (Peak 122.16M) | Time:00:00.35 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\full\rest_full_q34_right_real.png'
+Time: 00:00.45 (Saving: 00:00.05)
+
+[v10     5s] frame rest done
+[v10     5s] DONE 4.9
+
+Blender quit

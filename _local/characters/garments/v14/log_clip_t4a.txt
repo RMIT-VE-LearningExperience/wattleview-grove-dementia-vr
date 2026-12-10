@@ -1,0 +1,55 @@
+[v10     1s] calib B [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]] err mean/max cm 0.06404952807501336 1.3379459312242694
+[v10     1s] ref check {'loc_cm_max': 0.0001, 'rot_deg_max': 0.1619, 'n': 341}
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\v14_final_t4a.blend"
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0000_c_id.png'
+Time: 00:01.54 (Saving: 00:00.13)
+
+[v10     3s] frame 0 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0048_c_id.png'
+Time: 00:00.16 (Saving: 00:00.11)
+
+[v10     3s] frame 48 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0096_c_id.png'
+Time: 00:00.16 (Saving: 00:00.11)
+
+[v10     3s] frame 96 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0156_c_id.png'
+Time: 00:00.16 (Saving: 00:00.11)
+
+[v10     3s] frame 156 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0192_c_id.png'
+Time: 00:00.17 (Saving: 00:00.11)
+
+[v10     4s] frame 192 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0216_c_id.png'
+Time: 00:00.17 (Saving: 00:00.12)
+
+[v10     4s] frame 216 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0240_c_id.png'
+Time: 00:00.17 (Saving: 00:00.12)
+
+[v10     4s] frame 240 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0264_c_id.png'
+Time: 00:00.18 (Saving: 00:00.12)
+
+[v10     4s] frame 264 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0288_c_id.png'
+Time: 00:00.18 (Saving: 00:00.12)
+
+[v10     4s] frame 288 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0296_c_id.png'
+Time: 00:00.17 (Saving: 00:00.11)
+
+[v10     5s] frame 296 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0304_c_id.png'
+Time: 00:00.18 (Saving: 00:00.12)
+
+[v10     5s] frame 304 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a\f0311_c_id.png'
+Time: 00:00.22 (Saving: 00:00.15)
+
+[v10     5s] frame 311 done
+[v10     5s] DONE 5.0
+
+Blender quit

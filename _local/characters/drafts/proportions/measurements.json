@@ -1,0 +1,104 @@
+{
+ "checks": {
+  "raw_mesh_height": 1.2714229486882687,
+  "scale_applied": 1.0,
+  "floor_shift_cm": 5.526384338736534,
+  "foot_l_z_cm_before_floor_shift": 1.4491032809019089,
+  "foot_r_z_cm_before_floor_shift": 1.4477144926786423,
+  "foot_l_z_cm": 6.975487619638443,
+  "foot_r_z_cm": 6.974098831415176,
+  "head_bone_z_cm": 136.89038753509521,
+  "mesh_max_z_cm": 127.14229822158813,
+  "forward_sign_Y": -1,
+  "left_is_plus_x": true
+ },
+ "heights_cm": {
+  "head_bone": 136.9,
+  "neck_01_bone": 127.4,
+  "mesh_top_at_neck": 125.3,
+  "clavicle_l": 122.2,
+  "clavicle_r": 122.2,
+  "upperarm_l": 120.5,
+  "upperarm_r": 120.5,
+  "acromion_l": 127.1,
+  "acromion_r": 127.1,
+  "bust_point": 107.0,
+  "waist": 101.4,
+  "crotch": 69.4,
+  "hip": 73.4,
+  "knee_calf_joint": 41.6,
+  "wrist_l": 88.3,
+  "wrist_r": 88.3
+ },
+ "bust_point_xy_cm": {
+  "x_cm": -7.179049402475357,
+  "y_cm": -16.41440987586975
+ },
+ "breadths_cm": {
+  "shoulder_joint_distance": 26.1,
+  "widest_shoulder_breadth": 42.2,
+  "neck_breadth": 17.9,
+  "neck_depth": 1.5,
+  "chest_breadth_at_bust": 29.4,
+  "waist_breadth": 28.5,
+  "hip_breadth": 37.3
+ },
+ "circumferences_cm": {
+  "neck": 36.1,
+  "chest": 94.2,
+  "waist": 82.4,
+  "hip": 98.4,
+  "upper_arm_l": 25.9,
+  "thigh_l": 46.0,
+  "upper_arm_r": 25.9,
+  "thigh_r": 46.0
+ },
+ "lengths_cm": {
+  "upper_arm_l": 24.0,
+  "forearm_l": 21.8,
+  "thigh_l": 38.3,
+  "calf_l": 34.7,
+  "upper_arm_r": 24.0,
+  "forearm_r": 21.8,
+  "thigh_r": 38.3,
+  "calf_r": 34.7,
+  "torso_crotch_to_neck01": 58.0
+ },
+ "shoulder_slope": {
+  "l": {
+   "base_x_cm": 9.8,
+   "base_z_cm": 124.0,
+   "acro_x_cm": 13.6,
+   "acro_z_cm": 127.1,
+   "angle_deg": -39.3
+  },
+  "r": {
+   "base_x_cm": -9.8,
+   "base_z_cm": 124.0,
+   "acro_x_cm": -13.6,
+   "acro_z_cm": 127.1,
+   "angle_deg": -39.3
+  }
+ },
+ "ratios": {
+  "estimated_stature_cm": 146.8,
+  "stature_over_head": 6.83,
+  "shoulder_joint_over_head_breadth": 1.799,
+  "widest_shoulder_over_head_breadth": 2.913,
+  "neck_breadth_over_head_breadth": 1.237,
+  "bust_height_over_stature": 0.729,
+  "shoulder_joint_height_over_stature": 0.821,
+  "crotch_height_over_stature": 0.473,
+  "widest_shoulder_over_hip_breadth": 1.133
+ },
+ "notes": {
+  "circ_method": "convex hull perimeter, vertices in +-5 mm slab",
+  "arm_exclusion": "vertices whose dominant skin-weight bone is upperarm/lowerarm/hand/finger are dropped for torso slices; widest shoulder keeps upperarm verts, drops lowerarm/hand",
+  "upper_arm_circ": "slab perpendicular to upper arm axis at mid length, upperarm-weighted verts",
+  "thigh_circ": "horizontal slab at mid thigh-calf height, one side",
+  "mid_neck_z_cm": 123.3,
+  "neck_bone_above_mesh_top": true,
+  "slope_base_z_cm": 124.3,
+  "mesh_top_note": "max z of vertices with abs(x)<8 cm"
+ }
+}

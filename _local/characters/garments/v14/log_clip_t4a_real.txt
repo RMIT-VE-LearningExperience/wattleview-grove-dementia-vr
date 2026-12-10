@@ -1,0 +1,19 @@
+[v10     1s] calib B [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]] err mean/max cm 0.06404952807501336 1.3379459312242694
+[v10     1s] ref check {'loc_cm_max': 0.0001, 'rot_deg_max': 0.1619, 'n': 341}
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\v14_final_t4a.blend"
+Fra:1 Mem:121.59M (Peak 129.17M) | Time:00:02.25 | Rendering 1 / 16 samples
+Fra:1 Mem:121.59M (Peak 129.17M) | Time:00:02.32 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_real\f0000_c_real.png'
+Time: 00:02.59 (Saving: 00:00.19)
+
+[v10     4s] frame 0 done
+Fra:1 Mem:121.59M (Peak 129.18M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:121.59M (Peak 129.18M) | Time:00:00.19 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_real\f0311_c_real.png'
+Time: 00:00.47 (Saving: 00:00.20)
+
+[v10     4s] frame 311 done
+[v10     4s] DONE 4.4
+
+Blender quit

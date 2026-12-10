@@ -1,0 +1,105 @@
+[v10     1s] objs [('Blouse', False, 9693), ('Body', True, 32334), ('Cardigan', False, 25000), ('FaceHead', False, 34657), ('FaceRef', False, 2181), ('FitBody', False, 31376), ('Trousers', False, 11302)]
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\v14_final.blend"
+Fra:1 Mem:111.23M (Peak 122.15M) | Time:00:02.36 | Rendering 1 / 16 samples
+Fra:1 Mem:111.23M (Peak 122.15M) | Time:00:02.47 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\rest_collar_front_real.png'
+Time: 00:02.64 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\rest_collar_front_id.png'
+Time: 00:00.18 (Saving: 00:00.06)
+
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.14 | Rendering 1 / 16 samples
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.19 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\rest_nape_real.png'
+Time: 00:00.32 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\rest_nape_id.png'
+Time: 00:00.10 (Saving: 00:00.05)
+
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.16 | Rendering 1 / 16 samples
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.24 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\rest_shoulder_l_real.png'
+Time: 00:00.37 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\rest_shoulder_l_id.png'
+Time: 00:00.11 (Saving: 00:00.05)
+
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.12 | Rendering 1 / 16 samples
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\rest_shoulder_r_real.png'
+Time: 00:00.27 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\rest_shoulder_r_id.png'
+Time: 00:00.11 (Saving: 00:00.06)
+
+[v10     5s] frame rest done
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0000_collar_front_real.png'
+Time: 00:00.26 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0000_collar_front_id.png'
+Time: 00:00.11 (Saving: 00:00.06)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.12 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.17 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0000_nape_real.png'
+Time: 00:00.28 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0000_nape_id.png'
+Time: 00:00.12 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.12 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0000_shoulder_l_real.png'
+Time: 00:00.27 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0000_shoulder_l_id.png'
+Time: 00:00.11 (Saving: 00:00.06)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.12 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.17 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0000_shoulder_r_real.png'
+Time: 00:00.26 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0000_shoulder_r_id.png'
+Time: 00:00.12 (Saving: 00:00.07)
+
+[v10     7s] frame 0 done
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.11 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0311_collar_front_real.png'
+Time: 00:00.27 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0311_collar_front_id.png'
+Time: 00:00.11 (Saving: 00:00.06)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.11 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0311_nape_real.png'
+Time: 00:00.26 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0311_nape_id.png'
+Time: 00:00.14 (Saving: 00:00.07)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.13 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.17 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0311_shoulder_l_real.png'
+Time: 00:00.28 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0311_shoulder_l_id.png'
+Time: 00:00.10 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.13 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.17 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0311_shoulder_r_real.png'
+Time: 00:00.27 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\close_collar\f0311_shoulder_r_id.png'
+Time: 00:00.13 (Saving: 00:00.06)
+
+[v10     9s] frame 311 done
+[v10     9s] DONE 8.9
+
+Blender quit

@@ -1,0 +1,29 @@
+set nb38 {'Neck Base': 38.0}
+set nb44 {'Neck Base': 44.0}
+set nb41 {'Neck Base': 41.0}
+set nb47a {'Neck Base': 47.16}
+set nl6.5 {'Neck Length': 6.5}
+set nl8 {'Neck Length': 8.0}
+set nk33 {'Neck': 33.0}
+set nk34 {'Neck': 34.0}
+set nb38_nk33 {'Neck Base': 38.0, 'Neck': 33.0}
+set nb38_nl65 {'Neck Base': 38.0, 'Neck Length': 6.5}
+set nb39_5 {'Neck Base': 39.5}
+set nb38_sh {'Neck Base': 38.0, 'Shoulder Height': 130.31}
+set nb38_nk33_nl65 {'Neck Base': 38.0, 'Neck': 33.0, 'Neck Length': 6.5}
+set nb38_nl8 {'Neck Base': 38.0, 'Neck Length': 8.0}
+set nb38r {'Neck Base': 38.0}
+set nb38_nl65r {'Neck Base': 38.0, 'Neck Length': 6.5}
+set nb38_nl8_nk31 {'Neck Base': 38.0, 'Neck Length': 8.0, 'Neck': 31.0}
+set nb39_5_nl8 {'Neck Base': 39.5, 'Neck Length': 8.0}
+set nb38_nl8r {'Neck Base': 38.0, 'Neck Length': 8.0}
+set base_s {}
+set A_s {'Neck Base': 38.0}
+set B_s {'Neck Base': 38.0, 'Neck Length': 6.5}
+set nb38_nl65_nk31 {'Neck Base': 38.0, 'Neck Length': 6.5, 'Neck': 31.0}
+set nb38_nl8_nk32 {'Neck Base': 38.0, 'Neck Length': 8.0, 'Neck': 32.0}
+set nb38_nl8_nk31r {'Neck Base': 38.0, 'Neck Length': 8.0, 'Neck': 31.0}
+set nb38_nl8_nk32r {'Neck Base': 38.0, 'Neck Length': 8.0, 'Neck': 32.0}
+set tmp_base {}
+set C_s {'Neck Base': 38.0, 'Neck Length': 8.0, 'Neck': 32.0}
+set D_s {'Neck Base': 38.0, 'Neck Length': 8.0, 'Neck': 31.0}

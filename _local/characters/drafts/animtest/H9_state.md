@@ -1,0 +1,23 @@
+# H9 state log (2026-11-24)
+
+- 01:40:22 start: read brief, REBUILD H6-H8, H8_state, scripts.
+- 01:40:50 step 0: start state = H8 end state (map /Temp/Untitled_1; Key 168 Fill 44 FillR 48 Rim 48 N3_Back 70 H5_Backdrop 25 white; H7_EyeLight 11 cd diff 0.05; Face leader SkeletalMeshComponent0 ANIMATION_BLUEPRINT; head (3.320,0.527,142.871); blouse MI_H5_Blouse x2 + button; v12 on H4_*; CLIP_HANDLE None; G_HIDE_BODY unset; dirty only M_H4_Cloth).
+- 01:41:39 step 1: blouse A set (G_BL='A' + h8/blouse.py -> MI_H8_Blouse_A x2 + MI_H6_BlouseButton). Proof f0/156/311 (clip_h6.py, final CAM, TICKS 3 WARM 16) to clips/v2b_frames: weave A visible, catchlight B same as H7_eye_B_f311 (H9_eye_proof_f311.png). Full run 312 frames started.
+- 01:49:46 V2B MUX DONE 01:49:46
+- 01:50 step 2a: Face single node AS_H8_FaceBlinkTest, update_animation_in_editor True, pos 0.5, playing. Sockets (0,0,6), curves anim 0 / pp 0, lid locals 0. H9_blink_2a.png: eyes open (stale pose). NOT evaluated -> 2a FAIL.
+- 01:51 step 2b: LS_H9_FaceTest (AnimDriver v3k + Face track AS_H8_FaceBlinkTest), f15. Face CUSTOM_MODE / AnimSequencerInstance, curves anim 1.0 / pp 1.0, lid bones moved. H9_blink_2b.png: both upper lids closed cleanly, lashes follow, mesh fine. 2b WORKS.
+- 01:51 step 2c: Face track AS_H9_FaceOpen0 (blink 0) f15 = H9_blink_2c_open_anim_f15.png; leader f15 = H9_blink_2c_open_leader_f15.png; side by side H9_blink_2c_compare.png. Head and lid-furrow locals equal. Mean diff 2.9 (full and eye box). By eye the anim face has deeper under-eye bags and tear-trough lines, upper lids slightly higher. Open face NOT the same -> 2c FAIL.
+- 01:52 step 2d: SKIPPED (2c failed). No AS_H9_FaceClip, no clip_h9.py, no proofs, no face_mode toggle.
+- 01:52 restore: v3.use_seq(v3k)+set_frame(150). Face came back in SINGLE_NODE upd True (Sequencer restore of the 2a state); ran h8/face_mode.py leader again -> ANIMATION_BLUEPRINT, upd False, leader SkeletalMeshComponent0, pp ABP_Face_PostProcess_C, head (3.320,0.527,142.871). Proof H9_restored_leader_f150.png (normal).
+- 01:53 end check: Studio_Key 168, Studio_Fill 44, N3_FillR 48, Studio_Rim 48, N3_Back 70, H5_Backdrop 25 white; H7_EyeLight 11 cd diff 0.05; blouse MI_H8_Blouse_A x2 + MI_H6_BlouseButton; v12 x3; G_HIDE_BODY False; CLIP_HANDLE None; dirty content only M_H4_Cloth; dirty map /Temp/Untitled_1 (transient, unsaved).
+- 01:54:56 H9 part 2 start (star decision: whole clip in Face anim mode). Test body-skeleton anim on the Face track.
+- 01:55 part 2 step 1: Face track in LS_Clip24_Blink plays the body-skeleton sequence directly (AS_H8_BlinkLeaderTest test, f216): Face head = AnimDriver head +6 z, delta 0.000; curves anim 1 / pp 1. Cheap way WORKS, no bone bake.
+- 01:55 step 2: /Game/_Local/AnimTest/AS_H9_FaceClip = copy of v3k (13.0 s, metahuman_base_skel) + eyeBlinkL/R, 58 keys each, smoothstep ease (keys every 0.025 s), blinks 2.6/5.9/8.3/12.2 s, close 0.10, hold 0.05, open 0.20. Saved.
+- 01:55 step 3: /Game/_Local/Clip/LS_Clip24_Blink = duplicate of LS_Clip24 + Face possessable (parent R3N) with AS_H9_FaceClip, 0-312, 24 fps. Saved. f65 check: curves 1.0/1.0, head delta 0.
+- 01:56 PROOF 1: clips/h9_seam f0/140/216/311; eye points equal to v2b (f216 (10.228,2.092,148.666)). H9_blink_seam_compare.png: no neck seam, no head offset, hair/brows follow. Mean diff full 2.4-2.7, neck 2.4-7.1, hair 7.0-10.3 (anim-mode skin and groom noise). PASS.
+- 01:56 PROOF 2: clips/h9_blink_test f56-76 (21 files), clips/H9_blink_test.mp4 (1,750,796 B, 21 frames 24 fps crf16), H9_blink_strip.png: closed f64-68, half f70, open f72; lashes follow, no jump. PASS.
+- 01:57 full v2c render started (clip_h6.py unchanged, G_MAKE_SEQ False with LS_Clip24_Blink open, G_RESTORE True, final CAM).
+- 02:05:20 V2C MUX DONE 02:05:20
+- 02:05 v2c: 312 files, 459 s (1.45 s/frame), no error. Maria_clip_v2c.mp4 25,120,218 B; Maria_clip_v2c_grade.mp4 13,990,334 B; both h264 yuv420p 1920x1080 24 fps 312 frames 13.0 s. H9_v2c_contact.png stable. Frames 0/62/66/142/199/216/293/311 normal; closed holds f66, f144, f201, f295 clean (all 4 blinks).
+- 02:06 restore: driver reopened LS_V3Proof f150; v3.use_seq(v3k)+set_frame(150); then h9/face_mode.py leader -> ANIMATION_BLUEPRINT, leader SkeletalMeshComponent0, upd False, head (3.320,0.527,142.871).
+- 02:06 end check: lights Key 168 Fill 44 FillR 48 Rim 48 N3_Back 70 H5_Backdrop 25 white; eye light 11 cd diff 0.05; blouse A; v12 x3; G_HIDE_BODY False; CLIP_HANDLE None; dirty only M_H4_Cloth (+ transient map /Temp/Untitled_1, unsaved).

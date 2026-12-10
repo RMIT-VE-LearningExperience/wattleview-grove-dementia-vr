@@ -1,0 +1,21 @@
+v3j neck fix - metrics (f150, offline exact model; editor match 0.002 cm)
+RESULT: FAIL on target number 1. The nape shelf is still visible in v3j_f150_nape.png. STEP 4 taken.
+
+row                         before(v3i)  after(v3j)  target        PASS/FAIL
+CVA (deg)                   47.2         46.3        44-50         PASS
+chin to pit of throat (cm)  6.93         6.93        6.5-8.5       PASS
+C7 off nape-T4 line (cm)    -            0.67        <=1.0         PASS
+tragus fwd of acromion (cm) 3.09         ~2.0        <=6           PASS
+head height/breadth         22.09/14.32  same        +-1 mm        PASS (rigid edit)
+face pitch change (deg)     -            0.0         -2..+3        PASS
+L/R shoulder dz (cm)        0.02         0.02        <=0.5         PASS
+acromion % stature          82.3         82.3        81-82         FAIL (marginal)
+C7 % stature                85.4         ~85.3       85-86         PASS
+mid-neck w/d/circ (cm)      13.21/10.63/35.56  not re-measured  10.5-11.3/9.8-10.8/32-34  FAIL (pose cannot change girth)
+neck w / head breadth       0.67         0.67        0.72-0.78     FAIL
+seam gap max (cm)           0.05         0.05        <0.1          PASS (dotted line = shading at Face/Body seam, not a gap)
+nape shelf (visual)         visible      smaller, visible   none   FAIL
+391-frame min/max           not run (route stopped at STEP 4)
+
+Edit used: per-frame world-lateral pitch spine_04 +6 deg, neck_01 -6 deg (head orientation unchanged).
+Stronger splits (spine_04 +12, neck_01 -12..-17) make the profile corner sharper (v3j_profile_splits.png) and break C7 (>1 cm).

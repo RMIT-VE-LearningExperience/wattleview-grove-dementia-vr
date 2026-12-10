@@ -1,0 +1,36 @@
+[garment] landmarks: bust 1.083 waist 0.945 hip 0.777 crotch 0.705 height 1.536
+[garment] Maria_Blouse after cut: faces 7179 pieces 1
+[garment] fit: moved 3050 verts inside the cardigan, 340 verts over the trousers
+[garment] hidden cut: removed 1669 faces (0 poked through), kept 6594
+[garment] inner collar faces added: 590
+[garment] Maria_Blouse UV islands 24, texel density 1400 px/m at 2048
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Fra:1 Mem:251.35M (Peak 251.35M) | Time:07:47:09.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Body
+Fra:1 Mem:251.35M (Peak 251.35M) | Time:07:47:09.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Maria_Blouse
+Fra:1 Mem:261.91M (Peak 263.18M) | Time:07:47:09.78 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:261.90M (Peak 263.18M) | Time:07:47:09.78 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading T_Maria_Blouse3g_BaseColor
+Info: Baking map saved to internal image, save it externally or pack it
+[garment] albedo mean (sRGB 0-255): [231, 220, 199]
+[garment] baked BaseColor 2.4s
+Fra:1 Mem:254.38M (Peak 816.34M) | Time:07:47:12.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Body
+Fra:1 Mem:254.38M (Peak 816.34M) | Time:07:47:12.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Maria_Blouse
+Fra:1 Mem:261.91M (Peak 816.34M) | Time:07:47:12.03 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:261.91M (Peak 816.34M) | Time:07:47:12.03 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading T_Maria_Blouse3g_Roughness
+Info: Baking map saved to internal image, save it externally or pack it
+[garment] baked Roughness 2.0s
+Fra:1 Mem:254.38M (Peak 816.34M) | Time:07:47:14.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Body
+Fra:1 Mem:257.57M (Peak 816.34M) | Time:07:47:14.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Maria_Blouse
+Fra:1 Mem:261.91M (Peak 816.34M) | Time:07:47:14.08 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:261.91M (Peak 816.34M) | Time:07:47:14.08 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading T_Maria_Blouse3g_Normal
+Info: Baking map saved to internal image, save it externally or pack it
+[garment] normal clean: outliers 31763
+[garment] baked Normal 2.9s
+[garment] material slots: ['M_Maria_Blouse', 'M_Blouse_Button']
+
+FBX export starting... 'C:\\Users\\homie\\Documents\\Unreal Projects\\WattleviewGrove\\_local\\characters\\garments\\Maria\\Maria_Blouse3g.fbx'
+export finished in 0.0610 sec.
+Info: Saved as "Maria_Blouse3g.blend"
+[garment] saved C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\Maria\Maria_Blouse3g.blend C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\Maria\Maria_Blouse3g.fbx tris 16036
+[garment] BLOUSE DONE tris 16036 time 13s
+
+Blender quit

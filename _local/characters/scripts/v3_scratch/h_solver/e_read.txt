@@ -1,0 +1,72 @@
+Body slot0 MID_MI_Skin_Body_MHC_VT_Editable_0 MaterialInstanceDynamic
+  V Basecolor Global Multiply <Struct 'LinearColor' (0x00000193D1FCC060) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>
+  S Roughness UI Multiply 1.1
+  S Roughness Global Multiply 1.0
+  S Specular Global Multiply 1.0
+  S Specular Noise Low Multiply 0.8
+  S Specular Noise Mid Multiply 0.65
+  S Specular Noise High Multiply 0.5
+  S Basecolor Global Saturation 0.0
+  S Scatter Distance Global Multiply 0.5
+  S Roughness Convexity Multiply 0.85
+  T Basecolor VT T_BodyBC_WristR_S
+  T Normal VT T_Chr0021_Body_N_VT
+  T Cavity VT T_Chr0021_Body_Ca_VT
+  T Underwear_Body_BaseColor T_Chr0000_Body_Underwear_BC
+  T Underwear_Body_Normal T_Chr0000_Body_Underwear_N
+  T Underwear_Mask T_Underwear_M
+  parent /MetaHumanCharacter/Materials/MI_Skin_Body_MHC_VT.MI_Skin_Body_MHC_VT
+Face slot0 MID_MI_Skin_Head_UI_LOD0_Editable_0 MaterialInstanceDynamic
+  V Makeup Foundation Color <Struct 'LinearColor' (0x00000193D1FC86A0) {r: 0.905944, g: 0.574075, b: 0.455111, a: 1.000000}>
+  V Makeup Concealer Color <Struct 'LinearColor' (0x00000193D1FCA0E0) {r: 1.000000, g: 0.769261, b: 0.609849, a: 1.000000}>
+  V Makeup Eye Primary Color <Struct 'LinearColor' (0x00000193D1FCF520) {r: 0.032592, g: 0.064948, b: 0.177083, a: 1.000000}>
+  V Makeup Eye Secondary Color <Struct 'LinearColor' (0x00000193D1FCACA0) {r: 0.000000, g: 0.000000, b: 0.000000, a: 1.000000}>
+  V Makeup Blusher Color <Struct 'LinearColor' (0x00000193D1FCF520) {r: 0.478261, g: 0.074728, b: 0.078529, a: 1.000000}>
+  V Makeup Lipstick Color <Struct 'LinearColor' (0x00000193D1FCA0E0) {r: 0.177083, g: 0.032697, b: 0.073450, a: 1.000000}>
+  V Basecolor Global Multiply <Struct 'LinearColor' (0x00000193D1FC86A0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>
+  S SA_ScalpRedness 0.3
+  S SA_ScalpSaturation 0.35
+  S SA_ForeheadRedness 0.15
+  S SA_ForeheadSaturation 0.25
+  S SA_NoseRedness 0.22
+  S SA_NoseSaturation 0.4
+  S SA_UnderEyeRedness 0.2
+  S SA_UnderEyeSaturation 0.35
+  S SA_CheeksRedness 0.25
+  S SA_CheeksSaturation 0.4
+  S SA_LipsRedness 0.2
+  S SA_LipsSaturation 0.18
+  S SA_ChinRedness 0.4
+  S SA_ChinSaturation 0.5
+  S SA_EarsRedness 0.4
+  S SA_EarsSaturation 0.5
+  S FrecklesSaturation 0.6
+  S Roughness UI Multiply 1.1
+  S Roughness Global Multiply 1.0
+  S Specular Global Multiply 1.0
+  S Specular Noise Low Multiply 0.8
+  S Specular Noise Mid Multiply 0.65
+  S Specular Noise High Multiply 0.5
+  S Basecolor Global Saturation 0.0
+  S Scatter Distance Global Multiply 0.5
+  S Roughness Convexity Multiply 0.85
+  T Basecolor T_Face_Editable_Basecolor_0
+  T Normal T_Face_Editable_Normal_4
+  T Cavity T_Face_Editable_Cavity_8
+  T Underwear_Mask T_Underwear_M
+  T Color_CHEST T_Skin_V1_Chest_BC
+  T Normal_CHEST T_Chr0021_Chest_N
+  T Cavity_Chest T_Chr0021_Chest_Ca
+  T Underwear_Chest_BaseColor T_Chr0000_Chest_Underwear_BC
+  T Underwear_Chest_Normal T_Chr0000_Chest_Underwear_N
+  T FrecklesMask None
+  T Makeup FoundationConcealer Mask T_Flat_Black_M
+  T Makeup EyeMask T_Flat_Black_M
+  T Makeup Blusher Mask T_Flat_Black_M
+  T Makeup Lipstick Mask T_Flat_Black_M
+  parent /MetaHumanCharacter/Materials/MI_Skin_Head_UI_LOD0.MI_Skin_Head_UI_LOD0
+Face slot1 MID_MI_Teeth_MHC_UI_Editable_0 MaterialInstanceDynamic
+  V Teeth Basecolor Multiply <Struct 'LinearColor' (0x00000193D1FC73A0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>
+  V Gums Basecolor Multiply <Struct 'LinearColor' (0x00000193D1FCF960) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>
+  V Plaque Basecolor Multiply <Struct 'LinearColor' (0x00000193D1FC8D60) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>
+  parent /MetaHumanCharacter/Materials/MI_Teeth_MHC_UI.MI_Teeth_MHC_UI

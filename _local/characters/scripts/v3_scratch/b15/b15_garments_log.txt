@@ -1,0 +1,12 @@
+FBX version: 7300
+FBX version: 7300
+FBX version: 7400
+B15G trousers ['Trousers'] 11302
+FBX version: 7400
+B15G blouse ['Blouse'] 9693
+FBX version: 7400
+B15G cardigan ['Cardigan'] 25000
+B15GJSON {"bust": {"body_per": 99.1, "body_hull": 94.3, "body_depth": 25.7, "cardigan": {"per": 151.6, "hull": 137.1, "front_y_minus_body": -1.52, "depth": 28.1, "width": 57.2}}, "underbust": {"body_per": 81.6, "body_hull": 81.3, "body_depth": 21.9, "cardigan": {"per": 97.7, "hull": 97.7, "front_y_minus_body": -4.95, "depth": 27.8, "width": 31.2}}, "waist": {"body_per": 83.3, "body_hull": 83.0, "body_depth": 22.9, "cardigan": {"per": 95.7, "hull": 95.7, "front_y_minus_body": -2.91, "depth": 27.5, "width": 31.3}}, "waist_at_0.60H": {"body_per": 88.7, "body_hull": 88.6, "body_depth": 23.5, "trousers": {"per": 92.4, "hull": 92.3, "front_y_minus_body": -0.55, "depth": 24.8, "width": 32.4}, "cardigan": {"per": 98.6, "hull": 98.6, "front_y_minus_body": -2.11, "depth": 27.6, "width": 33.8}}, "abdomen": {"body_per": 96.4, "body_hull": 96.3, "body_depth": 25.8, "trousers": {"per": 99.8, "hull": 99.8, "front_y_minus_body": -0.34, "depth": 26.8, "width": 35.6}, "cardigan": {"per": 105.0, "hull": 105.0, "front_y_minus_body": -1.58, "depth": 28.8, "width": 37.0}}, "hip_buttock": {"body_per": 101.1, "body_hull": 100.0, "body_depth": 25.5, "trousers": {"per": 103.9, "hull": 103.9, "front_y_minus_body": -0.42, "depth": 26.5, "width": 38.5}}, "mid_upper_arm": {"body_per": 26.7}, "forearm_max": {"body_per": 21.8, "cardigan": {"per": 30.4, "hull": 30.4}}, "mid_thigh": {"body_per": 42.4, "trousers": {"per": 56.3, "hull": 56.2}}, "knee": {"body_per": 36.2, "trousers": {"per": 44.9, "hull": 44.8}}, "calf_max": {"body_per": 34.1, "trousers": {"per": 45.2, "hull": 45.2}}}
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+
+Blender quit

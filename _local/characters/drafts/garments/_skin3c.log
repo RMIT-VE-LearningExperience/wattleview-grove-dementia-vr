@@ -1,0 +1,246 @@
+FBX version: 7300
+[skin] armature root bones 341 body BodyMesh_3.001 top BodyMesh_3
+[skin] body height after apply 1.271 m, arm scale (1.0, 1.0, 1.0)
+[skin] loaded Maria_Trousers 11801 faces
+[skin] loaded Maria_Blouse 2160 faces
+[skin] loaded Maria_Cardigan 10682 faces
+[skin] step A: blouse verts pulled inside the cardigan hem: 106
+[skin] sleeve l: cuff end 0.198 -> 0.218 m from elbow (forearm 0.218), factor 1.10, verts 818
+[skin] sleeve r: cuff end 0.198 -> 0.206 m from elbow (forearm 0.218), factor 1.04, verts 812
+[skin] trousers l: knee 0.361 ankle 0.014 hem 0.051 front hem 0.068 target -0.006
+[skin]   stretched below knee by factor 1.182
+[skin] trousers r: knee 0.361 ankle 0.014 hem 0.051 front hem 0.068 target -0.006
+[skin]   stretched below knee by factor 1.182
+[skin] trousers: pushed out of the body 2251
+[skin] body tris 60816 verts with weights 32334
+Info: 13 vertex weights limited
+[skin] Maria_Trousers groups 48 unweighted verts 0
+[skin] Maria_Blouse groups 33 unweighted verts 0
+Info: 12 vertex weights limited
+[skin] Maria_Cardigan groups 64 unweighted verts 0
+[skin] sleeve check {'Maria_Blouse': {'sleeve_verts': 0, 'sleeve_torso_dominant': 0}, 'Maria_Cardigan': {'sleeve_verts': 2027, 'sleeve_torso_dominant': 0}}
+[skin] coverage by bone {'ball_l': 0.0, 'ball_r': 0.0, 'bigtoe_01_l': 0.0, 'bigtoe_01_r': 0.0, 'bigtoe_02_l': 0.0, 'bigtoe_02_r': 0.0, 'calf_kneeBack_l': 1.0, 'calf_kneeBack_r': 1.0, 'calf_knee_l': 1.0, 'calf_knee_r': 1.0, 'calf_twistCor_02_l': 1.0, 'calf_twistCor_02_r': 1.0, 'calf_twist_01_l': 0.98, 'calf_twist_01_r': 0.98, 'calf_twist_02_l': 1.0, 'calf_twist_02_r': 1.0, 'clavicle_l': 1.0, 'clavicle_pec_l': 1.0, 'clavicle_pec_r': 1.0, 'clavicle_r': 0.93, 'foot_l': 0.03, 'foot_r': 0.03, 'hand_l': 0.01, 'hand_r': 0.0, 'index_01_bulge_l': 0.0, 'index_01_bulge_r': 0.0, 'index_01_l': 0.0, 'index_01_mcp_l': 0.0, 'index_01_mcp_r': 0.0, 'index_01_palm_l': 0.0, 'index_01_palm_r': 0.0, 'index_01_r': 0.0, 'index_01_side_out_l': 0.0, 'index_01_side_out_r': 0.0, 'index_02_bulge_l': 0.0, 'index_02_bulge_r': 0.0, 'index_02_pip_l': 0.0, 'index_02_pip_r': 0.0, 'index_02_side_out_l': 0.0, 'index_02_side_out_r': 0.0, 'index_03_bulge_l': 0.0, 'index_03_bulge_r': 0.0, 'index_03_l': 0.0, 'index_03_r': 0.0, 'index_metacarpal_l': 0.0, 'index_metacarpal_r': 0.0, 'indextoe_01_l': 0.0, 'indextoe_01_r': 0.0, 'indextoe_02_l': 0.0, 'indextoe_02_r': 0.0, 'littletoe_01_l': 0.0, 'littletoe_01_r': 0.0, 'littletoe_02_l': 0.0, 'littletoe_02_r': 0.0, 'lowerarm_in_l': 0.75, 'lowerarm_in_r': 0.75, 'lowerarm_out_l': 0.96, 'lowerarm_out_r': 0.96, 'lowerarm_twist_01_l': 0.29, 'lowerarm_twist_01_r': 0.23, 'lowerarm_twist_02_l': 0.58, 'lowerarm_twist_02_r': 0.57, 'middle_01_bulge_l': 0.0, 'middle_01_bulge_r': 0.0, 'middle_01_l': 0.0, 'middle_01_mcp_l': 0.0, 'middle_01_mcp_r': 0.0, 'middle_01_r': 0.0, 'middle_01_side_inn_l': 0.0, 'middle_01_side_inn_r': 0.0, 'middle_01_side_out_l': 0.0, 'middle_01_side_out_r': 0.0, 'middle_02_bulge_l': 0.0, 'middle_02_bulge_r': 0.0, 'middle_02_side_out_l': 0.0, 'middle_02_side_out_r': 0.0, 'middle_03_bulge_l': 0.0, 'middle_03_bulge_r': 0.0, 'middle_03_l': 0.0, 'middle_03_r': 0.0, 'middle_metacarpal_l': 0.0, 'middle_metacarpal_r': 0.0, 'middletoe_01_l': 0.0, 'middletoe_01_r': 0.0, 'middletoe_02_l': 0.0, 'middletoe_02_r': 0.0, 'pelvis': 0.92, 'pinky_01_bulge_l': 0.0, 'pinky_01_bulge_r': 0.0, 'pinky_01_l': 0.0, 'pinky_01_mcp_l': 0.0, 'pinky_01_mcp_r': 0.0, 'pinky_01_palm_l': 0.0, 'pinky_01_palm_r': 0.0, 'pinky_01_r': 0.0, 'pinky_01_side_inn_l': 0.0, 'pinky_01_side_inn_r': 0.0, 'pinky_02_bulge_l': 0.0, 'pinky_02_bulge_r': 0.0, 'pinky_02_dip_l': 0.0, 'pinky_02_dip_r': 0.0, 'pinky_02_in_l': 0.0, 'pinky_02_in_r': 0.0, 'pinky_02_l': 0.0, 'pinky_02_pip_l': 0.0, 'pinky_02_pip_r': 0.0, 'pinky_02_r': 0.0, 'pinky_03_bulge_l': 0.0, 'pinky_03_bulge_r': 0.0, 'pinky_03_l': 0.0, 'pinky_03_r': 0.0, 'pinky_metacarpal_l': 0.0, 'pinky_metacarpal_r': 0.0, 'ring_01_bulge_l': 0.0, 'ring_01_bulge_r': 0.0, 'ring_01_l': 0.0, 'ring_01_mcp_l': 0.0, 'ring_01_mcp_r': 0.0, 'ring_01_palm_l': 0.0, 'ring_01_palm_r': 0.0, 'ring_01_r': 0.0, 'ring_01_side_inn_l': 0.0, 'ring_01_side_inn_r': 0.0, 'ring_01_side_out_l': 0.0, 'ring_01_side_out_r': 0.0, 'ring_02_bulge_l': 0.0, 'ring_02_bulge_r': 0.0, 'ring_02_in_l': 0.0, 'ring_02_in_r': 0.0, 'ring_02_side_inn_l': 0.0, 'ring_02_side_inn_r': 0.0, 'ring_02_side_out_l': 0.0, 'ring_02_side_out_r': 0.0, 'ring_03_bulge_l': 0.0, 'ring_03_bulge_r': 0.0, 'ring_03_l': 0.0, 'ring_03_r': 0.0, 'ring_metacarpal_l': 0.0, 'ring_metacarpal_r': 0.0, 'ringtoe_01_l': 0.0, 'ringtoe_01_r': 0.0, 'ringtoe_02_l': 0.0, 'ringtoe_02_r': 0.0, 'spine_01': 1.0, 'spine_02': 1.0, 'spine_03': 0.99, 'spine_04': 0.91, 'spine_04_latissimus_l': 0.56, 'thigh_bck_lwr_l': 1.0, 'thigh_bck_lwr_r': 1.0, 'thigh_fwd_lwr_l': 1.0, 'thigh_fwd_lwr_r': 1.0, 'thigh_in_l': 0.0, 'thigh_in_r': 0.0, 'thigh_out_l': 1.0, 'thigh_out_r': 1.0, 'thigh_twistCor_01_l': 0.91, 'thigh_twistCor_01_r': 0.91, 'thigh_twistCor_02_l': 1.0, 'thigh_twistCor_02_r': 1.0, 'thumb_01_l': 0.0, 'thumb_01_r': 0.0, 'thumb_02_bulge_l': 0.0, 'thumb_02_bulge_r': 0.0, 'thumb_02_l': 0.0, 'thumb_02_r': 0.0, 'thumb_03_bulge_l': 0.0, 'thumb_03_bulge_r': 0.0, 'thumb_03_l': 0.0, 'thumb_03_pip_l': 0.0, 'thumb_03_pip_r': 0.0, 'thumb_03_r': 0.0, 'upperarm_bck_l': 1.0, 'upperarm_bck_r': 1.0, 'upperarm_bicep_l': 1.0, 'upperarm_bicep_r': 1.0, 'upperarm_fwd_l': 1.0, 'upperarm_fwd_r': 1.0, 'upperarm_in_l': 0.33, 'upperarm_in_r': 0.36, 'upperarm_out_l': 1.0, 'upperarm_out_r': 1.0, 'upperarm_tricep_l': 0.62, 'upperarm_tricep_r': 0.62, 'upperarm_twistCor_01_l': 0.58, 'upperarm_twistCor_01_r': 0.58, 'upperarm_twistCor_02_l': 0.79, 'upperarm_twistCor_02_r': 0.8, 'wrist_outer_l': 0.12, 'wrist_outer_r': 0.0}
+
+FBX export starting... 'C:\\Users\\homie\\Documents\\Unreal Projects\\WattleviewGrove\\_local\\characters\\export\\garments\\Maria_Trousers_skinned.fbx'
+(bpy.data.armatures['root'], 'POSE')
+export finished in 0.2254 sec.
+[skin] exported C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\export\garments\Maria_Trousers_skinned.fbx {'fbx': 'C:\\Users\\homie\\Documents\\Unreal Projects\\WattleviewGrove\\_local\\characters\\export\\garments\\Maria_Trousers_skinned.fbx', 'tris': 23602, 'materials': ['M_Maria_Trousers'], 'textures': ['T_Maria_Trousers_BaseColor.png', 'T_Maria_Trousers_Normal.png', 'T_Maria_Trousers_Roughness.png']}
+
+FBX export starting... 'C:\\Users\\homie\\Documents\\Unreal Projects\\WattleviewGrove\\_local\\characters\\export\\garments\\Maria_Blouse_skinned.fbx'
+(bpy.data.armatures['root'], 'POSE')
+export finished in 0.1535 sec.
+[skin] exported C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\export\garments\Maria_Blouse_skinned.fbx {'fbx': 'C:\\Users\\homie\\Documents\\Unreal Projects\\WattleviewGrove\\_local\\characters\\export\\garments\\Maria_Blouse_skinned.fbx', 'tris': 4260, 'materials': ['M_Maria_Blouse', 'M_Blouse_Button'], 'textures': ['T_Maria_Blouse_BaseColor.png', 'T_Maria_Blouse_Normal.png', 'T_Maria_Blouse_Roughness.png']}
+
+FBX export starting... 'C:\\Users\\homie\\Documents\\Unreal Projects\\WattleviewGrove\\_local\\characters\\export\\garments\\Maria_Cardigan_skinned.fbx'
+(bpy.data.armatures['root'], 'POSE')
+export finished in 0.1595 sec.
+Warning: Mesh 'Maria_Cardigan' has polygons with more than 4 vertices, cannot compute/export tangent space for it
+[skin] exported C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\export\garments\Maria_Cardigan_skinned.fbx {'fbx': 'C:\\Users\\homie\\Documents\\Unreal Projects\\WattleviewGrove\\_local\\characters\\export\\garments\\Maria_Cardigan_skinned.fbx', 'tris': 21296, 'materials': ['M_Maria_Cardigan', 'M_Cardigan_Button'], 'textures': ['T_Maria_Cardigan_BaseColor.png', 'T_Maria_Cardigan_Normal.png', 'T_Maria_Cardigan_Roughness.png']}
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Fra:1 Mem:63.55M (Peak 63.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BodyMesh_3.001
+Fra:1 Mem:63.56M (Peak 63.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Maria_Cardigan
+Fra:1 Mem:63.59M (Peak 63.59M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:76.13M (Peak 76.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:67.62M (Peak 76.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:67.62M (Peak 76.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:67.62M (Peak 76.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:67.62M (Peak 76.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:67.70M (Peak 76.13M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:67.70M (Peak 76.13M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:67.70M (Peak 76.13M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:67.70M (Peak 76.13M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:67.70M (Peak 76.13M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:67.70M (Peak 76.13M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:67.71M (Peak 76.13M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:67.71M (Peak 76.13M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:67.71M (Peak 76.13M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:70.52M (Peak 76.13M) | Time:00:00.06 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:70.52M (Peak 76.13M) | Time:00:00.06 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:74.55M (Peak 76.13M) | Time:00:00.06 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:74.55M (Peak 76.13M) | Time:00:00.06 | Mem:4.04M, Peak:4.04M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:74.55M (Peak 76.13M) | Time:00:00.06 | Mem:4.04M, Peak:4.04M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:74.55M (Peak 76.13M) | Time:00:00.06 | Mem:7.40M, Peak:7.40M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:74.55M (Peak 76.13M) | Time:00:00.06 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:74.55M (Peak 76.13M) | Time:00:00.06 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.07 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.07 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.07 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.07 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.07 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Blouse_Normal.png
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.07 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Cardigan_BaseColor.png
+Fra:1 Mem:93.55M (Peak 93.55M) | Time:00:00.07 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Cardigan_Normal.png
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.30 | Mem:302.04M, Peak:302.04M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.30 | Mem:302.04M, Peak:302.04M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.30 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.30 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.30 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.30 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.30 | Mem:302.04M, Peak:302.13M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.30 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.30 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:365.57M (Peak 365.57M) | Time:00:00.30 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:365.57M (Peak 365.57M) | Time:00:00.30 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Sample 0/12
+Fra:1 Mem:422.12M (Peak 422.12M) | Time:00:00.39 | Remaining:00:00.97 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Sample 1/12
+Fra:1 Mem:445.85M (Peak 481.45M) | Time:00:04.22 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Sample 12/12
+Fra:1 Mem:445.85M (Peak 481.45M) | Time:00:04.22 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\drafts\garments\skin3c_pose1_armsfwd_front.png'
+Time: 00:04.34 (Saving: 00:00.09)
+
+Info: Saved as "Maria_skinned.blend"
+[skin] render C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\drafts\garments\skin3c_pose1_armsfwd_front.png
+Fra:1 Mem:65.98M (Peak 65.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BodyMesh_3.001
+Fra:1 Mem:65.98M (Peak 65.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:76.13M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:67.71M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:67.71M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:67.71M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:70.52M (Peak 76.16M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:70.52M (Peak 76.16M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.05 | Mem:4.04M, Peak:4.04M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.05 | Mem:4.04M, Peak:4.04M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.05 | Mem:7.40M, Peak:7.40M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.06 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.06 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Blouse_Normal.png
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Cardigan_BaseColor.png
+Fra:1 Mem:93.55M (Peak 93.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Cardigan_Normal.png
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.04M, Peak:302.04M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.04M, Peak:302.04M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.32 | Mem:302.04M, Peak:302.13M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.32 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.32 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:365.57M (Peak 365.57M) | Time:00:00.32 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:365.57M (Peak 365.57M) | Time:00:00.32 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Sample 0/12
+Fra:1 Mem:422.12M (Peak 422.12M) | Time:00:00.40 | Remaining:00:00.95 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Sample 1/12
+Fra:1 Mem:445.85M (Peak 481.45M) | Time:00:03.95 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Sample 12/12
+Fra:1 Mem:445.85M (Peak 481.45M) | Time:00:03.95 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\drafts\garments\skin3c_pose1_armsfwd_tq.png'
+Time: 00:04.06 (Saving: 00:00.08)
+
+[skin] render C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\drafts\garments\skin3c_pose1_armsfwd_tq.png
+Fra:1 Mem:65.98M (Peak 65.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:65.98M (Peak 65.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fill
+Fra:1 Mem:65.98M (Peak 65.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:65.98M (Peak 65.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Maria_Cardigan
+Fra:1 Mem:67.15M (Peak 67.15M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Maria_Trousers
+Fra:1 Mem:67.15M (Peak 67.15M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Maria_Blouse
+Fra:1 Mem:76.13M (Peak 76.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:67.71M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:67.71M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:67.71M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:70.52M (Peak 76.16M) | Time:00:00.04 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:70.52M (Peak 76.16M) | Time:00:00.04 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.04 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.04 | Mem:4.04M, Peak:4.04M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.04 | Mem:4.04M, Peak:4.04M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.05 | Mem:7.40M, Peak:7.40M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.05 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.05 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Blouse_Normal.png
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Cardigan_BaseColor.png
+Fra:1 Mem:93.55M (Peak 93.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Trousers_Normal.png
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.04M, Peak:302.04M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.04M, Peak:302.04M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.04M, Peak:302.13M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:365.57M (Peak 365.57M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:365.57M (Peak 365.57M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Sample 0/12
+Fra:1 Mem:422.12M (Peak 422.12M) | Time:00:00.39 | Remaining:00:00.97 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Sample 1/12
+Fra:1 Mem:445.85M (Peak 481.45M) | Time:00:04.15 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Sample 12/12
+Fra:1 Mem:445.85M (Peak 481.45M) | Time:00:04.15 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\drafts\garments\skin3c_pose3_spine_head_front.png'
+Time: 00:04.27 (Saving: 00:00.09)
+
+[skin] render C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\drafts\garments\skin3c_pose3_spine_head_front.png
+Fra:1 Mem:65.98M (Peak 65.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BodyMesh_3.001
+Fra:1 Mem:65.98M (Peak 65.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Maria_Cardigan
+Fra:1 Mem:66.00M (Peak 66.00M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:76.13M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:67.62M (Peak 76.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:67.70M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:67.71M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:67.71M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:67.71M (Peak 76.16M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:70.52M (Peak 76.16M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:70.52M (Peak 76.16M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.06 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.06 | Mem:4.04M, Peak:4.04M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.06 | Mem:4.04M, Peak:4.04M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.06 | Mem:7.40M, Peak:7.40M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.06 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:74.55M (Peak 76.16M) | Time:00:00.06 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:11.05M, Peak:14.41M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Blouse_Normal.png
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Blouse_BaseColor.png
+Fra:1 Mem:77.55M (Peak 77.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Blouse_Roughness.png
+Fra:1 Mem:109.55M (Peak 109.55M) | Time:00:00.06 | Mem:14.04M, Peak:14.41M | Scene, ViewLayer | Updating Images | Loading T_Maria_Trousers_Normal.png
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.04M, Peak:302.04M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.04M, Peak:302.04M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.04M, Peak:302.13M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:365.56M (Peak 365.56M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:365.57M (Peak 365.57M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:365.57M (Peak 365.57M) | Time:00:00.31 | Mem:302.13M, Peak:302.13M | Scene, ViewLayer | Sample 0/12
+Fra:1 Mem:422.12M (Peak 422.12M) | Time:00:00.40 | Remaining:00:00.98 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Sample 1/12
+Fra:1 Mem:445.85M (Peak 481.45M) | Time:00:03.96 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Sample 12/12
+Fra:1 Mem:445.85M (Peak 481.45M) | Time:00:03.96 | Mem:358.50M, Peak:358.50M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\drafts\garments\skin3c_pose3_spine_head_tq.png'
+Time: 00:04.07 (Saving: 00:00.08)
+
+[skin] render C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\drafts\garments\skin3c_pose3_spine_head_tq.png
+[skin] DONE 20s
+
+Blender quit

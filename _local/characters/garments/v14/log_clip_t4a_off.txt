@@ -1,0 +1,379 @@
+[v10     1s] calib B [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]] err mean/max cm 0.06404952807501336 1.3379459312242694
+[v10     1s] ref check {'loc_cm_max': 0.0001, 'rot_deg_max': 0.1619, 'n': 341}
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\v14_final_t4a.blend"
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0000_c_id.png'
+Time: 00:02.00 (Saving: 00:00.16)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0000_c_skin.png'
+Time: 00:00.22 (Saving: 00:00.14)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0000_L15_id.png'
+Time: 00:00.20 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0000_L15_skin.png'
+Time: 00:00.24 (Saving: 00:00.16)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0000_R15_id.png'
+Time: 00:00.19 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0000_R15_skin.png'
+Time: 00:00.26 (Saving: 00:00.18)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0000_U10_id.png'
+Time: 00:00.21 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0000_U10_skin.png'
+Time: 00:00.19 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0000_D10_id.png'
+Time: 00:00.18 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0000_D10_skin.png'
+Time: 00:00.16 (Saving: 00:00.12)
+
+[v10     5s] frame 0 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0048_c_id.png'
+Time: 00:00.17 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0048_c_skin.png'
+Time: 00:00.18 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0048_L15_id.png'
+Time: 00:00.17 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0048_L15_skin.png'
+Time: 00:00.17 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0048_R15_id.png'
+Time: 00:00.16 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0048_R15_skin.png'
+Time: 00:00.18 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0048_U10_id.png'
+Time: 00:00.17 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0048_U10_skin.png'
+Time: 00:00.17 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0048_D10_id.png'
+Time: 00:00.19 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0048_D10_skin.png'
+Time: 00:00.19 (Saving: 00:00.12)
+
+[v10     7s] frame 48 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0096_c_id.png'
+Time: 00:00.19 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0096_c_skin.png'
+Time: 00:00.20 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0096_L15_id.png'
+Time: 00:00.18 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0096_L15_skin.png'
+Time: 00:00.21 (Saving: 00:00.14)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0096_R15_id.png'
+Time: 00:00.23 (Saving: 00:00.15)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0096_R15_skin.png'
+Time: 00:00.25 (Saving: 00:00.15)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0096_U10_id.png'
+Time: 00:00.22 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0096_U10_skin.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0096_D10_id.png'
+Time: 00:00.21 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0096_D10_skin.png'
+Time: 00:00.23 (Saving: 00:00.13)
+
+[v10     9s] frame 96 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0156_c_id.png'
+Time: 00:00.21 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0156_c_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0156_L15_id.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0156_L15_skin.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0156_R15_id.png'
+Time: 00:00.20 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0156_R15_skin.png'
+Time: 00:00.22 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0156_U10_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0156_U10_skin.png'
+Time: 00:00.18 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0156_D10_id.png'
+Time: 00:00.18 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0156_D10_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+[v10    12s] frame 156 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0192_c_id.png'
+Time: 00:00.21 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0192_c_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0192_L15_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0192_L15_skin.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0192_R15_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0192_R15_skin.png'
+Time: 00:00.20 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0192_U10_id.png'
+Time: 00:00.21 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0192_U10_skin.png'
+Time: 00:00.22 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0192_D10_id.png'
+Time: 00:00.22 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0192_D10_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+[v10    14s] frame 192 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0216_c_id.png'
+Time: 00:00.21 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0216_c_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0216_L15_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0216_L15_skin.png'
+Time: 00:00.18 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0216_R15_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0216_R15_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0216_U10_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0216_U10_skin.png'
+Time: 00:00.20 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0216_D10_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0216_D10_skin.png'
+Time: 00:00.21 (Saving: 00:00.11)
+
+[v10    16s] frame 216 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0240_c_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0240_c_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0240_L15_id.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0240_L15_skin.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0240_R15_id.png'
+Time: 00:00.22 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0240_R15_skin.png'
+Time: 00:00.25 (Saving: 00:00.15)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0240_U10_id.png'
+Time: 00:00.22 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0240_U10_skin.png'
+Time: 00:00.21 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0240_D10_id.png'
+Time: 00:00.23 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0240_D10_skin.png'
+Time: 00:00.21 (Saving: 00:00.13)
+
+[v10    18s] frame 240 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0264_c_id.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0264_c_skin.png'
+Time: 00:00.21 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0264_L15_id.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0264_L15_skin.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0264_R15_id.png'
+Time: 00:00.24 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0264_R15_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0264_U10_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0264_U10_skin.png'
+Time: 00:00.25 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0264_D10_id.png'
+Time: 00:00.21 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0264_D10_skin.png'
+Time: 00:00.23 (Saving: 00:00.14)
+
+[v10    20s] frame 264 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0288_c_id.png'
+Time: 00:00.23 (Saving: 00:00.14)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0288_c_skin.png'
+Time: 00:00.28 (Saving: 00:00.14)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0288_L15_id.png'
+Time: 00:00.21 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0288_L15_skin.png'
+Time: 00:00.21 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0288_R15_id.png'
+Time: 00:00.21 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0288_R15_skin.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0288_U10_id.png'
+Time: 00:00.20 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0288_U10_skin.png'
+Time: 00:00.22 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0288_D10_id.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0288_D10_skin.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+[v10    23s] frame 288 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0296_c_id.png'
+Time: 00:00.23 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0296_c_skin.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0296_L15_id.png'
+Time: 00:00.21 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0296_L15_skin.png'
+Time: 00:00.24 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0296_R15_id.png'
+Time: 00:00.20 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0296_R15_skin.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0296_U10_id.png'
+Time: 00:00.23 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0296_U10_skin.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0296_D10_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0296_D10_skin.png'
+Time: 00:00.22 (Saving: 00:00.11)
+
+[v10    25s] frame 296 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0304_c_id.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0304_c_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0304_L15_id.png'
+Time: 00:00.22 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0304_L15_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0304_R15_id.png'
+Time: 00:00.21 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0304_R15_skin.png'
+Time: 00:00.21 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0304_U10_id.png'
+Time: 00:00.20 (Saving: 00:00.12)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0304_U10_skin.png'
+Time: 00:00.20 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0304_D10_id.png'
+Time: 00:00.21 (Saving: 00:00.13)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0304_D10_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+[v10    27s] frame 304 done
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0311_c_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0311_c_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0311_L15_id.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0311_L15_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0311_R15_id.png'
+Time: 00:00.20 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0311_R15_skin.png'
+Time: 00:00.20 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0311_U10_id.png'
+Time: 00:00.20 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0311_U10_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0311_D10_id.png'
+Time: 00:00.22 (Saving: 00:00.11)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\clip_t4a_off\f0311_D10_skin.png'
+Time: 00:00.19 (Saving: 00:00.11)
+
+[v10    29s] frame 311 done
+[v10    29s] DONE 29.0
+
+Blender quit

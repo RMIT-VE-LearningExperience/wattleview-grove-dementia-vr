@@ -1,0 +1,7 @@
+R3N_Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 nv 33845 bones 875 wsel 33845
+R3N_Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3 nv 30455 bones 342 wsel 3217
+R3_Face /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_0 nv 33845 bones 875 wsel 33845
+R3_Body /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_1 nv 30455 bones 342 wsel 3225
+MA_Face /Game/MetaHumans/Maria/Face/SKM_Maria_FaceMesh.SKM_Maria_FaceMesh nv 33845 bones 875 wsel 33845
+MA_Body /Game/MetaHumans/Maria/Body/SKM_Maria_BodyMesh.SKM_Maria_BodyMesh nv 23780 bones 342 wsel 4349
+FIX_Body /Game/_Local/N4/SKM_R3N_Body_SeamFix.SKM_R3N_Body_SeamFix nv 30455 bones 342 wsel 3217

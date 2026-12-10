@@ -1,0 +1,14 @@
+# H1 state log
+- 23:33:43 step0: map /Game/Maps/HospitalRoom (committed map, loaded at editor start), dirty packages 0, 135 actors, MetaHuman actor present: 'Maria' BP_Maria_C (6 GroomComponents, 3 SkelMesh). Not saved, not edited. Note: a MetaHuman BP was already loaded before R3N (hair rule risk).
+- 23:34:26 step1: new_blank_map(False) -> /Temp/Untitled_1 (HospitalRoom had 0 dirty, not saved). step2: studio.build/relight(6,1)/prepare + N3 lights; studio.relight gives Key/Fill values different from N4-3, so all 5 spots set by hand to the N4-3 table (Key src45 soft60 cone60; Fill/Rim no shadow). OK.
+- 23:34:51 step3: R3N placed (try_add True, spawn ok) at (0,0,6) yaw -90. Right after spawn all 6 GroomComponents groom_asset None (may fill after ticks).
+- 23:35:36 step4a: after 8 s grooms still None. R3N asset slot selections exist: Peachfuzz, Eyebrows, Eyelashes, Hair, Character (external wardrobe items). Next: assemble_for_preview(R3N) (hairloop.body_place method), no save.
+- 23:36:15 step4b: assemble_for_preview(R3N) -> Hair=Hair_S_BobLayered, Eyebrows=Eyebrows_M_Thin, Eyelashes_S_Sparse, Peachfuzz_M_Thin (+bindings). Test capture h1_tmp/H1_wake0_front_bust.png: bald, no brows (before wake). Next: wake_hair.
+- 23:36:50 step4c: wake_hair #1 (sim 1), 10 s, capture (sim 0) -> h1_tmp/H1_wake1_front_bust.png: WHITE SCALP HAIR RENDERS (bob). Eyebrows not clearly visible at this size (check in close shot).
+- 23:37:23 step4d: wake_hair #2, capture front_face h1_tmp/H1_wake2_front_face.png: scalp hair + pale thin eyebrows render. Hair step DONE. Next: AnimDriver.
+- 23:37:33 step5: AnimDriver (0,0,0) yaw -90, mesh BodyMesh_1 (R3N Body), CUSTOM mode, hidden; R3N Body+Face leader = SkeletalMeshComponent0; Face PP override ABP_Face_PostProcess set. Next: load SeamFixW.
+- 23:37:53 step6: SKM_R3N_Body_SeamFixW loaded from disk: 32334 verts (= BodyMesh_1 LOD0), 1 LOD, slots body_shader_shader(None)+MaterialSlot(None), Body PP ABP set. Swapped on R3N Body, slot0 = MID_MI_Skin_Body_MHC_VT_Editable_0 re-applied, leader re-set. Grooms still assigned.
+- 23:38:10 step7: N5 set_mid.py on R3N: Body mult (1,1,1,1), sat 0, Normal Global 0.6, Micro Body 1.5, Micro Face 1.35 (read back OK). Eyes slots 3/4: Iris Color Multiply (0.78,0.52,0.32,1), Primary 0.48, Secondary 0.40 (were 1,1,1 / 0.37 / 0.30). Next: pose v3k f150.
+- 23:38:38 step8: use_seq(v3k)+set_frame(150) one call: LS_V3Proof 390, time 150 (saved by use_seq). Face head socket z 142.87. New shot script scripts/v3_scratch/h1/shot.py (show-only Body+Face+grooms+panels, prepare() first). Next: first test shot.
+- 2026-11-23 23:40 step 9: 6 proof shots done (bust front/q34/side, nape back (shot again h70), head close, full front), 1920x1080, grooms Hair/Eyebrows/Eyelashes/Peachfuzz in show-only list. Looked at all 6.
+- 2026-11-23 23:40 step 10: '# H1' part appended to REBUILD.md

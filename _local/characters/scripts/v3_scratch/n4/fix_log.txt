@@ -1,0 +1,20 @@
+weights set on 92 body verts, face bones missing on body: []
+bone list same as R3: True
+bones copied from /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_1
+mat list (<Array object at 0x00000193A2048430>, <Array object at 0x00000193A20483F0>)
+materials not set: list index out of range
+Traceback (most recent call last):
+  File "<string>", line 54, in <module>
+AttributeError: type object 'GeometryScript_AssetUtils' has no attribute 'create_new_skeletal_mesh_asset_from_mesh'
+
+weights set on 92 body verts, face bones missing on body: []
+bone list same as R3: True
+bones copied from /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_1
+mat list (<Array object at 0x00000193A2022630>, <Array object at 0x00000193A20225F0>)
+materials [('body_shader_shader', 'MID_MI_Skin_Body_MHC_VT_Editable_1')]
+create -> (<Object '/Game/_Local/N4/SKM_R3N_Body_SeamFix.SKM_R3N_Body_SeamFix' (0x0000019694EF4600) Class 'SkeletalMesh'>, <GeometryScriptOutcomePins.SUCCESS: 1>)
+body src /Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_3
+weights set on 92 body verts, face bones missing on body: []
+mat list (<Array object at 0x00000193A2163770>, <Array object at 0x00000193A21630F0>)
+materials [('body_shader_shader', 'MID_MI_Skin_Body_MHC_VT_Editable_1')]
+create -> (<Object '/Game/_Local/N4/SKM_R3N_Body_SeamFixW.SKM_R3N_Body_SeamFixW' (0x00000196DDD25A00) Class 'SkeletalMesh'>, <GeometryScriptOutcomePins.SUCCESS: 1>)

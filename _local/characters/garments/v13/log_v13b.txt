@@ -1,0 +1,148 @@
+[v10     4s] covered 2124 faces to remove 243
+[v10     4s] REST {"src": "v13_final.blend", "rest_covered_verts": 2124, "faces_removed": 243, "border_verts": 221, "band_verts": 1986, "rest_border_width_cm": {"min": 1.2, "p5": 1.2}, "rest_gap_band_before_cm": {"min": 0.0, "p5": 0.077}, "tris": {"before": 53252, "after": 52767}, "verts": {"before": 26636, "after": 26498}, "push": {"moved": 652, "max_mm": 7.0, "limited": 114}, "rest_gap_band_after_cm": {"min": 0.0, "p5": 0.135, "under_0p3_deep": 110}, "rest_gap_pushed_zone_cm": {"verts": 432, "min": 0.056, "p5": 0.354, "under_0p3": 19}, "rest_band_body_clear_min_mm": 4.91}
+Info: Saved as "v13b_final.blend"
+[v10     5s] POSE turnL20 {"border_width_min_cm": 1.0, "border_width_p5_cm": 1.2, "border_under_0p8": 0, "band_gap_min_cm": 0.0, "band_uncovered": 7, "under_0p8_at": []}
+[v10     5s] POSE turnR20 {"border_width_min_cm": 1.0, "border_width_p5_cm": 1.2, "border_under_0p8": 0, "band_gap_min_cm": 0.001, "band_uncovered": 1, "under_0p8_at": []}
+[v10     6s] POSE shrug8 {"border_width_min_cm": 1.0, "border_width_p5_cm": 1.0, "border_under_0p8": 0, "band_gap_min_cm": 0.002, "band_uncovered": 3, "under_0p8_at": []}
+[v10     6s] POSE turnL20_shrug8 {"border_width_min_cm": 1.0, "border_width_p5_cm": 1.0, "border_under_0p8": 0, "band_gap_min_cm": 0.009, "band_uncovered": 6, "under_0p8_at": []}
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\v13_final.blend"
+Fra:1 Mem:129.56M (Peak 137.11M) | Time:00:02.57 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.11M) | Time:00:02.63 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\rest_01_front_bust.png'
+Time: 00:02.74 (Saving: 00:00.08)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\rest_02_q34_left.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\rest_03_q34_right.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\rest_07_top_shoulders.png'
+Time: 00:00.22 (Saving: 00:00.05)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\rest_06_back_nape.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\rest_13_leaf_left_close.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_01_front_bust.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_02_q34_left.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_03_q34_right.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_07_top_shoulders.png'
+Time: 00:00.22 (Saving: 00:00.05)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_06_back_nape.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_13_leaf_left_close.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnR20_01_front_bust.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnR20_02_q34_left.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnR20_03_q34_right.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnR20_07_top_shoulders.png'
+Time: 00:00.21 (Saving: 00:00.05)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnR20_06_back_nape.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnR20_13_leaf_left_close.png'
+Time: 00:00.24 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_shrug8_01_front_bust.png'
+Time: 00:00.26 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_shrug8_02_q34_left.png'
+Time: 00:00.25 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_shrug8_03_q34_right.png'
+Time: 00:00.24 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_shrug8_07_top_shoulders.png'
+Time: 00:00.22 (Saving: 00:00.05)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_shrug8_06_back_nape.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:129.56M (Peak 137.12M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\turnL20_shrug8_13_leaf_left_close.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:127.67M (Peak 134.45M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:127.67M (Peak 134.45M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\marker_hole_top.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:127.67M (Peak 134.45M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:127.67M (Peak 134.45M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\renders\v13b\marker_hole_left.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+
+FBX export starting... 'C:\\Users\\homie\\Documents\\Unreal Projects\\WattleviewGrove\\_local\\characters\\garments\\v13\\export\\MariaElder_Cardigan_v13b.fbx'
+export finished in 0.2442 sec.
+Warning: Mesh 'Cardigan' has polygons with more than 4 vertices, cannot compute/export tangent space for it
+[v10    15s] exported C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\export\MariaElder_Cardigan_v13b.fbx
+[v10    15s] DONE 15.1
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v13\v13b_final.blend"
+
+Blender quit

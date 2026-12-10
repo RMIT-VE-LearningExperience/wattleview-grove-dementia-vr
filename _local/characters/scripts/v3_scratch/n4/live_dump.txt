@@ -1,0 +1,51 @@
+Studio_Floor [StaticMeshActor] loc(0.00,0.00,0.00) rot(p0.00 y0.00 r0.00) hiddenEd=False
+Studio_BackWall [StaticMeshActor] loc(-300.00,0.00,500.00) rot(p90.00 y0.00 r0.00) hiddenEd=False
+Studio_WallLeft [StaticMeshActor] loc(0.00,-1500.00,500.00) rot(p0.00 y0.00 r90.00) hiddenEd=False
+Studio_WallRight [StaticMeshActor] loc(0.00,1500.00,500.00) rot(p0.00 y0.00 r-90.00) hiddenEd=False
+Studio_PostProcess [PostProcessVolume] loc(0.00,0.00,0.00) rot(p0.00 y0.00 r0.00) hiddenEd=False enabled=True unbound=True
+Studio_Key [SpotLight] loc(206.96,318.69,330.00) rot(p-31.18 y-123.00 r-0.00) hiddenEd=False
+   light SpotLightComponent int=168.0 units=<LightUnits.CANDELAS: 1> col=(255,255,255) useTemp=False temp=6500.0 shadow=True visible=True attenuation_radius=3000.0 source_radius=45.0 soft_source_radius=60.0 source_length=0.0 inner_cone_angle=20.0 outer_cone_angle=60.0 specular_scale=1.0 affects_world=True
+Studio_Fill [SpotLight] loc(156.29,368.20,150.00) rot(p-3.58 y-113.00 r-0.00) hiddenEd=False
+   light SpotLightComponent int=60.0 units=<LightUnits.CANDELAS: 1> col=(255,255,255) useTemp=False temp=6500.0 shadow=False visible=True attenuation_radius=3000.0 source_radius=80.0 soft_source_radius=0.0 source_length=0.0 inner_cone_angle=20.0 outer_cone_angle=40.0 specular_scale=1.0 affects_world=True
+Studio_Rim [SpotLight] loc(-220.00,120.00,300.00) rot(p-30.90 y-28.61 r-0.00) hiddenEd=False
+   light SpotLightComponent int=48.0 units=<LightUnits.CANDELAS: 1> col=(255,255,255) useTemp=False temp=6500.0 shadow=False visible=True attenuation_radius=3000.0 source_radius=30.0 soft_source_radius=0.0 source_length=0.0 inner_cone_angle=20.0 outer_cone_angle=40.0 specular_scale=1.0 affects_world=True
+Studio_Sky [SkyLight] loc(0.00,0.00,400.00) rot(p0.00 y0.00 r0.00) hiddenEd=False
+   skylight int=1.0 source=<SkyLightSourceType.SLS_SPECIFIED_CUBEMAP: 1> cubemap=<Object '/Engine/EngineResources/GrayLightTextureCube.GrayLightTextureCube' (0x0000019413448A00) Class 'TextureCube'> visible=True
+R3 [MetaHumanDefaultEditorPipelineActor] loc(0.00,0.00,6.00) rot(p0.00 y-90.00 r0.00) hiddenEd=False
+   comp Body mesh=/Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_1 leader=AnimDriver.SkeletalMeshComponent0 visible=True animMode=<AnimationMode.ANIMATION_BLUEPRINT: 0> anim=None animClass=None ppABP=<Object '/Temp/Untitled_1.Untitled:PersistentLevel.MetaHumanDefaultEditorPipelineActor_0.Body.ABP_Body_PostProcess_C_1' (0x000001952AFE7800) Class 'ABP_Body_PostProcess_C'>
+   bodymat0=MID_MI_Skin_Body_MHC_VT_Editable_0 mul=<Struct 'LinearColor' (0x000001923AF5FB60) {r: 0.955000, g: 1.055000, b: 1.150000, a: 1.000000}> sat=0.0
+   comp Face mesh=/Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_0 leader=AnimDriver.SkeletalMeshComponent0 visible=True animMode=<AnimationMode.ANIMATION_BLUEPRINT: 0> anim=None animClass=None ppABP=None
+   comp G_Trousers mesh=None leader=None visible=False animMode=<AnimationMode.ANIMATION_BLUEPRINT: 0> anim=None animClass=None ppABP=None
+AnimDriver [SkeletalMeshActor] loc(0.00,0.00,0.00) rot(p0.00 y-90.00 r0.00) hiddenEd=False
+   comp SkeletalMeshComponent0 mesh=/Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_1 leader=None visible=False animMode=<AnimationMode.ANIMATION_CUSTOM_MODE: 2> anim=None animClass=None ppABP=<Object '/Temp/Untitled_1.Untitled:PersistentLevel.SkeletalMeshActor_0.SkeletalMeshComponent0.ABP_Body_PostProcess_C_333' (0x00000196CBF60000) Class 'ABP_Body_PostProcess_C'>
+Studio_Capture ERR Traceback (most recent call last):
+  File "<string>", line 29, in <module>
+TypeError: not all arguments converted during string formatting
+
+G_Trousers [SkeletalMeshActor] loc(0.00,0.00,0.00) rot(p0.00 y-90.00 r0.00) hiddenEd=False
+   comp SkeletalMeshComponent0 mesh=/Game/_Local/Garments/Maria_Trousers_skinned.Maria_Trousers_skinned leader=None visible=False animMode=<AnimationMode.ANIMATION_SINGLE_NODE: 1> anim=None animClass=None ppABP=None
+G_Cardigan [SkeletalMeshActor] loc(0.00,0.00,0.00) rot(p0.00 y-90.00 r0.00) hiddenEd=False
+   comp SkeletalMeshComponent0 mesh=/Game/_Local/Garments/Maria_Cardigan_skinned_3f.Maria_Cardigan_skinned_3f leader=None visible=False animMode=<AnimationMode.ANIMATION_SINGLE_NODE: 1> anim=None animClass=None ppABP=None
+G_Blouse [SkeletalMeshActor] loc(0.00,0.00,0.00) rot(p0.00 y-90.00 r0.00) hiddenEd=False
+   comp SkeletalMeshComponent0 mesh=/Game/_Local/Garments/Maria_Blouse_skinned_4b.Maria_Blouse_skinned_4b leader=None visible=False animMode=<AnimationMode.ANIMATION_SINGLE_NODE: 1> anim=None animClass=None ppABP=None
+Tmp_BgLight [SpotLight] loc(300.00,-250.00,350.00) rot(p-15.70 y125.05 r0.00) hiddenEd=False
+   light SpotLightComponent int=60.0 units=<LightUnits.CANDELAS: 1> col=(255,255,255) useTemp=False temp=6500.0 shadow=False visible=False attenuation_radius=3000.0 source_radius=0.0 soft_source_radius=0.0 source_length=0.0 inner_cone_angle=0.0 outer_cone_angle=50.0 specular_scale=1.0 affects_world=True
+TMP_BodyRef [SkeletalMeshActor] loc(0.00,0.00,0.00) rot(p0.00 y0.00 r0.00) hiddenEd=False
+   comp SkeletalMeshComponent0 mesh=/Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_1 leader=None visible=False animMode=<AnimationMode.ANIMATION_BLUEPRINT: 0> anim=None animClass=None ppABP=<Object '/Temp/Untitled_1.Untitled:PersistentLevel.SkeletalMeshActor_8.SkeletalMeshComponent0.ABP_Body_PostProcess_C_0' (0x00000195653F1400) Class 'ABP_Body_PostProcess_C'>
+TMP_G5_CardRef [SkeletalMeshActor] loc(0.00,0.00,6.00) rot(p0.00 y-90.00 r0.00) hiddenEd=False
+   comp SkeletalMeshComponent0 mesh=/Game/_Local/Garments/Maria_Cardigan_skinned_5a.Maria_Cardigan_skinned_5a leader=None visible=False animMode=<AnimationMode.ANIMATION_SINGLE_NODE: 1> anim=None animClass=None ppABP=None
+TMP_G5_Lead [SkeletalMeshActor] loc(0.00,400.00,6.00) rot(p0.00 y-90.00 r0.00) hiddenEd=False
+   comp SkeletalMeshComponent0 mesh=/Game/_Local/Garments/Maria_Cardigan_skinned_3f.Maria_Cardigan_skinned_3f leader=None visible=False animMode=<AnimationMode.ANIMATION_BLUEPRINT: 0> anim=None animClass=None ppABP=None
+R3N [MetaHumanDefaultEditorPipelineActor] loc(0.00,0.00,6.00) rot(p0.00 y-90.00 r0.00) hiddenEd=False
+   comp Body mesh=/Game/_Local/N4/SKM_R3N_Body_SeamFixW.SKM_R3N_Body_SeamFixW leader=AnimDriver.SkeletalMeshComponent0 visible=True animMode=<AnimationMode.ANIMATION_BLUEPRINT: 0> anim=None animClass=None ppABP=<Object '/Temp/Untitled_1.Untitled:PersistentLevel.MetaHumanDefaultEditorPipelineActor_1.Body.ABP_Body_PostProcess_C_31' (0x00000196D3D4DC00) Class 'ABP_Body_PostProcess_C'>
+   bodymat0=MID_MI_Skin_Body_MHC_VT_Editable_1 mul=<Struct 'LinearColor' (0x000001923AF5F9E0) {r: 0.955000, g: 1.055000, b: 1.150000, a: 1.000000}> sat=0.0
+   comp Face mesh=/Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_2 leader=AnimDriver.SkeletalMeshComponent0 visible=True animMode=<AnimationMode.ANIMATION_BLUEPRINT: 0> anim=None animClass=None ppABP=<Object '/Temp/Untitled_1.Untitled:PersistentLevel.MetaHumanDefaultEditorPipelineActor_1.Face.ABP_Face_PostProcess_C_1' (0x00000196D9614800) Class 'ABP_Face_PostProcess_C'>
+N3_FillR [SpotLight] loc(250.00,-300.00,170.00) rot(p-5.85 y129.81 r0.00) hiddenEd=False
+   light SpotLightComponent int=50.0 units=<LightUnits.CANDELAS: 1> col=(255,255,255) useTemp=False temp=6500.0 shadow=True visible=True attenuation_radius=3000.0 source_radius=30.0 soft_source_radius=0.0 source_length=0.0 inner_cone_angle=20.0 outer_cone_angle=40.0 specular_scale=1.0 affects_world=True
+N3_Back [SpotLight] loc(-260.00,-180.00,260.00) rot(p-23.12 y34.70 r0.00) hiddenEd=False
+   light SpotLightComponent int=70.0 units=<LightUnits.CANDELAS: 1> col=(255,255,255) useTemp=False temp=6500.0 shadow=True visible=True attenuation_radius=3000.0 source_radius=30.0 soft_source_radius=0.0 source_length=0.0 inner_cone_angle=20.0 outer_cone_angle=40.0 specular_scale=1.0 affects_world=True
+R3N_B [MetaHumanDefaultEditorPipelineActor] loc(0.00,0.00,6.00) rot(p0.00 y-90.00 r0.00) hiddenEd=False
+   comp Body mesh=/Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.BodyMesh_5 leader=AnimDriver.SkeletalMeshComponent0 visible=True animMode=<AnimationMode.ANIMATION_BLUEPRINT: 0> anim=None animClass=None ppABP=<Object '/Temp/Untitled_1.Untitled:PersistentLevel.MetaHumanDefaultEditorPipelineActor_2.Body.ABP_Body_PostProcess_C_2' (0x00000196756BC800) Class 'ABP_Body_PostProcess_C'>
+   bodymat0=MID_MI_Skin_Body_MHC_VT_Editable_2 mul=<Struct 'LinearColor' (0x000001923AF5F9E0) {r: 0.955000, g: 1.055000, b: 1.150000, a: 1.000000}> sat=0.0
+   comp Face mesh=/Engine/Transient.UnrealEdEngine_0:MetaHumanCharacterEditorSubsystem_0.FaceMesh_4 leader=AnimDriver.SkeletalMeshComponent0 visible=True animMode=<AnimationMode.ANIMATION_BLUEPRINT: 0> anim=None animClass=None ppABP=None
+world /Temp/Untitled_1.Untitled

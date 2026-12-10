@@ -1,0 +1,26 @@
+ok set /Game/_Local/AnimTest/RT_AS_RelaxedIdle_R3 150
+shot src150_nape_side
+ok set /Game/_Local/AnimTest/RT_AS_RelaxedIdle_R3_v3g 150
+shot v3g150_nape_side
+d_list ok 226
+shot e0_neck_front
+shot e0_neck_side
+e_set e1 (0.965, 1.035, 1.1) 0.0
+shot e1_neck_front
+shot e1_neck_side
+e_set e2 (0.955, 1.055, 1.15) 0.0
+shot e2_neck_front
+shot e2_neck_side
+ok set /Game/_Local/AnimTest/RT_AS_RelaxedIdle_R3_v3h 150
+shot v3h_front
+shot v3h_side
+shot v3h_back
+shot v3h_q34
+shot v3h_hands
+shot v3h_nape
+ok set /Game/_Local/AnimTest/RT_AS_RelaxedIdle_R3_v3i 150
+shot v3i_front
+shot v3i_side
+shot v3i_back
+shot v3i_q34
+shot v3i_hands

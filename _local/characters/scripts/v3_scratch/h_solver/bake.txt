@@ -1,0 +1,1 @@
+ok /Game/_Local/AnimTest/RT_AS_RelaxedIdle_R3_v3i frames 391 tracks 342 saved True len 13.000

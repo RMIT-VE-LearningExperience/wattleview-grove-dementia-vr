@@ -1,0 +1,75 @@
+FBX version: 7300
+[v10     3s] face {'src': 'C:\\Users\\homie\\Documents\\Unreal Projects\\WattleviewGrove\\_local\\characters\\export\\MariaElder_R3N_face.fbx', 'verts': 34657, 'objs': ['FaceMesh_0', 'FaceMesh_0.001', 'root.001'], 'bone_head': [0.0, -0.0007, 1.3129, 0.0, -0.0007, 1.3129], 'bone_neck_02': [0.0, 0.009, 1.2644, 0.0, 0.009, 1.2644], 'bone_neck_01': [0.0, 0.0192, 1.2179, 0.0, 0.0192, 1.2179], 'shift_cm': [0.0, 0.0, 0.0]}
+[v10     4s] bust done 0.9
+[v10     4s] neck raise/pull [0.01, 1.62] clamped 22 386
+[v10     5s] collar + placket 2
+[v10     6s] solidify done
+[v10     7s] REST {"fold_to_neck_cm": {"10": 4.11, "20": 4.14, "30": 4.11, "40": 3.64, "50": 3.24, "60": 2.98, "70": 2.39, "80": 1.68, "90": 1.54, "100": 2.23, "110": 2.68, "120": 2.07, "130": 1.67, "140": 1.13, "150": 1.09, "160": 1.06, "170": 1.02, "180": 0.98, "190": 1.0, "200": 1.05, "210": 1.09, "220": 1.11, "230": 1.44, "240": 2.16, "250": 3.01, "260": 2.6, "270": 1.81, "280": 2.11, "290": 2.73, "300": 3.06, "310": 3.54, "320": 3.91, "330": 4.14, "340": 3.96}, "leaf_fall_cm": {"10": 2.59, "20": 5.34, "30": 4.55, "40": 3.77, "50": 3.29, "60": 2.84, "70": 2.47, "80": 2.45, "90": 2.47, "100": 2.76, "110": 2.84, "120": 3.82, "130": 4.01, "140": 4.02, "150": 4.05, "160": 4.06, "170": 4.06, "180": 4.03, "190": 4.04, "200": 4.03, "210": 4.02, "220": 4.01, "230": 3.97, "240": 3.9, "250": 2.93, "260": 2.76, "270": 2.5, "280": 2.45, "290": 2.45, "300": 2.95, "310": 3.32, "320": 3.88, "330": 4.63, "340": 5.39}, "stand_gap_min_cm": {"10": 3.61, "20": 3.61, "30": 3.48, "40": 3.0, "50": 2.71, "60": 2.44, "70": 1.42, "80": 0.53, "90": 0.27, "100": -1.4, "110": -2.15, "120": 0.46, "130": 0.42, "140": 0.55, "150": 0.54, "160": 0.51, "170": 0.47, "180": 0.42, "190": 0.46, "200": 0.51, "210": 0.55, "220": 0.57, "230": 0.51, "240": 0.53, "250": -1.24, "260": -0.51, "270": 0.31, "280": 0.89, "290": 1.95, "300": 2.55, "310": 2.93, "320": 3.34, "330": 3.64, "340": 3.47}, "stand_poke_cols": [100, 110, 250, 260], "skirt_pts": 279, "skirt_visible": 33, "skirt_visible_by_az": {"10": 6, "20": 7, "30": 6, "330": 4, "340": 4, "350": 6}, "skirt_visible_worst_cams": [{"az": 240, "el": 45, "n": 7}, {"az": 240, "el": 60, "n": 7}, {"az": 120, "el": 60, "n": 7}, {"az": 255, "el": 45, "n": 5}, {"az": 105, "el": 45, "n": 5}, {"az": 120, "el": 45, "n": 2}]}
+[v10     7s] OVERLAP [{"az": 0, "leaf_past_edge_cm": null}, {"az": 10, "car_edge_h_cm": -5.7, "leaf_past_edge_cm": -6.02, "stand_top_h_cm": 1.74, "leaf_fall_cm": 2.59, "fold_to_neck_cm": 4.11, "stand_top_over_skirt_cm": 8.2, "blouse_under_1p5": true}, {"az": 20, "car_edge_h_cm": -2.82, "leaf_past_edge_cm": 1.26, "stand_top_h_cm": 1.81, "leaf_fall_cm": 5.34, "fold_to_neck_cm": 4.14, "stand_top_over_skirt_cm": 7.99, "blouse_under_1p5": true}, {"az": 30, "car_edge_h_cm": -1.36, "leaf_past_edge_cm": 1.84, "stand_top_h_cm": 1.88, "leaf_fall_cm": 4.55, "fold_to_neck_cm": 4.11, "stand_top_over_skirt_cm": 7.59, "blouse_under_1p5": true}, {"az": 40, "car_edge_h_cm": -0.65, "leaf_past_edge_cm": 1.76, "stand_top_h_cm": 1.94, "leaf_fall_cm": 3.77, "fold_to_neck_cm": 3.64, "stand_top_over_skirt_cm": 7.19, "blouse_under_1p5": true}, {"az": 50, "car_edge_h_cm": -0.16, "leaf_past_edge_cm": 2.02, "stand_top_h_cm": 1.95, "leaf_fall_cm": 3.29, "fold_to_neck_cm": 3.24, "stand_top_over_skirt_cm": 6.72, "blouse_under_1p5": false}, {"az": 60, "car_edge_h_cm": 0.2, "leaf_past_edge_cm": 2.32, "stand_top_h_cm": 1.93, "leaf_fall_cm": 2.84, "fold_to_neck_cm": 2.98, "stand_top_over_skirt_cm": 5.4, "blouse_under_1p5": false}, {"az": 70, "car_edge_h_cm": 0.51, "leaf_past_edge_cm": 2.49, "stand_top_h_cm": 1.91, "leaf_fall_cm": 2.47, "fold_to_neck_cm": 2.39, "stand_top_over_skirt_cm": 4.09, "blouse_under_1p5": false}, {"az": 80, "car_edge_h_cm": 0.8, "leaf_past_edge_cm": 3.0, "stand_top_h_cm": 1.89, "leaf_fall_cm": 2.45, "fold_to_neck_cm": 1.68, "stand_top_over_skirt_cm": 2.2, "blouse_under_1p5": false}, {"az": 90, "car_edge_h_cm": 1.1, "leaf_past_edge_cm": 3.21, "stand_top_h_cm": 1.86, "leaf_fall_cm": 2.47, "fold_to_neck_cm": 1.54, "stand_top_over_skirt_cm": 1.89, "blouse_under_1p5": true}, {"az": 100, "car_edge_h_cm": 1.5, "leaf_past_edge_cm": 4.91, "stand_top_h_cm": 1.92, "leaf_fall_cm": 2.76, "fold_to_neck_cm": 2.23, "stand_top_over_skirt_cm": 2.24, "blouse_under_1p5": true}, {"az": 110, "car_edge_h_cm": 1.71, "leaf_past_edge_cm": 4.95, "stand_top_h_cm": 1.79, "leaf_fall_cm": 2.84, "fold_to_neck_cm": 2.68, "stand_top_over_skirt_cm": 2.75, "blouse_under_1p5": true}, {"az": 120, "car_edge_h_cm": 1.27, "leaf_past_edge_cm": 4.16, "stand_top_h_cm": 1.55, "leaf_fall_cm": 3.82, "fold_to_neck_cm": 2.07, "stand_top_over_skirt_cm": 3.39, "blouse_under_1p5": false}, {"az": 130, "car_edge_h_cm": 0.4, "leaf_past_edge_cm": 3.46, "stand_top_h_cm": 1.13, "leaf_fall_cm": 4.01, "fold_to_neck_cm": 1.67, "stand_top_over_skirt_cm": 3.1, "blouse_under_1p5": true}, {"az": 140, "car_edge_h_cm": -1.36, "leaf_past_edge_cm": 1.92, "stand_top_h_cm": 0.92, "leaf_fall_cm": 4.02, "fold_to_neck_cm": 1.13, "stand_top_over_skirt_cm": 3.05, "blouse_under_1p5": false}, {"az": 150, "car_edge_h_cm": -1.8, "leaf_past_edge_cm": 1.51, "stand_top_h_cm": 0.81, "leaf_fall_cm": 4.05, "fold_to_neck_cm": 1.09, "stand_top_over_skirt_cm": 2.99, "blouse_under_1p5": true}, {"az": 160, "car_edge_h_cm": -1.99, "leaf_past_edge_cm": 1.52, "stand_top_h_cm": 0.7, "leaf_fall_cm": 4.06, "fold_to_neck_cm": 1.06, "stand_top_over_skirt_cm": 3.02, "blouse_under_1p5": true}, {"az": 170, "car_edge_h_cm": -2.13, "leaf_past_edge_cm": 1.54, "stand_top_h_cm": 0.59, "leaf_fall_cm": 4.06, "fold_to_neck_cm": 1.02, "stand_top_over_skirt_cm": 2.97, "blouse_under_1p5": true}, {"az": 180, "car_edge_h_cm": -2.16, "leaf_past_edge_cm": 1.58, "stand_top_h_cm": 0.49, "leaf_fall_cm": 4.03, "fold_to_neck_cm": 0.98, "stand_top_over_skirt_cm": 2.9, "blouse_under_1p5": true}, {"az": 190, "car_edge_h_cm": -2.14, "leaf_past_edge_cm": 1.48, "stand_top_h_cm": 0.58, "leaf_fall_cm": 4.04, "fold_to_neck_cm": 1.0, "stand_top_over_skirt_cm": 2.94, "blouse_under_1p5": true}, {"az": 200, "car_edge_h_cm": -2.07, "leaf_past_edge_cm": 1.5, "stand_top_h_cm": 0.69, "leaf_fall_cm": 4.03, "fold_to_neck_cm": 1.05, "stand_top_over_skirt_cm": 2.99, "blouse_under_1p5": true}, {"az": 210, "car_edge_h_cm": -1.84, "leaf_past_edge_cm": 1.58, "stand_top_h_cm": 0.8, "leaf_fall_cm": 4.02, "fold_to_neck_cm": 1.09, "stand_top_over_skirt_cm": 2.96, "blouse_under_1p5": false}, {"az": 220, "car_edge_h_cm": -1.29, "leaf_past_edge_cm": 1.98, "stand_top_h_cm": 0.91, "leaf_fall_cm": 4.01, "fold_to_neck_cm": 1.11, "stand_top_over_skirt_cm": 3.02, "blouse_under_1p5": false}, {"az": 230, "car_edge_h_cm": -0.09, "leaf_past_edge_cm": 3.08, "stand_top_h_cm": 1.08, "leaf_fall_cm": 3.97, "fold_to_neck_cm": 1.44, "stand_top_over_skirt_cm": 3.06, "blouse_under_1p5": false}, {"az": 240, "car_edge_h_cm": 1.42, "leaf_past_edge_cm": 4.43, "stand_top_h_cm": 1.62, "leaf_fall_cm": 3.9, "fold_to_neck_cm": 2.16, "stand_top_over_skirt_cm": 3.18, "blouse_under_1p5": false}, {"az": 250, "car_edge_h_cm": 1.67, "leaf_past_edge_cm": 4.49, "stand_top_h_cm": 1.85, "leaf_fall_cm": 2.93, "fold_to_neck_cm": 3.01, "stand_top_over_skirt_cm": 2.84, "blouse_under_1p5": true}, {"az": 260, "car_edge_h_cm": 1.36, "leaf_past_edge_cm": 4.27, "stand_top_h_cm": 1.91, "leaf_fall_cm": 2.76, "fold_to_neck_cm": 2.6, "stand_top_over_skirt_cm": 2.2, "blouse_under_1p5": true}, {"az": 270, "car_edge_h_cm": 0.93, "leaf_past_edge_cm": 3.34, "stand_top_h_cm": 1.87, "leaf_fall_cm": 2.5, "fold_to_neck_cm": 1.81, "stand_top_over_skirt_cm": 1.91, "blouse_under_1p5": true}, {"az": 280, "car_edge_h_cm": 0.71, "leaf_past_edge_cm": 2.64, "stand_top_h_cm": 1.88, "leaf_fall_cm": 2.45, "fold_to_neck_cm": 2.11, "stand_top_over_skirt_cm": 2.2, "blouse_under_1p5": false}, {"az": 290, "car_edge_h_cm": 0.5, "leaf_past_edge_cm": 2.51, "stand_top_h_cm": 1.91, "leaf_fall_cm": 2.45, "fold_to_neck_cm": 2.73, "stand_top_over_skirt_cm": 4.05, "blouse_under_1p5": false}, {"az": 300, "car_edge_h_cm": 0.15, "leaf_past_edge_cm": 2.18, "stand_top_h_cm": 1.93, "leaf_fall_cm": 2.95, "fold_to_neck_cm": 3.06, "stand_top_over_skirt_cm": 5.44, "blouse_under_1p5": false}, {"az": 310, "car_edge_h_cm": -0.45, "leaf_past_edge_cm": 1.56, "stand_top_h_cm": 1.95, "leaf_fall_cm": 3.32, "fold_to_neck_cm": 3.54, "stand_top_over_skirt_cm": 6.7, "blouse_under_1p5": false}, {"az": 320, "car_edge_h_cm": -1.33, "leaf_past_edge_cm": 0.83, "stand_top_h_cm": 1.94, "leaf_fall_cm": 3.88, "fold_to_neck_cm": 3.91, "stand_top_over_skirt_cm": 7.14, "blouse_under_1p5": true}, {"az": 330, "car_edge_h_cm": -3.29, "leaf_past_edge_cm": -0.59, "stand_top_h_cm": 1.87, "leaf_fall_cm": 4.63, "fold_to_neck_cm": 4.14, "stand_top_over_skirt_cm": 7.51, "blouse_under_1p5": true}, {"az": 340, "car_edge_h_cm": -5.19, "leaf_past_edge_cm": -2.22, "stand_top_h_cm": 1.8, "leaf_fall_cm": 5.39, "fold_to_neck_cm": 3.96, "stand_top_over_skirt_cm": 7.9, "blouse_under_1p5": true}, {"az": 350, "leaf_past_edge_cm": null}]
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v11\v11_final_r16.blend"
+Fra:1 Mem:170.97M (Peak 182.03M) | Time:00:01.70 | Rendering 1 / 16 samples
+Fra:1 Mem:170.97M (Peak 182.03M) | Time:00:01.77 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\marker\01_front_bust.png'
+Time: 00:01.89 (Saving: 00:00.08)
+
+Fra:1 Mem:170.97M (Peak 182.04M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:170.97M (Peak 182.04M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\marker\02_q34_left.png'
+Time: 00:00.26 (Saving: 00:00.06)
+
+Fra:1 Mem:170.97M (Peak 182.04M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:170.97M (Peak 182.04M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\marker\04_side_left.png'
+Time: 00:00.24 (Saving: 00:00.06)
+
+Fra:1 Mem:170.97M (Peak 182.04M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:170.97M (Peak 182.04M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\marker\06_back_nape.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:170.97M (Peak 182.04M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:170.97M (Peak 182.04M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\marker\08_collar_front.png'
+Time: 00:00.24 (Saving: 00:00.07)
+
+Fra:1 Mem:170.97M (Peak 182.04M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:170.97M (Peak 182.04M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\marker\09_lower_button.png'
+Time: 00:00.25 (Saving: 00:00.06)
+
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\real\01_front_bust.png'
+Time: 00:00.23 (Saving: 00:00.06)
+
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\real\02_q34_left.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\real\04_side_left.png'
+Time: 00:00.22 (Saving: 00:00.06)
+
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\real\06_back_nape.png'
+Time: 00:00.24 (Saving: 00:00.06)
+
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\real\08_collar_front.png'
+Time: 00:00.24 (Saving: 00:00.06)
+
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:170.88M (Peak 181.95M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders_t1\real\09_lower_button.png'
+Time: 00:00.24 (Saving: 00:00.05)
+
+Info: Saved as "v14_final_t1.blend"
+[v10    13s] DONE
+
+Blender quit
+EXIT 0

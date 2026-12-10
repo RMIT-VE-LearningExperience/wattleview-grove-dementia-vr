@@ -1,0 +1,45 @@
+N2 scan, R3N rest shape (no assembly). Units cm. 2026-11-23.
+bump/rmin: nape lip on the mid-sagittal back curve (same as N1). Targets bump <= 0.5, rmin >= 4.
+girth: hull perimeter of ONE slice normal to the neck_01->head axis, half way between the chin-neck corner and the pit of throat (it includes the skin over the trapezius edge, so it reads about 4 cm over a tape girth; base 36.93).
+MHnk / MHnb: the MetaHuman own Neck and Neck Base measures (target value when active, measured value when inactive). Base MHnk 32.82.
+C7s%: surface C7 = max turn of the back profile. It is UNSTABLE when the nape is smooth (79.97 = no corner left, the detector fails). neck01%: neck_01 joint (C7/T1 level, skeleton).
+acr%: acromion. stat: stature (face top to foot). shw: shoulder-top width (upperarm span + 7). dz: L-R shoulder height. pitz: pit of throat z. trapdev: L/R trapezius line deviation.
+
+tag             constraints changed vs R3F          bump  rmin  girth  MHnk   MHnb   C7s% neck01%    acr%  stat   shw     dz chin-pit  pitz trapdev
+base            R3F values (first read)             1.30  1.95  36.93 32.82  47.16  83.81  82.19   81.43 155.0 33.08   0.00   6.86 118.87  3.0/ 2.9
+base_s          R3F values (repeat)                 1.48  1.67  36.87 33.42  44.65  84.50  82.24   81.28 154.8 33.23   0.00   6.53 119.29  2.7/ 2.7
+nb47a           NeckBase 47.16 active               1.67  1.46  37.30 34.56  47.16  84.50  82.24   81.28 154.8 33.23   0.00   6.53 119.29  2.4/ 2.4
+nb44            NeckBase 44                         1.25  2.01  37.50 32.23  44.00  83.84  82.23   81.27 154.8 33.24   0.00   6.88 118.79  3.0/ 3.1
+nb41            NeckBase 41                         1.11  2.29  37.72 31.43  41.00  83.84  82.23   81.27 154.8 33.23   0.00   6.88 118.79  3.3/ 3.3
+nb39_5          NeckBase 39.5                       0.56  4.07  36.67 29.02  39.50  83.84  82.23   81.27 154.8 33.23   0.00   6.88 118.79  3.9/ 3.9
+nb38            NeckBase 38 (run 1)                 0.36  4.12  37.18 26.99  38.00  82.86  82.21   81.26 155.0 34.41   0.00   7.37 118.42  4.6/ 4.2
+nb38r           NeckBase 38 (run 2)                 0.15  5.33  37.51 27.23  38.00  83.85  82.23   81.28 154.8 33.23   0.00   6.89 118.79  4.5/ 4.1
+A_s             NeckBase 38 (run 3) = case A        0.60  3.89  37.40 29.03  38.00  83.84  82.23   81.27 154.8 33.23   0.00   7.38 118.29  3.9/ 3.9
+nl6.5           NeckLength 6.5                      1.22  2.11  37.25 31.92  45.85  83.84  82.23   81.27 154.8 33.23   0.00   7.03 118.79  3.2/ 3.2
+nl8             NeckLength 8                        0.93  2.75  36.81 30.46  43.34  83.83  82.22   81.26 154.9 33.23   0.00   7.52 118.29  3.6/ 3.6
+nk33            Neck 33 active                      1.27  1.97  37.61 33.00  43.46  83.85  82.23   81.28 154.8 33.22   0.00   6.88 118.79  3.0/ 3.1
+nk34            Neck 34 active                      1.42  1.76  36.62 34.00  44.26  84.50  82.24   81.29 154.8 33.23   0.00   7.03 118.79  2.8/ 2.8
+nb38_sh         NB38 + ShoulderHeight 130.31 act    0.60  3.91  37.40 29.02  38.00  83.85  82.23   81.28 154.8 33.23   0.00   7.39 118.29  3.9/ 3.9
+nb38_nk33       NB38 + Neck 33                      0.83  3.19  37.75 33.00  38.00  83.84  82.22   81.27 154.8 33.23   0.00   7.03 118.79  3.7/ 3.7
+nb38_nl65       NB38 + NL6.5 (run 1)                0.28  4.24  36.95 27.52  38.00  83.84  82.23   81.27 154.8 33.23   0.00   7.39 118.29  4.5/ 4.0
+nb38_nl65r      NB38 + NL6.5 (run 2)                0.06  4.16  36.49 26.46  38.00  85.13  82.23   81.27 154.8 33.23   0.00   7.39 118.29  4.9/ 0.5
+B_s             NB38 + NL6.5 (run 3) = case B       0.46  4.40  36.65 28.32  38.00  83.52  82.23   81.27 154.8 33.23   0.00   7.38 118.29  4.1/ 3.8
+nb38_nl65_nk31  NB38 + NL6.5 + Neck31               0.41  4.50  36.67 31.00  38.00  83.84  82.22   81.27 154.8 33.23   0.00   7.38 118.29  4.2/ 4.2
+nb38_nk33_nl65  NB38 + Neck33 + NL6.5               0.73  3.51  37.61 33.00  38.00  83.83  82.22   81.27 154.8 33.23   0.00   7.38 118.29  4.1/ 3.9
+nb38_nl8        NB38 + NL8 (run 1)                  0.23  4.21  37.01 27.32  38.00  85.45  82.23   81.27 154.8 33.23   0.00   7.88 117.79  4.6/ 4.1
+nb38_nl8r       NB38 + NL8 (run 2)                  0.00  3.21  36.82 25.82  38.00  79.97  82.23   81.27 154.8 33.22   0.00   7.89 117.79  5.1/ 4.8
+nb39_5_nl8      NB39.5 + NL8                        0.15  5.17  37.19 27.15  39.50  79.97  82.23   81.27 154.8 33.23   0.00   7.89 117.79  4.6/ 4.2
+nb38_nl8_nk32   NB38 + NL8 + Neck32 (run 1)         0.49  4.58  36.34 32.00  38.00  84.48  82.22   81.26 154.9 33.23   0.00   7.38 118.29  4.3/ 3.8
+nb38_nl8_nk32r  NB38 + NL8 + Neck32 (run 2)         0.44  3.94  36.79 32.00  38.00  79.96  82.22   81.27 154.8 33.23   0.00   7.38 118.29  4.4/ 0.4
+C_s             NB38 + NL8 + Neck32 (run 3)         0.65  3.80  36.91 32.00  38.00  83.83  82.22   81.26 154.9 33.23   0.00   7.38 118.29  4.1/ 3.7
+nb38_nl8_nk31   NB38 + NL8 + Neck31 (run 1)         0.25  4.22  36.98 31.00  38.00  79.96  82.22   81.27 154.8 33.23   0.00   7.23 118.29  4.7/ 4.2
+nb38_nl8_nk31r  NB38 + NL8 + Neck31 (run 2)         0.33  4.51  36.81 31.00  38.00  79.96  82.22   81.27 154.8 33.23   0.00   7.38 118.29  4.5/ 4.0
+D_s             NB38+NL8+Neck31 (run 3) = case D    0.34  5.10  36.74 31.00  38.00  79.96  82.22   81.27 154.8 33.23   0.00   7.23 118.29  4.4/ 4.4
+
+Repeat noise: the same constraint values give a different face-neck solve after a different previous state (face verts up to 0.7 cm apart, bump +-0.25). Key settings were run 2-3 times.
+Case A  NB38:                bump 0.15-0.60, rmin 3.89-5.33 (1 of 3 runs misses).
+Case B  NB38 + NL6.5:        bump 0.06-0.46, rmin 4.16-4.40 (3 of 3 meet), MH Neck 26.5-28.3.
+Neck32  NB38 + NL8 + Neck32: bump 0.44-0.65, rmin 3.80-4.58 (2 of 3 miss).
+Case D  NB38 + NL8 + Neck31: bump 0.25-0.34, rmin 4.22-5.10 (3 of 3 meet), MH Neck 31.0. BEST. D is set and saved on R3N (run 3 = D_s).
+Skeleton does not move in any case (neck_01 82.2 %, acromion 81.27 %, stature 154.8, shoulders level 0.00) except NB38 run 1 (shw 34.41, stature 155.0).
+Extra constraint tried: Shoulder Height active at its R3F measure 130.31 (it holds the shoulder line so Neck Base cannot pull the trapezius down): no gain (0.60/3.91).

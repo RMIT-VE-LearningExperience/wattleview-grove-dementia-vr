@@ -1,0 +1,53 @@
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+Read blend: "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\v14_final.blend"
+Fra:1 Mem:111.23M (Peak 122.15M) | Time:00:01.68 | Rendering 1 / 16 samples
+Fra:1 Mem:111.23M (Peak 122.15M) | Time:00:01.74 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\rest_vend_a_real.png'
+Time: 00:01.84 (Saving: 00:00.07)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\rest_vend_a_id.png'
+Time: 00:00.12 (Saving: 00:00.05)
+
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.11 | Rendering 1 / 16 samples
+Fra:1 Mem:111.25M (Peak 122.18M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\rest_vend_b_real.png'
+Time: 00:00.25 (Saving: 00:00.05)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\rest_vend_b_id.png'
+Time: 00:00.11 (Saving: 00:00.05)
+
+Fra:1 Mem:111.30M (Peak 122.24M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:111.30M (Peak 122.24M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\f0000_vend_a_real.png'
+Time: 00:00.24 (Saving: 00:00.06)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\f0000_vend_a_id.png'
+Time: 00:00.10 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\f0000_vend_b_real.png'
+Time: 00:00.23 (Saving: 00:00.05)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\f0000_vend_b_id.png'
+Time: 00:00.10 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.11 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\f0156_vend_a_real.png'
+Time: 00:00.23 (Saving: 00:00.05)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\f0156_vend_a_id.png'
+Time: 00:00.10 (Saving: 00:00.05)
+
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:1 Mem:111.31M (Peak 122.24M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\f0156_vend_b_real.png'
+Time: 00:00.22 (Saving: 00:00.05)
+
+Saved: 'C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\_local\characters\garments\v14\renders\vend\f0156_vend_b_id.png'
+Time: 00:00.10 (Saving: 00:00.05)
+
+[v10     5s] DONE 5.0
+
+Blender quit

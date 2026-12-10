@@ -1,0 +1,275 @@
+# v9 finish, part 2 (run by finish_v9.py via exec, shares its globals):
+# UVs, join, skin, checks, numbers, renders, contact sheet, export.
+
+# ----------------------------------------------------------------------------- UVs (flat per panel, 1 UV unit = 100 cm)
+UV_CM = 100.0
+
+
+def uv_cyl(ob, part_of, axis_of, u_off):
+    """Per vertex part id; per part a cylinder (centre, axis, reference dir); u = angle * part radius,
+    v = along the axis (grain). A face whose angle wraps gets the seam. Parts sit side by side in u."""
+    me = ob.data
+    P = np.array([v.co[:] for v in me.vertices])
+    part = np.array([part_of(Vector(p)) for p in P])
+    th = np.zeros(len(P)); vv = np.zeros(len(P)); rr = np.zeros(len(P))
+    for i, p in enumerate(P):
+        c, a, ref, t = axis_of(int(part[i]), Vector(p))
+        d = Vector(p) - c; d -= a * d.dot(a)
+        ref = (ref - a * ref.dot(a)).normalized()
+        b = a.cross(ref)
+        th[i] = math.atan2(d.dot(b), d.dot(ref)); vv[i] = t; rr[i] = d.length
+    R = {k: float(np.median(rr[part == k])) for k in set(part.tolist())}
+    uvl = me.uv_layers.get("UVMap") or me.uv_layers.new(name="UVMap")
+    for poly in me.polygons:
+        vs = list(poly.vertices)
+        k = int(np.bincount(part[vs]).argmax())
+        t = th[vs].copy()
+        if t.max() - t.min() > math.pi:
+            t[t < 0] += 2 * math.pi
+        for li, ti, vi in zip(poly.loop_indices, t, vs):
+            uvl.data[li].uv = (u_off[k] + (ti + math.pi) * R[k], vv[vi])
+    return {int(k): round(R[k] * 100, 1) for k in R}
+
+
+shv = {s: V.arm_chain(L, s) for s in "lr"}
+
+
+def arm_part(p):
+    for s, sg in (("l", 1), ("r", -1)):
+        sh, el, w, mid = shv[s]
+        if sg * p.x > abs(sh.x) - 0.01 and (p - sh).dot((el - sh).normalized()) > 0.02:
+            return 1 if s == "l" else 2
+    return 0
+
+
+def axis_top(k, p):
+    if k == 0:
+        return Vector((0, F.neck["ring_c"].y, 0)), Vector((0, 0, 1)), Vector((0, -1, 0)), p.z   # seam at the back
+    s = "l" if k == 1 else "r"
+    sh, el, w, mid = shv[s]
+    ua = (el - sh).normalized()
+    if (p - el).dot(ua) < 0:
+        base, u, t0 = sh, ua, 0.0
+    else:
+        base, u, t0 = el, (w - el).normalized(), (el - sh).length
+    return base, u, Vector((0, 0, 1)), -(t0 + (p - base).dot(u))         # seam under the arm
+
+
+def leg_part(p):
+    return 0 if p.z > L["crotch_z"] - 0.01 else (1 if p.x > 0 else 2)
+
+
+def axis_leg(k, p):
+    if k == 0:
+        return Vector((0, 0, 0)), Vector((0, 0, 1)), Vector((0, -1, 0)), p.z
+    s = "l" if k == 1 else "r"
+    hp, an = L["hip_" + s], L["an_" + s]
+    return an, (hp - an).normalized(), Vector((0, -1, 0)), p.z           # seam at the back of the leg
+
+
+NUM["uv"] = {"cm_per_uv_unit": UV_CM, "note": "u = arc length round the panel axis, v = along the grain (up / arm axis)"}
+NUM["uv"]["cardigan_radius_cm"] = uv_cyl(car, arm_part, axis_top, {0: 0.0, 1: 2.4, 2: 3.0})
+NUM["uv"]["blouse_radius_cm"] = uv_cyl(bl, arm_part, axis_top, {0: 0.0, 1: 2.4, 2: 3.0})
+NUM["uv"]["trousers_radius_cm"] = uv_cyl(GAR["trousers"], leg_part, axis_leg, {0: 0.0, 1: 2.4, 2: 3.4})
+for i, b in enumerate(BANDS):                                    # bands: own UV (1 unit = 1 m), shifted in u
+    for d in b.data.uv_layers["UVMap"].data:
+        d.uv = (d.uv[0] + 4.0 + i * 1.6, d.uv[1])
+cuv = col.data.uv_layers.new(name="UVMap")
+for poly in col.data.polygons:
+    for li in poly.loop_indices:
+        vi = col.data.loops[li].vertex_index
+        if vi < m * nr:
+            cuv.data[li].uv = (4.0 + (vi // nr) * 0.006, (vi % nr) * 0.008)
+        else:
+            cuv.data[li].uv = (4.0, 0.0)
+btn.data.uv_layers.new(name="UVMap")
+
+
+# ----------------------------------------------------------------------------- join details into their garment
+def join(target, others):
+    bpy.ops.object.select_all(action='DESELECT')
+    for o in others:
+        o.select_set(True)
+    target.select_set(True)
+    bpy.context.view_layer.objects.active = target
+    bpy.ops.object.join()
+    return target
+
+
+join(car, BANDS + [btn])
+join(bl, [col])
+FINAL = {"Trousers": GAR["trousers"], "Blouse": bl, "Cardigan": car}
+for k in ("Trousers", "Blouse", "Cardigan"):                     # final rest clean: nothing inside the body
+    n = resolve_rest(FINAL[k], colT, 0.0012, 2)
+    log("final rest resolve %s: %d" % (k, n))
+
+# ----------------------------------------------------------------------------- skin: body weights -> garments
+idx = np.arange(len(F.P))
+pits = [Vector((L["sh_l"].x, L["sh_l"].y, L["armpit_z"])), Vector((L["sh_r"].x, L["sh_r"].y, L["armpit_z"])),
+        Vector((0, 0, L["crotch_z"]))]
+for k, ob in FINAL.items():
+    me = ob.data
+    P = np.array([v.co[:] for v in me.vertices])
+    W = Wt.transfer(F.P, F.tris, idx, P)
+    E = np.array([tuple(e.vertices) for e in me.edges])
+    adj = S.adjacency(len(P), E)
+    for _ in range(3):
+        W = 0.5 * W + 0.5 * S.nbr_mean(W, adj)
+    near = np.zeros(len(P), bool)
+    for q in pits:
+        near |= np.linalg.norm(P - np.array(q[:]), axis=1) < 0.09
+    for _ in range(12):                                          # extra smooth at the armpit and the crotch
+        Wn = S.nbr_mean(W, adj); W[near] = 0.5 * W[near] + 0.5 * Wn[near]
+    W[W < 0.01] = 0
+    if W.shape[1] > 4:
+        ix = np.argpartition(-W, 4, axis=1)[:, 4:]
+        np.put_along_axis(W, ix, 0, axis=1)
+    W /= np.maximum(W.sum(1, keepdims=True), 1e-9)
+    for vg in list(ob.vertex_groups):
+        ob.vertex_groups.remove(vg)
+    Wt.apply(ob, W)
+    ob.parent = arm; ob.matrix_parent_inverse = arm.matrix_world.inverted()
+    for md in list(ob.modifiers):
+        ob.modifiers.remove(md)
+    ob.modifiers.new("Armature", 'ARMATURE').object = arm
+
+# ----------------------------------------------------------------------------- checks
+C.reset_pose(arm)
+NUM["rest_inside_collision_body"] = {k: inside_count(o)[0] for k, o in FINAL.items()}
+
+
+def surf_tree_world(ob):
+    co, tr = C.world_mesh(ob)
+    return C.bvh_np(co, tr), co
+
+
+def through(outer, inner, band=0.015):
+    tI, _ = surf_tree_world(inner)
+    _, co = surf_tree_world(outer)
+    n = 0
+    for p in co:
+        loc, nn, fi, d = tI.find_nearest(Vector(p), band)
+        if loc is not None and (Vector(p) - loc).dot(nn) < -0.0005:
+            n += 1
+    return n
+
+
+GG = {}
+for a, b in (("Blouse", "Trousers"), ("Cardigan", "Blouse"), ("Cardigan", "Trousers")):
+    GG["%s_through_%s" % (a, b)] = through(FINAL[a], FINAL[b])
+NUM["garment_through_garment_rest"] = GG
+
+D.setdefault("tr_hem_z", L["floor"] + 0.02)
+P0 = F.P
+vis = np.zeros(len(P0), bool)
+for s in "lr":
+    sh, el, w, mid = shv[s]
+    u = (w - el).normalized()
+    vis |= ((P0 - np.array(w[:])) @ np.array(u[:])) > 0.01                  # hand + wrist beyond the cuff
+neck_top = max(p.z for p in bloop) + 0.013
+vis |= (P0[:, 2] > neck_top) & (np.abs(P0[:, 0]) < 0.12)                  # neck above the collar
+vis |= P0[:, 2] < D["tr_hem_z"]                                            # feet
+vis_tris = F.tris[vis[F.tris].all(1)]
+POSES = ("rest", "armsdown", "rforearm90", "narrow")
+NUM["visible_skin_intrusions"] = {}
+NUM["garment_through_garment_posed"] = {}
+for pose in POSES:
+    C.set_pose(arm, pose)
+    co, _ = C.world_mesh(fit)
+    tV = C.bvh_np(co, vis_tris)
+    r = {}
+    for k, ob in FINAL.items():
+        gco, _ = C.world_mesh(ob)
+        d = C.signed_dist(tV, gco, 0.02)
+        r[k] = int(np.nansum(d < 0))
+    NUM["visible_skin_intrusions"][pose] = r
+    NUM["garment_through_garment_posed"][pose] = {"Cardigan_through_Blouse": through(FINAL["Cardigan"], FINAL["Blouse"]),
+                                                  "Blouse_through_Trousers": through(FINAL["Blouse"], FINAL["Trousers"])}
+C.reset_pose(arm)
+
+
+def girth(pts):
+    if len(pts) < 4:
+        return float("nan")
+    return S.perimeter(S.hull2d(pts[:, :2])) * 100
+
+
+def slice_pts(X, z, msk=None):
+    k = np.abs(X[:, 2] - z) < 0.004
+    if msk is not None:
+        k &= msk
+    return X[k]
+
+
+trm = V.trunk_mask(F)
+cw = wco(FINAL["Cardigan"]); tw = wco(FINAL["Trousers"]); bw = wco(FINAL["Blouse"])
+ease = {}
+for nm, z, X in (("bust", L["bust_z"], cw), ("waist", L["waist_z"], cw), ("hip", L["hip_z"], tw)):
+    gb = girth(slice_pts(P0, z, trm))
+    gg = girth(slice_pts(X, z, np.abs(X[:, 0]) < 0.26))
+    ease[nm] = {"body_cm": round(gb, 1), "garment_cm": round(gg, 1), "ease_cm": round(gg - gb, 1)}
+sh, el, w, mid = shv["l"]
+ua = (el - sh).normalized(); cmid = sh + (el - sh) * 0.5
+
+
+def ring_girth(X, c, a, side):
+    t = (X - np.array(c[:])) @ np.array(a[:])
+    k = (np.abs(t) < 0.004) & (np.sign(X[:, 0]) == side)
+    Y = X[k] - np.array(c[:])
+    if len(Y) < 4:
+        return float("nan")
+    e1 = Vector((0, 0, 1)) - a * a.z; e1.normalize(); e2 = a.cross(e1)
+    Q = np.stack([Y @ np.array(e1[:]), Y @ np.array(e2[:])], 1)
+    Q = Q[np.linalg.norm(Q, axis=1) < 0.12]
+    return S.perimeter(S.hull2d(Q)) * 100 if len(Q) > 3 else float("nan")
+
+
+armm = F.lab == ARM
+gb = ring_girth(P0[armm], cmid, ua, 1); gg = ring_girth(cw, cmid, ua, 1)
+ease["upper_arm"] = {"body_cm": round(gb, 1), "garment_cm": round(gg, 1), "ease_cm": round(gg - gb, 1)}
+NUM["ease"] = ease
+NUM["trouser_hem_above_floor_cm"] = round((tw[:, 2].min() - L["floor"]) * 100, 2)
+ftree = C.bvh_np(F.P, F.tris)
+gaps = [ftree.find_nearest(p, 0.1)[3] for p in bloop]
+gaps = [g for g in gaps if g is not None]
+NUM["collar_gap_cm"] = {"min": round(min(gaps) * 100, 2), "max": round(max(gaps) * 100, 2)}
+NUM["mesh"] = {k: {"verts": len(o.data.vertices), "tris": C.tri_count(o)} for k, o in FINAL.items()}
+NUM["tris_total"] = sum(v["tris"] for v in NUM["mesh"].values())
+json.dump(NUM, open(os.path.join(OUT, "numbers.json"), "w"), indent=1, default=str)
+log("numbers", json.dumps(NUM, default=str))
+bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, "v9_final.blend"))
+
+# ----------------------------------------------------------------------------- renders + contact sheet
+if not A.get("norender"):
+    C.setup_render("WORKBENCH", 800, 0.5)
+    items = []
+    for pose in POSES:
+        C.set_pose(arm, pose)
+        for v in ("front", "left", "back", "tq"):
+            p = os.path.join(LOOK, "f_%s_%s.png" % (pose, v))
+            C.shoot(p, v, (0, 0, 0.62), 1.45, 800, 0.5)
+            items.append((p, "%s %s" % (pose, v)))
+    C.set_pose(arm, "armsdown")
+    wl = C.bone_head(arm, "hand_l", True)
+    close = (("neck", -25, (0, F.neck["ring_c"].y, D["neck_z"] - 0.03), 0.30, 15),
+             ("bust tq", -40, (0, 0, L["bust_z"]), 0.42, 0),
+             ("armpit", 70, (L["sh_l"].x, 0, L["armpit_z"] - 0.02), 0.34, 0),
+             ("cuff", 60, (wl.x, wl.y, wl.z + 0.02), 0.24, 0),
+             ("hem+waist", -20, (0, 0, (D["hem_z"] + L["waist_z"]) / 2), 0.42, 0),
+             ("trouser hem", -20, (0, 0, L["floor"] + 0.12), 0.40, 0))
+    for nm, az, cc, o, elv in close:
+        p = os.path.join(LOOK, "c_%s.png" % nm.replace(" ", "_").replace("+", "_"))
+        C.shoot(p, az, cc, o, 800, 0.5, elv)
+        items.append((p, nm + " (armsdown)"))
+    C.reset_pose(arm)
+    import sheet
+    sheet.make(os.path.join(OUT, "contact_sheet.png"), items, 8, 800, "Maria garments v9 - cloth drape")
+
+# ----------------------------------------------------------------------------- export (only on request)
+if A.get("export"):
+    os.makedirs(EXP, exist_ok=True)
+    for k, o in FINAL.items():
+        C.export_fbx(arm, [o], os.path.join(EXP, "MariaElder_%s_v9.fbx" % k))
+    NUM["fbx_root_scales"] = {k: C.fbx_node_scales(os.path.join(EXP, "MariaElder_%s_v9.fbx" % k)) for k in FINAL}
+    json.dump(NUM, open(os.path.join(OUT, "numbers.json"), "w"), indent=1, default=str)
+log("finish done %.1fs" % (time.time() - t0))

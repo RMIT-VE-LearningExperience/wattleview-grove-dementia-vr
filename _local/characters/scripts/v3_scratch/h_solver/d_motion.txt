@@ -1,0 +1,7 @@
+mhc_mh001_fmn_b_idle len=45.3 tracks=342 motion(local dT cm, dRot deg)={'pelvis': (2.1, 705.9), 'spine_03': (0.0, 1.5), 'head': (0.0, 13.5), 'hand_l': (0.0, 9.0), 'hand_r': (0.0, 6.7), 'foot_l': (0.0, 5.9)}
+AS_MH_Neutral_Stand_Idle_Loop len=10.0 tracks=342 motion(local dT cm, dRot deg)={'pelvis': (1.9, 481.2), 'spine_03': (0.0, 1.3), 'head': (0.0, 7.1), 'hand_l': (0.0, 1.2), 'hand_r': (0.0, 2.2), 'foot_l': (0.0, 1.7)}
+mhc_mh002_fmn_b_facialloop_sad_f_s001 len=10.0 tracks=342 motion(local dT cm, dRot deg)={'pelvis': (1.6, 17.3), 'spine_03': (0.0, 1.0), 'head': (0.0, 5.2), 'hand_l': (0.0, 8.5), 'hand_r': (0.0, 3.7), 'foot_l': (0.0, 5.7)}
+mhc_mh002_fmn_b_facialloop_happy_f_s001 len=10.6 tracks=342 motion(local dT cm, dRot deg)={'pelvis': (2.9, 665.8), 'spine_03': (0.0, 1.5), 'head': (0.0, 7.8), 'hand_l': (0.0, 27.6), 'hand_r': (0.0, 3.5), 'foot_l': (0.0, 16.9)}
+AS_Maria_RelaxedIdle len=7.6 tracks=342 motion(local dT cm, dRot deg)={'pelvis': (0.8, 9.6), 'spine_03': (0.0, 0.8), 'head': (0.0, 3.3), 'hand_l': (0.0, 3.5), 'hand_r': (0.0, 4.6), 'foot_l': (0.0, 2.2)}
+Texting_And_Walking_Anim len=3.3 tracks=341 motion(local dT cm, dRot deg)={'pelvis': (2.5, 0.0), 'spine_03': (0.0, 3.7), 'head': (0.0, 7.9), 'hand_l': (0.0, 30.8), 'hand_r': (0.0, 15.0), 'foot_l': (0.0, 35.1)}
+mhc_body_rom_body len=28.2 tracks=342 motion(local dT cm, dRot deg)={'pelvis': (29.0, 376.7), 'spine_03': (0.0, 19.9), 'head': (0.0, 52.6), 'hand_l': (0.0, 189.3), 'hand_r': (0.0, 308.8), 'foot_l': (0.0, 41.9)}

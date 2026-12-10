@@ -1,0 +1,1120 @@
+﻿Running AutomationTool...
+Using bundled DotNet SDK version: 8.0.412 win-x64
+Starting AutomationTool...
+Parsing command line: BuildCookRun -project="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject" -noP4 -platform=Android -clientconfig=Development -serverconfig=Development -cook -allmaps -build -stage -pak -package -archive -archivedirectory="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Build\Profiles\PICO-HQ\Development\20261123-092523" -compressed -prereqs -cookflavor=ASTC -unattended -utf8output -nocompileeditor -unrealexe=UnrealEditor-Cmd.exe
+Initializing script modules...
+Total script module initialization time: 0.37 s.
+Using C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\ThirdParty\DotNet\8.0.412\win-x64\dotnet.exe
+Executing commands...
+Setting up ProjectParams for C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject
+WattleviewGrove.uproject is has no code, but is being treated as a code-based project for platforms Android, IOS, Linux, Mac, TVOS, Win64 because: OpenXR plugin is enabled. Creating temporary .Target.cs files.
+********** BUILD COMMAND STARTED **********
+Running: C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\ThirdParty\DotNet\8.0.412\win-x64\dotnet.exe "C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" WattleviewGrove Android Development -Project="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject"  -remoteini="C:\Users\homie\Documents\Unreal Projects\WattleviewGrove"  -skipdeploy  -log="C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\UBA-WattleviewGrove-Android-Development.txt"
+Log file: C:\Users\homie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.7\UBA-WattleviewGrove-Android-Development.txt
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\homie\Documents\Unreal Projects\WattleviewGrove).
+Creating makefile for WattleviewGrove (no existing makefile)
+Android (12470979, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: C:/Users/homie/AppData/Local/Android/Sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/windows-x86_64/bin
+Android (12470979, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: C:/Users/homie/AppData/Local/Android/Sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/windows-x86_64/bin
+NDK toolchain: r27c, NDK version: 270300, ClangVersion: 18.0.3
+UHT compiled-in object format Default
+Parsing headers for WattleviewGrove
+  Running Internal UnrealHeaderTool "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject" "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Intermediate\Build\Android\WattleviewGrove\Development\WattleviewGrove.uhtmanifest" -WarningsAsErrors -installed
+UHT processed WattleviewGrove in 1.5783869 seconds (0 files written)
+Compiling Native 64-bit code with NDK API 'android-26'
+Link: C:\Users\homie\AppData\Local\Android\Sdk\ndk\27.2.12479018\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --gcc-toolchain="C:/Users/homie/AppData/Local/Android/Sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/windows-x86_64" --sysroot="C:/Users/homie/AppData/Local/Android/Sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/windows-x86_64/sysroot" -static-libstdc++ -no-canonical-prefixes -shared -Wl,-Bsymbolic -Wl,--no-undefined -Wl,--gc-sections -gz --target=aarch64-none-linux-android26 -DANDROID=1 -march=armv8-a -Wl,-no-pie -fuse-ld=lld -Wl,-soname,libUnreal.so -Wl,--version-script="C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Build/Android/a/WattleviewGrove/Development/ExportSymbols.ldscript" -Wl,--build-id=sha1 -Wl,--pack-dyn-relocs=android+relr,--use-android-relr-tags -Wl,--hash-style=gnu -z max-page-size=16384 -fdiagnostics-absolute-paths -fdiagnostics-color -fdiagnostics-format=msvc -o "C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Binaries/Android/WattleviewGrove-arm64.so" @"C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/Build/Android/a/WattleviewGrove/Development/WattleviewGrove-arm64.so.rsp"
+Building WattleviewGrove...
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+Using Unreal Build Accelerator local executor to run 4 action(s)
+  Storage capacity 40Gb
+---- Starting trace: 261123_092629 ----
+UbaSessionServer - Disable remote execution (remote sessions will finish current processes)
+[1/4] Compile [arm64] SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h
+[2/4] Compile [arm64] Module.WattleviewGrove.cpp
+[3/4] clang++ WattleviewGrove-arm64.so
+[4/4] WriteMetadata WattleviewGrove.target [NoUba]
+
+Trace written to file C:/Users/homie/AppData/Roaming/Unreal Engine/AutomationTool/Logs/C+Program+Files+Epic+Games+UE_5.7/UBA-WattleviewGrove-Android-Development.uba with size 4.0kb
+Total time in Unreal Build Accelerator local executor: 55.05 seconds
+
+Result: Succeeded
+Total execution time: 67.98 seconds
+Took 68.19s to run dotnet.exe, ExitCode=0
+No build products were made
+Build command time: 68.20 s
+********** BUILD COMMAND COMPLETED **********
+********** COOK COMMAND STARTED **********
+Running UnrealEditor Cook for project C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject
+Commandlet log file is C:\Program Files\Epic Games\UE_5.7\Engine\Programs\AutomationTool\Saved\Cook-2026.11.23-09.26.42.txt
+Running: C:\Program Files\Epic Games\UE_5.7\Engine\Binaries\Win64\UnrealEditor-Cmd.exe "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject" -run=Cook  -TargetPlatform=Android_ASTC  -unversioned -fileopenlog -abslog="C:\Program Files\Epic Games\UE_5.7\Engine\Programs\AutomationTool\Saved\Cook-2026.11.23-09.26.42.txt" -stdout -CrashForUAT -unattended -NoLogTimes
+LogInit: Display: Running engine for game: WattleviewGrove
+LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark,screenshot,region'
+LogTrace: Display: Control listening on port 1985
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.7-CL-51494982"
+LogCsvProfiler: Display: Metadata set : engineversion="5.7.4-51494982+++UE5+Release-5.7"
+LogCsvProfiler: Display: Metadata set : enginereleaseversion="5.7.4"
+LogCsvProfiler: Display: Metadata set : os="Windows 11 (26H2) [10.0.26300.9974] "
+LogCsvProfiler: Display: Metadata set : cpu="AuthenticAMD|AMD Ryzen 7 5800H with Radeon Graphics"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : pgoprofilingenabled="0"
+LogCsvProfiler: Display: Metadata set : ltoenabled="0"
+LogCsvProfiler: Display: Metadata set : asan="0"
+LogCsvProfiler: Display: Metadata set : mergedmodules="0"
+LogCsvProfiler: Display: Metadata set : commandline="" "C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\WattleviewGrove.uproject" -run=Cook -TargetPlatform=Android_ASTC -unversioned -fileopenlog -abslog="C:\Program Files\Epic Games\UE_5.7\Engine\Programs\AutomationTool\Saved\Cook-2026.11.23-09.26.42.txt" -stdout -CrashForUAT -unattended -NoLogTimes""
+LogCsvProfiler: Display: Metadata set : loginid="6e6d29d369454c34a8d44e1c7e93bf6e"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogCsvProfiler: Display: Metadata set : systemresolution.resx="1280"
+LogCsvProfiler: Display: Metadata set : systemresolution.resy="720"
+LogAudio: Display: Audio Device Manager not initializing due to all audio being disabled. If this is not intentional, please check command line arguments for "-nosound".
+LogAssetRegistry: Display: No AssetDiscovery cache present at ../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/CachedAssetRegistryDiscovery.bin. AssetRegistry discovery of files will be uncached.
+LogConfig: Display: Loading VulkanPC ini files took 0.07 seconds
+LogConfig: Display: Loading IOS ini files took 0.07 seconds
+LogConfig: Display: Loading Mac ini files took 0.07 seconds
+LogConfig: Display: Loading Android ini files took 0.08 seconds
+LogConfig: Display: Loading TVOS ini files took 0.09 seconds
+LogConfig: Display: Loading Unix ini files took 0.09 seconds
+LogConfig: Display: Loading Windows ini files took 0.09 seconds
+LogConfig: Display: Loading VisionOS ini files took 0.09 seconds
+LogConfig: Display: Loading Linux ini files took 0.11 seconds
+RenderDocPlugin: Display: RenderDoc plugin will not be loaded. Use '-AttachRenderDoc' on the cmd line or enable 'renderdoc.AutoAttach' in the plugin settings.
+LogHAL: Display: Platform has ~ 28 GB [29909643264 / 34359738368 / 28], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+LogTextureFormatASTC: Display: ASTCEnc version 5.0.1 library loaded
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.14
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.14.dll
+LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.5.dll
+LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_OpenXR'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_OpenXRClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxEditor'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Mac'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacEditor'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacServer'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+LogTargetPlatformManager: Display: Building Assets For Android_ASTC
+LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+LogObj: Display: Attempting to load config data for Default__SlateThemeManager before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+Error [GENERAL |  | OpenXR-Loader] : RuntimeManifestFile::FindManifestFiles - failed to find active runtime file in registry
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - unknown error
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - failed to load a runtime
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed to find default runtime with RuntimeInterface::LoadRuntime()
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed querying extension properties
+LogCsvProfiler: Display: Metadata set : verbatimrhiname="Null"
+LogCsvProfiler: Display: Metadata set : rhiname="Null"
+LogCsvProfiler: Display: Metadata set : rhifeaturelevel="SM6"
+LogCsvProfiler: Display: Metadata set : shaderplatform="PCD3D_SM6"
+LogDerivedDataCache: Display: Memory: Max Cache Size: -1 MB
+LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1729 MiB)
+LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe version --detailed --output-path "C:\Users\homie\AppData\Local\Temp\zenversion354F42464F455FB671E6C189493BB964.tmp"'.
+LogZenServiceInstance: Display: Zen utility process completed successfully, version: '5.7.6-202510061608-windows-x64-release-9a1ebb9'
+LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Install/zen.version', version: '5.8.13-202605190912-windows-x64-release-094f62c2'
+LogZenServiceInstance: Display: Installed service at 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is up to date
+LogZenServiceInstance: Display: Migrating default data path from 'C:/ProgramData/Epic/Zen/Data' to 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Data'.  Old location will be deleted.
+LogZenServiceInstance: Display: Launching executable 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe', working dir 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Install', data dir 'C:/Users/homie/AppData/Local/UnrealEngine/Common/Zen/Data', args '--port 8558 --data-dir C:\Users\homie\AppData\Local\UnrealEngine\Common\Zen\Data --http asio --gc-cache-duration-seconds 1209600 --gc-interval-seconds 21600 --gc-low-diskspace-threshold 2147483648 --cache-bucket-limit-overwrites --quiet --http-forceloopback --owner-pid 15932  --child-id Zen_15932_Startup'
+LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at http://[::1]:8558 status: OK!.
+LogDerivedDataCache: Display: ZenLocal: Using ZenServer HTTP service at [::1] with namespace ue.ddc status: OK!.
+LogDerivedDataCache: Display: C:/Users/homie/AppData/Local/UnrealEngine/Common/DerivedDataCache: Performance: Latency=0.12ms. RandomReadSpeed=145.35MBs, RandomWriteSpeed=118.13MBs. Assigned SpeedClass 'Local'
+LogUbaHorde: Display: UBA/Horde Configuration [Uba.Provider.Horde]: Not Enabled
+LogShaderCompilers: Display: No distributed shader compiler controller found
+LogShaderCompilers: Display: Using 13 local workers for shader compilation
+LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+LogShaderCompilers: Display: Failed to delete old shader autogen file: ../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+LogShaderCompilers: Display: Shader autogen file written: ../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+LogEditorDomain: Display: EditorDomain is Disabled
+LogAssetRegistry: Display: AssetDataGatherer spent 0.000s loading caches ../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/Intermediate/CachedAssetRegistry_*.bin.
+LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/WorldGridMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/WorldGridMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultPostProcessMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/DefaultLightFunctionMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultPostProcessMaterial because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultPostProcessMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/DefaultDeferredDecalMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultLightFunctionMaterial because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/WorldGridMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultDeferredDecalMaterial because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/WorldGridMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/EngineMaterials/WorldGridMaterial because of a recursive sync load
+LogStreaming: Display: Flushing package /Engine/EngineMaterials/WorldGridMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+LogTextureEncodingSettings: Display: Texture Encode Speed: Final (cook).
+LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+LogMeshReduction: Display: No distributed automatic mesh merging module available
+LogStaticMesh: Display: Building static mesh MatineeCam_SM (Required Memory Estimate: 6.455061 MB)...
+LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 2.910 ms
+LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+LogAudio: Display: Registering Engine Module Parameter Interfaces...
+LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+LogStaticMesh: Display: Building static mesh left_MicrosoftMixedRealityController (Required Memory Estimate: 8.973383 MB)...
+LogStaticMesh: Display: Building static mesh right_MicrosoftMixedRealityController (Required Memory Estimate: 8.973383 MB)...
+LogStaticMesh: Display: Building static mesh HTCViveController (Required Memory Estimate: 28.322517 MB)...
+LogStaticMesh: Display: Building static mesh left_OculusTouchController (Required Memory Estimate: 18.81039 MB)...
+LogStaticMesh: Display: Building static mesh right_OculusTouchController (Required Memory Estimate: 19.034514 MB)...
+LogStaticMesh: Display: Building static mesh OculusGoController (Required Memory Estimate: 6.83529 MB)...
+LogStaticMesh: Display: Building static mesh left_ValveIndexController (Required Memory Estimate: 13.700768 MB)...
+LogStaticMesh: Display: Building static mesh right_ValveIndexController (Required Memory Estimate: 13.712804 MB)...
+LogStaticMesh: Display: Building static mesh left_OculusTouch_v2Controller (Required Memory Estimate: 5.466701 MB)...
+LogStaticMesh: Display: Building static mesh right_OculusTouch_v2Controller (Required Memory Estimate: 5.466701 MB)...
+LogStaticMesh: Display: Building static mesh left_OculusTouch_v3Controller (Required Memory Estimate: 9.53423 MB)...
+LogStaticMesh: Display: Building static mesh right_OculusTouch_v3Controller (Required Memory Estimate: 9.53423 MB)...
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCore: Warning: 'FField::GetFName' was called with a null 'this' pointer - this is no longer supported.
+LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+LogCook: Display: CookProcessCount=1. CookMultiprocess is disabled and the cooker is running as a single process.
+LogCook: Display: CookSettings for Memory:
+	MemoryMaxUsedVirtual 0MiB
+	MemoryMaxUsedPhysical 0MiB
+	MemoryMinFreeVirtual 2048MiB
+	MemoryMinFreePhysical 2048MiB
+	MemoryTriggerGCAtPressureLevel None
+	SoftGCMemoryUseTrigger disabled
+	SoftGCTimeBudgetTrigger enabled (0.05 budget, 30s min period)
+LogCook: Display: SkipOnlyEditorOnly is enabled, unsolicited packages will not be cooked unless they are referenced from the cooked version of the instigator package.
+LogAssetRegistry: Display: Package C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Content/Characters/Doctor.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+LogAssetRegistry: Display: Package C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Content/Characters/Laura.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+LogAssetRegistry: Display: Package C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Content/Characters/Maria.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+LogAssetRegistry: Display: Package C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Content/Characters/Nurse.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+LogAssetRegistry: Display: Package C:/Users/homie/Documents/Unreal Projects/WattleviewGrove/Content/Characters/Pharmacist.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+LogEditorDomain: Display: Cycle detected in parents of class /Script/RigVMDeveloper.RigVMUnitNode. Allow flags for editordomain and incremental cooking will be invalid.
+LogEditorDomain: Display: Cycle detected in parents of class /Script/LiveLinkGraphNode.K2Node_EvaluateLiveLinkFrameWithSpecificRole. Allow flags for editordomain and incremental cooking will be invalid.
+LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+LogZenStore: Display: Establishing oplog 'WattleviewGrove.69cb5ef5/EditorDomain'
+LogZenStore: Display: Zen project 'WattleviewGrove.69cb5ef5' created
+LogZenStore: Display: Zen oplog 'WattleviewGrove.69cb5ef5/EditorDomain' created
+LogCook: Display: Waiting for Asset Registry
+LogAssetRegistry: Display: Starting OnFilesLoaded.Broadcast
+LogPlacementMode: Display: The Asset Registry is done with its initial scan, the list of placeable classes has been updated.
+LogAssetRegistry: Display: Completed OnFilesLoaded.Broadcast: -0.830s
+LogCook: Display: INCREMENTAL COOK DEPENDENCIES: Disabled. Incremental Cook Dependencies are disabled because the cooker is not using ZenStore, and we do not yet support storage of Incremental Cook dependency data with loose cooked packages. Falling back to legacy iterative cook mode.
+LogCook: Display: CalculateGlobalDependenciesHash(Android_ASTC):
+LogCook: Display: 	[Engine]:Core.System.CanStripEditorOnlyExportsAndImports = True
+LogCook: Display: 	[Engine]:Core.System.CanSkipEditorReferencedPackagesWhenCooking = False
+LogCook: Display: 	CanUseUnversionedPropertySerialization = True
+LogCook: Display: 	[Editor]:CookSettings.AutomaticOptionalInclusionAssetType = /Script/Niagara.NiagaraScript, /Script/Niagara.NiagaraEmitter, /Script/Niagara.NiagaraSystem, /Script/NiagaraEditor.NiagaraParameterDefinitions, /Script/Niagara.NiagaraEffectType, /Script/Niagara.NiagaraValidationRuleSet
+LogCook: Display: 	IsCookFlagSet(ECookInitializationFlags::Unversioned) = True
+LogCook: Display: 	FCoreRedirects::AppendHashOfGlobalRedirects = 5495f238aa41fa3d3790fa1e316affc772670ff24a6103b92deaac477dc40cdd
+LogCook: Display: 	GlobalDependenciesHash(Android_ASTC) = ea909deb6483236c48308af945be4b7b1a055833e3c8bd4da141bf918ed1b0c0
+LogCook: Display: FULL COOK: Incremental Cook Dependencies are disabled, and -legacyiterative was not specified. Deleting previously cooked packages for platform Android_ASTC and recooking all packages discovered in the current cook.
+LogCook: Display: Sandbox cleanup took 0.059 seconds for platforms Android_ASTC
+LogCook: Display: Compiling global changed shaders for platform 'Android_ASTC'
+LogShaderLibrary: Display:
+LogShaderLibrary: Display: Shader Library 'Global' (SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID) Stats:
+LogShaderLibrary: Display: =================
+LogShaderLibrary: Display: Assets: 0, Unique Shadermaps: 162 (0.00%)
+LogShaderLibrary: Display: Total Shaders: 2022, Unique Shaders: 2018 (99.80%)
+LogShaderLibrary: Display: Total Shader Size: 7.47mb, Unique Shaders Size: 7.47mb (99.97%)
+LogShaderLibrary: Display: === Extended info:
+LogShaderLibrary: Display: Minimum number of shaders in shadermap: 1
+LogShaderLibrary: Display: Median number of shaders in shadermap: 3
+LogShaderLibrary: Display: Maximum number of shaders in shadermap: 373
+LogShaderLibrary: Display: Number of shadermaps referencing top 10 most shared shaders:
+LogShaderLibrary: Display:     3, 2, 2, 1, 1, 1, 1, 1, 1, 1
+LogShaderLibrary: Display: Unique shaders itemization (sorted by compressed size):
+LogShaderLibrary: Display: SF_Compute: 1141 shaders (56.54%), compressed size: 4.88 MB (4.38 KB avg per shader), uncompressed size: 17.19 MB (15.43 KB avg per shader)
+LogShaderLibrary: Display: SF_Pixel: 794 shaders (39.35%), compressed size: 2.50 MB (3.23 KB avg per shader), uncompressed size: 8.11 MB (10.46 KB avg per shader)
+LogShaderLibrary: Display: SF_Vertex: 83 shaders (4.11%), compressed size: 0.08 MB (1.04 KB avg per shader), uncompressed size: 0.19 MB (2.30 KB avg per shader)
+LogShaderLibrary: Display: Textual dump saved to '../../../../../../Users/homie/Documents/Unreal Projects/WattleviewGrove/Saved/Shaders/SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID/ShaderDebug-Global-SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID/Dump.txt'
+LogShaderLibrary: Display: =================
+LogCook: Display: Discovering localized assets for cultures: en
+LogCook: Display: Found 0 localized assets
+LogShaderCompilers: Display: ================================================
+LogShaderCompilers: Display: === FShaderJobCache stats ===
+LogShaderCompilers: Display: Total job queries 2,643, among them cache hits 0 (0.00%), DDC hits 0 (0.00%), Duplicates 500 (18.92%)
+LogShaderCompilers: Display: Tracking 2,143 distinct input hashes that result in 2,018 distinct outputs (94.17%)
+LogShaderCompilers: Display: RAM used: 9.34 MiB of 1.40 GiB budget. Usage: 0.65%
+LogShaderCompilers: Display: === Shader Compilation stats ===
+LogShaderCompilers: Display: Shaders Compiled: 2,143
+LogShaderCompilers: Display: Jobs assigned 2,143, completed 2,143 (100%)
+LogShaderCompilers: Display: Average time worker was idle: 0.00 s
+LogShaderCompilers: Display: Time job spent in pending queue: average 31.45 s, longest 77.52 s
+LogShaderCompilers: Display: Job execution time: average 4.83 s, max 30.07 s
+LogShaderCompilers: Display: Job life time (pending + execution): average 36.28 s, max 81.68
+LogShaderCompilers: Display: Shader code size: total 26.708 MiB, numShaders 2,143, average 12.762 KiB, min 323 B, max 458.847 KiB
+LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 83.26 s
+LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.06%
+LogShaderCompilers: Display: Jobs were issued in 234 batches (only local compilation was used), average 9.16 jobs/batch
+LogShaderCompilers: Display: Average processing rate: 25.74 jobs/sec
+LogShaderCompilers: Display: Total thread time: 992.986 s
+LogShaderCompilers: Display: Total thread preprocess time: 23.24 s
+LogShaderCompilers: Display: Percentage time preprocessing: 2.34%
+LogShaderCompilers: Display: Effective parallelization: 11.93 (times faster than compiling all shaders on one thread). Compare with number of workers: 13 - 0.917446
+LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+LogShaderCompilers: Display:                                      FHairDebugPrintMemoryCS (compiled    1 times, average 15.81 sec, max 15.81 sec, min 15.81 sec)
+LogShaderCompilers: Display:                                    FHairDebugPrintInstanceCS (compiled    1 times, average 6.78 sec, max 6.78 sec, min 6.78 sec)
+LogShaderCompilers: Display:                                   FSimulationShaderDefaultCS (compiled    1 times, average 4.50 sec, max 4.50 sec, min 4.50 sec)
+LogShaderCompilers: Display:                                   FHairProjectionHairDebugCS (compiled    2 times, average 3.32 sec, max 4.11 sec, min 2.52 sec)
+LogShaderCompilers: Display:                        FNiagaraUpdateMeshGPUSceneInstancesCS (compiled    2 times, average 1.59 sec, max 1.73 sec, min 1.46 sec)
+LogShaderCompilers: Display: Top 5 shader types by total compile time:
+LogShaderCompilers: Display:                                    FDistanceFieldShadowingCS - 39.18% of total time (compiled  432 times, average 0.90 sec, max 1.28 sec, min 0.51 sec)
+LogShaderCompilers: Display:                                                 FMobileFogPS - 24.98% of total time (compiled  204 times, average 1.22 sec, max 1.59 sec, min 0.86 sec)
+LogShaderCompilers: Display:                                        FLightGridInjectionCS - 7.84% of total time (compiled   96 times, average 0.81 sec, max 1.24 sec, min 0.61 sec)
+LogShaderCompilers: Display:                       FRenderCameraAerialPerspectiveVolumeCS - 6.53% of total time (compiled   64 times, average 1.01 sec, max 1.26 sec, min 0.90 sec)
+LogShaderCompilers: Display:          FBuildInstanceIdBufferAndCommandsFromPrimitiveIdsCs - 2.40% of total time (compiled   32 times, average 0.74 sec, max 1.39 sec, min 0.31 sec)
+LogShaderCompilers: Display: === Material stats ===
+LogShaderCompilers: Display: Materials Cooked:        0
+LogShaderCompilers: Display: Materials Translated:    0
+LogShaderCompilers: Display: Material Total Translate Time: 0.00 s
+LogShaderCompilers: Display: Material Translation Only: 0.00 s (0%)
+LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+LogShaderCompilers: Display: ================================================
+LogCook: Display: Cooked packages 0 Packages Remain 458 Total 458
+LogCook: Display: Cook Diagnostics: OpenFileHandles=285, VirtualMemory=1685MiB, VirtualMemoryAvailable=15857MiB
+LogCook: Display: Package /Game/Maps/HospitalRoom has a dependency on package /Game/Maps/HospitalRoom_BuiltData which does not exist.
+LogMaterial: Display: Missing cached shadermap for SpeedTreeMaster in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 60dcf72473c14cb1a99e83675c2a35ada43a89b4), compiling.
+LogMaterial: Display: Missing cached shadermap for SpeedTreeBillboardMaster in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: f56849d65074dff3c8fe532d19a483990134f227), compiling.
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: No duration data.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogMaterial: Display: Missing cached shadermap for LandscapeLayerUsageMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 7c8c9f6f7b23e3bc75a1451f618e1f016949de7c), compiling.
+LogMaterial: Display: Missing cached shadermap for Widget3DPassThrough_Translucent_OneSided in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 62ac1983952a7ab26e0595b25b3912602fdf2c25), compiling.
+LogMaterial: Display: Missing cached shadermap for Widget3DPassThrough_Opaque_OneSided in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: e1f73b7bb5ef2d526a2fda14bfc0e750eb16ed27), compiling.
+LogMaterial: Display: Missing cached shadermap for Widget3DPassThrough_Masked_OneSided in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 31f22b68a5bef0d3147a15eaddb02a42e2d11500), compiling.
+LogStaticMesh: Display: Building static mesh Eyebrows_S_FlatThin_CardsMesh_Group0_LOD0 (Required Memory Estimate: 6.886593 MB)...
+LogStaticMesh: Display: Building static mesh Eyebrows_S_FlatThin_CardsMesh_Group0_LOD1 (Required Memory Estimate: 4.137705 MB)...
+LogStaticMesh: Display: Building static mesh Eyebrows_S_FlatThin_CardsMesh_Group0_LOD2 (Required Memory Estimate: 2.947577 MB)...
+LogStaticMesh: Display: Building static mesh Eyebrows_S_FlatThin_CardsMesh_Group0_LOD3 (Required Memory Estimate: 1.774106 MB)...
+LogStaticMesh: Display: Building static mesh Eyebrows_S_FlatThin_CardsMesh_Group0_LOD4 (Required Memory Estimate: 0.941183 MB)...
+LogStaticMesh: Display: Building static mesh Eyebrows_S_FlatThin_CardsMesh_Group0_LOD4 (Required Memory Estimate: 0.941183 MB)...
+LogStaticMesh: Display: Building static mesh Eyebrows_S_FlatThin_CardsMesh_Group0_LOD3 (Required Memory Estimate: 1.774106 MB)...
+LogStaticMesh: Display: Building static mesh Eyebrows_S_FlatThin_CardsMesh_Group0_LOD0 (Required Memory Estimate: 6.886593 MB)...
+LogStaticMesh: Display: Building static mesh Eyebrows_S_FlatThin_CardsMesh_Group0_LOD2 (Required Memory Estimate: 2.947577 MB)...
+LogStaticMesh: Display: Building static mesh Eyebrows_S_FlatThin_CardsMesh_Group0_LOD1 (Required Memory Estimate: 4.137705 MB)...
+LogCook: Display: Cooked packages 14 Packages Remain 901 Total 915
+LogSkinnedAsset: Display: Waiting for skinned assets to be ready 0/1 (SKM_Maria_FaceMesh) ...
+LogHairStrands: Display: Waiting for groom bindings to be ready 0/1 (Peachfuzz_M_Thin_Binding) ...
+LogMaterial: Display: Missing cached shadermap for M_PeachFuzzMaster in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 3c5147cdd6b7e4db1e3aeb0e29de22d038f3f6ce), compiling.
+LogCook: Display: Cooked packages 30 Packages Remain 885 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Teeth_Baked in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: a09c4c4f719aa73c4531167907e1ee64b07846db), compiling.
+LogMaterial: Display: Missing cached shadermap for M_hair_v4 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: f491e9af2f336c311270c559b9457a113d51f833), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD4 in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: 05cc74e0485eba6de8db6bf11ff3a294428b1b2a), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD2 in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: c0ff038c9e66506fbab9ac72ea8724e43fa51894), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_teeth_unified_MH_preset in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: 68787d1ab72a43b39281cd52ca531962b0fb5b8a), compiling.
+LogMaterial: Display: Missing cached shadermap for M_teeth_unified in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: a819e46e8ae73d432f18902ec4db83c715b744d9), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Facial_Hair in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: d52ee7fe795810a6fdd78a09dc818fd7b9848129), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD3 in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: 51984cbdf08f42fa33d3c2d8101d427cf7754acd), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD1 in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: 524f665beecc6f22530890c920f63254d0a412c7), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD0 in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: d6bb7aef7f9e25133d130976f14b908c54b930c0), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Eyelashes_Cards in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 5d30e17d18813323e869ac1003469c69db40d356), compiling.
+LogMaterial: Display: Missing cached shadermap for M_eye_eyeball_unified in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: d7d52a6d76449f763007d9b2212c4ebc478466f8), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_eye_eyeball_unified_MH_preset_left in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: ce13c657b4f72caac0f371b0ebc7af3edf73f08a), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_EyeL_Baked in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: 43b9a159065e334f493472d6de52312b4f1f1d21), compiling.
+LogMaterial: Display: Missing cached shadermap for M_DG_bodyShapeB_Short in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 2a51432fc31197320a980e2cfee71a86467ed684), compiling.
+LogStaticMesh: Display: Building static mesh GenericHMD (Required Memory Estimate: 8.274061 MB)...
+LogCook: Display: Cooked packages 61 Packages Remain 854 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=924, VirtualMemory=2846MiB, VirtualMemoryAvailable=14214MiB
+LogMaterial: Display: Missing cached shadermap for M_fabric_simpler in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 1336ece39ab2e2774c546527bfc952663c49925e), compiling.
+LogMaterial: Display: Missing cached shadermap for M_top_crewneckt in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 743bff3c22338e525d3eec20055f6dcf4e1b8e26), compiling.
+LogMaterial: Display: Missing cached shadermap for M_DG_bodyShapeB_Shirt in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: c25cdea61aa0f740bad6b4953a1555828503f351), compiling.
+LogMaterial: Display: Missing cached shadermap for M_skin_unified_baked in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: da8eb44f8ec8f8368598b7cc6f4b96d0e4630d72), compiling.
+LogTexture: Display: Building textures: /Game/XRFramework/VFX/NS_PlayAreaBounds.NS_PlayAreaBounds:PlayAreaBounds_1.ThumbnailTexture (ASTC_RGB, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTextureFormatASTC: Display: TextureFormatASTC using astcenc
+LogMaterial: Display: Missing cached shadermap for MI_Body_Baked in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: b3dc3b8dd3c1b17e8e4717c92d22fbe2b7de59bb), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Manny_02 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: e37111fb11515a086d29795b61f4e05f49cff7ce), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Manny_01 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 628a7e319fe5ec018309ced0e5a3c8c36e4abe3f), compiling.
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.325. CurrentTimeBudget == 1.596. ExpectedDuration == 0.032.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogStaticMesh: Display: Building static mesh floor_tile_1 (Required Memory Estimate: 0.02689 MB)...
+LogStaticMesh: Display: Building static mesh floor_tile_1 (Required Memory Estimate: 0.02689 MB)...
+LogStaticMesh: Display: Building static mesh tile_doorway_1 (Required Memory Estimate: 1.239968 MB)...
+LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (PassthroughButton)  does not have a valid matching component!
+LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (RestartButton)  does not have a valid matching component!
+LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (ResetOrientationButton)  does not have a valid matching component!
+LogBlueprint: Warning: [AssetLog] C:\Users\homie\Documents\Unreal Projects\WattleviewGrove\Content\Dialogue\UI\WBP_DialoguePanel.uasset: [Compiler] On Clicked (ExitButton)  does not have a valid matching component!
+LogStaticMesh: Display: Building static mesh tile_wall (Required Memory Estimate: 0.376611 MB)...
+LogStaticMesh: Display: Building static mesh tile_window (Required Memory Estimate: 0.915328 MB)...
+LogStaticMesh: Display: Building static mesh tile_wall (Required Memory Estimate: 0.376611 MB)...
+LogStaticMesh: Display: Building static mesh tile_doorway_1 (Required Memory Estimate: 1.239968 MB)...
+LogStaticMesh: Display: Building static mesh door_1_Door_1 (Required Memory Estimate: 1.09395 MB)...
+LogStaticMesh: Display: Building static mesh tile_window (Required Memory Estimate: 0.915328 MB)...
+LogStaticMesh: Display: Building static mesh IV_Bag_holder (Required Memory Estimate: 5.263398 MB)...
+LogStaticMesh: Display: Building static mesh door_1_Door_1 (Required Memory Estimate: 1.09395 MB)...
+LogStaticMesh: Display: Building static mesh wheel_chair (Required Memory Estimate: 18.835017 MB)...
+LogStaticMesh: Display: Building static mesh IV_Bag_holder (Required Memory Estimate: 5.263398 MB)...
+LogStaticMesh: Display: Building static mesh chair (Required Memory Estimate: 1.625304 MB)...
+LogStaticMesh: Display: Building static mesh cabinet_1 (Required Memory Estimate: 6.932929 MB)...
+LogStaticMesh: Display: Building static mesh ceiling_light (Required Memory Estimate: 0.464944 MB)...
+LogStaticMesh: Display: Building static mesh chair (Required Memory Estimate: 1.625304 MB)...
+LogStaticMesh: Display: Building static mesh ceiling_tile (Required Memory Estimate: 0.027217 MB)...
+LogStaticMesh: Display: Building static mesh ceiling_tile (Required Memory Estimate: 0.027217 MB)...
+LogStaticMesh: Display: Building static mesh ceiling_light (Required Memory Estimate: 0.464944 MB)...
+LogStaticMesh: Display: Building static mesh bed (Required Memory Estimate: 28.427153 MB)...
+LogStaticMesh: Display: Building static mesh cabinet_1 (Required Memory Estimate: 6.932929 MB)...
+LogMaterial: Display: Missing cached shadermap for M_TeleportCylinder in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 95297357adaaf3e72b50ad5f3946f5011a1e3b1b), compiling.
+LogMaterial: Display: Missing cached shadermap for M_TeleportNoise in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 7a1a1be455faa553cb4ac377dedb52510e763fdb), compiling.
+LogStaticMesh: Display: Building static mesh wheel_chair (Required Memory Estimate: 18.835017 MB)...
+LogTexture: Display: Building textures: /Game/XRFramework/VFX/NS_TeleportRing.NS_TeleportRing:Cylinder_1.Texture2D_0 (ASTC_RGB, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogStaticMesh: Display: Building static mesh bed (Required Memory Estimate: 28.427153 MB)...
+LogMaterial: Display: Missing cached shadermap for MI_Sheen_Blend_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 4aff0f2668a15b92b94dc5cda286eb23febaae90), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Sheen_Mask_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 9c224b257147514bf634621e0c06d6abf5c35e5a), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Sheen_Blend in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: bebe817ddd5bc2803593dd9d6961ff7a72824521), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Sheen_Mask in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 4c25cc18b9e651356ab381a95665f694291f2c26), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Sheen in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 35b23f617f0fbf36c08a75b3d4e887ddf8bf7a9a), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Default_Blend_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 75a846478194d82cb3337884163ae3e686142f5c), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Default_Mask_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 558dbdaff492ed4c078cc01b68f4c2184baaf3ad), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Sheen_Opaque_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: bc9e0f195c018171ae90a0c28f683d0c3cdee6f8), compiling.
+LogCook: Display: Cooked packages 85 Packages Remain 830 Total 915
+LogMaterial: Display: Missing cached shadermap for M_Default in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 924a8dd8bb799cc8971354ffc2a282eff9135ac5), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ClearCoat_Blend_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 74464eb12559cda617048069c6d29aa32135f127), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ClearCoat_Mask_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 6b72026ce07f6c1d0804ba7d547ecf5c1b9be273), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Default_Opaque_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 7973b8a8093e37fbb0992d4b44dd1824d1179dd6), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Default_Blend in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 834bca26cd4f2732ad82ddc9f2363ea66832c440), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Default_Mask in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: a389addec81471f89738a3b5bd83a5bc2dced7bf), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ClearCoat_Opaque_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 894a789562e7059bb429eab814611c0dbc3d9bcc), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ClearCoat_Mask in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: d54dc050d023ebe65ed1fa6b02d8bb629cf9102b), compiling.
+LogMaterial: Display: Missing cached shadermap for M_ClearCoat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: cfaa906e202d142078593094958ab8f46c64a0a9), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Transmission_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 3df97fcc790d1a28763e80f53bcfcc8be9d8a3e8), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Transmission in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 2498ea4b2efb5b7278959d4e36588c33caf6ac59), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ClearCoat_Blend in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: bc4802a5595f7d020a96ecea25568974c112c60f), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_SpecularGlossiness_Mask in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: f62ffe122c5979446d3a78eb2a3c5f6143c80349), compiling.
+LogTexture: Display: Building textures: /HairStrands/Emitters/StableSpringsSystem.StableSpringsSystem:StableSpringsEmitter.StableSpringsEmitter.ThumbnailTexture (ASTC_RGB, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogMaterial: Display: Missing cached shadermap for M_SpecularGlossiness in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: bc3e9ecc310a3a0f2e5019f3fbad47eeec69b919), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Unlit_Blend_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: b692b8f427eba1abe20764264d1be673453a86d6), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Unlit_Mask_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 15772a17448488aa256d9350a6d5f9a98e77acd5), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Unlit_Opaque_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 28d8e8f3b7981b06733b08c664240c4dd6725f58), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Unlit_Blend in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 3f9d7b47a8074f46fbe8794e4838a63ce4f44329), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Unlit_Mask in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: e5e0906886eedb97fcd3145c2c76caad05692751), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Unlit in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 4c6c11ceb803d10d176bf5df044d5577d67b1b51), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_SpecularGlossiness_Blend_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 876ce4117211437f1e3f1d7b9cb5b688746e57a3), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_SpecularGlossiness_Mask_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 347b4ec13b48c0c6cee4a5dc2d80a86aef89045e), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_SpecularGlossiness_Opaque_DS in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: f5f2e2057f58417c1f338f6ffeec59d2016ff508), compiling.
+LogMaterial: Display: Missing cached shadermap for M_StdTranslucentFrostedGlass in VULKAN_ES3_1_ANDROID, Low, ES3_1, Game (DDC key hash: 6bfda0646f0a958382d4a4939a0620b6a96c97ec), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_SpecularGlossiness_Blend in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: c1e88826ea4c13a1216265126a11970ca34ca2bd), compiling.
+LogMaterial: Display: Missing cached shadermap for Widget3DPassThrough_Translucent in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 5d3ec6979237a7dcabd89c74485dcf0d0db38e28), compiling.
+LogMaterial: Display: Missing cached shadermap for Widget3DPassThrough_Opaque in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 0d6544c9b1157908445d0abd4e6575f59f2d0a6c), compiling.
+LogMaterial: Display: Missing cached shadermap for Widget3DPassThrough_Masked in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 2978acb43f9c50c084606fc008ccbc75d59d9989), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_MicrosoftMixedReality in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: b1290812a9435df044ee819061cfe09b0351eb8b), compiling.
+LogStaticMesh: Display: Building static mesh ControlRig_Line (Required Memory Estimate: 0.026302 MB)...
+LogStaticMesh: Display: Building static mesh ControlRig_Line (Required Memory Estimate: 0.026302 MB)...
+LogStaticMesh: Display: Building static mesh ControlRig_Square_Joystick (Required Memory Estimate: 0.490519 MB)...
+LogStaticMesh: Display: Building static mesh ControlRig_Square_Joystick (Required Memory Estimate: 0.490519 MB)...
+LogCook: Display: Cooked packages 127 Packages Remain 788 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_right_ValveIndex in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 956b1dd1a9acf7c78111a1be8c1b2b48422f1acf), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_DepthOcclusionOverlay in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 358f26722a217aa9fae1b932d68e773968c2af9a), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_MatteOcclusionOverlay in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 9ec4000df6904eb3a553cb8491e05c8d2c65d60e), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_ScreenSpacePassthroughCameraExternalTexture in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 6d804a995a51b3a7e356638668d24b00555a0f5c), compiling.
+LogMaterial: Display: Missing cached shadermap for PointSetOverlaidComponentMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: d108c84124e4328cec4ab434c7dcba4baa37a967), compiling.
+LogMaterial: Display: Missing cached shadermap for MaskBrushMaterial_MaskedRegion in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 8f1f7f998d304c980ccee5e45a6c3caed871e9a8), compiling.
+LogMaterial: Display: Missing cached shadermap for SnapGridMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: b420548fbca158bba117fec2c899cbf6b9ab086f), compiling.
+LogMaterial: Display: Missing cached shadermap for OpaqueUnlitSpriteMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 73b1a3c90b8ce42ed32894b8e0e8edaf0a6b73af), compiling.
+LogMaterial: Display: Missing cached shadermap for SelectBrushMaterial_SelectedRegion in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 241d15dd83703cd391cbf566168c1d49c5aefd22), compiling.
+LogMaterial: Display: Missing cached shadermap for M_eye_lacrimal_fluid_unified in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 38ca4b8e9241a8fa8c5bdd53b66431579fe180d8), compiling.
+LogAnimationCompression: Display: Building compressed animation data for AnimSequence /Game/MetaHumans/Maria/Animations/AS_Maria_RelaxedIdle.AS_Maria_RelaxedIdle (Required Memory Estimate: 234.61 MB)
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Skin/Textures/Skin_Animated/T_head_wm_msk_Array.T_head_wm_msk_Array (ASTC_RGBAuto, 2048x2048 x10x1x1) (Required Memory Estimate: 1784.703693 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRFramework/VFX/NS_MenuLaser.NS_MenuLaser:TeleportColor_1.ThumbnailTexture (ASTC_RGB, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogMaterial: Display: Missing cached shadermap for hospital_Wheel_chair_BaseColor_Mat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 441d6a03689fd7e4c39c0444f88481fca037e4be), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Hospital_ORM in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 3d7a2ddbea33916e0108810a65c21d53ffbe8a57), compiling.
+LogStaticMesh: Display: Building static mesh SM_MetaHuman_Faceboard_2x (Required Memory Estimate: 35.774764 MB)...
+LogStaticMesh: Display: Building static mesh SM_MetaHuman_Faceboard_FollowGrp (Required Memory Estimate: 2.684681 MB)...
+LogStaticMesh: Display: Building static mesh SM_MetaHuman_Faceboard_Convergence (Required Memory Estimate: 18.041715 MB)...
+LogStaticMesh: Display: Building static mesh SM_MetaHuman_Faceboard_FollowGrp (Required Memory Estimate: 2.684681 MB)...
+LogMaterial: Display: Missing cached shadermap for Doorway_1_BaseColor_Mat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 62f2c7850c35cc83b92af733dd164abb90ee98e1), compiling.
+LogMaterial: Display: Missing cached shadermap for IV_pole_bag_Base_color_Mat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 7529eb36ae9ec125d598d1b4ff6054321f1a1587), compiling.
+LogMaterial: Display: Missing cached shadermap for Floors_1_BaseColor_Mat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: c43016deac4e1266473b83102c2f9cbfaed9aec9), compiling.
+LogMaterial: Display: Missing cached shadermap for Door_1_BaseColor_Mat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: b004c32da81ebc254c03bc898cda731fab01c0d0), compiling.
+LogMaterial: Display: Missing cached shadermap for Ceiling_1 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 0067688071738bb087bc3e4a0ce6ba5a967d7f4d), compiling.
+LogMaterial: Display: Missing cached shadermap for Ceiling_light in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 5da3f28b78820cbda2d52cbe9cbca32d0e319b62), compiling.
+LogMaterial: Display: Missing cached shadermap for Chairs_tables_1_BaseColor_Mat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 8508da2f29742bfa2025c530ef9e7924b5ba1cf8), compiling.
+LogMaterial: Display: Missing cached shadermap for hospital_Bed_BaseColor_Mat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 648a83209a5d3d0e3d97d8b3cc2b25821ef463fb), compiling.
+LogMaterial: Display: Missing cached shadermap for hospital_Walls_1_BaseColor_Mat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 58e8fb7c69b2fae4642076a5abbf5f9a2d333ae2), compiling.
+LogCook: Display: Cooked packages 273 Packages Remain 642 Total 915
+LogStaticMesh: Display: Building static mesh SM_MetaHuman_Faceboard_Convergence (Required Memory Estimate: 18.041715 MB)...
+LogAnimationCompression: Display: Storing compressed animation data for /Game/MetaHumans/Maria/Animations/AS_Maria_RelaxedIdle.AS_Maria_RelaxedIdle, at AnimationSequence/34d04596334472f783cee61a70f7feb509089e0a
+LogStaticMesh: Display: Building static mesh SM_MetaHuman_Faceboard_2x (Required Memory Estimate: 35.774764 MB)...
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Teeth/Textures/T_Teeth_SharpNormal.T_Teeth_SharpNormal (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogMaterial: Display: Missing cached shadermap for M_XRController in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 46340d59fd2426fce68bbcd7444194a18dd8e43c), compiling.
+LogMaterial: Display: Missing cached shadermap for DefaultTextMaterialOpaque in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: cd48302896f094bbeb4957dda9530613bb497d7f), compiling.
+LogMaterial: Display: Missing cached shadermap for MatineeCam_mat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 28b5de3c15a5d6ce9d29586130992f0e048e95bc), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Hand in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 0b271b1f26835573c3be79dc411047bb612ae554), compiling.
+LogMaterial: Display: Missing cached shadermap for DefaultSpriteMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: efb7ab238a4055d94e8e7c0b6d126cd59655eb6e), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Manip in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 54b9241a4e71be4c19b5d47636ac69c1d009becc), compiling.
+LogMaterial: Display: Missing cached shadermap for PhAT_JointLimitMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: e242463288d37722fa7f1720707510e6ff01b330), compiling.
+LogMaterial: Display: Missing cached shadermap for M_InvalidLightmapSettings in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 46f213265860a408456c257e791c719ddaa586ec), compiling.
+LogMaterial: Display: Missing cached shadermap for FlattenMaterial_VT in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: f03b53c2ea146bec24f16f4a24629b2b6cf184f0), compiling.
+LogMaterial: Display: Missing cached shadermap for FlattenMaterial_WS_Normal_VT in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: d8b6a98c00e8c1e5936a2cbe761d79074a6a4308), compiling.
+LogMaterial: Display: Missing cached shadermap for WorldGridMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 39d605cb9559688fd16f26d3602edb90d023fe86), compiling. Is special engine material.
+LogMaterial: Display: Missing cached shadermap for FlattenMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: de2b36d7f815b97d56de4f08b5471ace84ad7e41), compiling.
+LogMaterial: Display: Missing cached shadermap for LayerVisMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 4b553f53243a341feb4d5b1563ddc5bf9d7ff55e), compiling.
+LogMaterial: Display: Missing cached shadermap for SelectBrushMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 614809c76261784d02cf5fe643bd3f669bb0017f), compiling.
+LogMaterial: Display: Missing cached shadermap for ColorMaskBrushMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: a1955e966df2f60633b084de704dd406bc975823), compiling.
+LogMaterial: Display: Missing cached shadermap for LandscapeDirtyMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 92f6b10d7ab85d9131c7596bb33574b77835ad09), compiling.
+LogMaterial: Display: Missing cached shadermap for EmissiveMeshMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 83933b8dcdc142f20ee6d999a87f5a5bb005f86d), compiling.
+LogMaterial: Display: Missing cached shadermap for DefaultMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 7079f887bf2e4f9e2211d901556f29121fb595d8), compiling.
+LogMaterial: Display: Missing cached shadermap for DefaultDeferredDecalMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 68a2bb1ac7e2f4ccfa57563c56b57f945b361fba), compiling.
+LogMaterial: Display: Missing cached shadermap for DefaultPostProcessMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: cfd39ed4797b9226fc4c76ff3534dea8b819b1d4), compiling.
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 33.465. CurrentTimeBudget == 1.761. ExpectedDuration == 0.055.
+LogCook: Display: Cooked packages 300 Packages Remain 615 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=1698, VirtualMemory=3644MiB, VirtualMemoryAvailable=13308MiB
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogMaterial: Display: Missing cached shadermap for MI_Head_Baked_LOD0 in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: ed71c9493e2aa2159c1a08b6d2c357e7fd3728fc), compiling.
+LogMaterial: Display: Missing cached shadermap for M_PassthroughCamera in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: c1ef1b1cb132bc2b334f8a78e632728b15efb395), compiling.
+LogMaterial: Display: Missing cached shadermap for M_SceneDepthOcclusion in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: ad323f56f814631a016ab9fd428aa199ab0ebe32), compiling.
+LogMaterial: Display: Missing cached shadermap for M_DepthColoration in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: c396e5bbb3d7545df2a165029597b284138d0d8e), compiling.
+LogMaterial: Display: Missing cached shadermap for M_ScreenSpacePassthroughCamera in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 7a166dbae9697a00d08e048a9e05feb8c80aea7e), compiling.
+LogMaterial: Display: Missing cached shadermap for M_OpenXRRenderModel_PICO in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 4c472d4782b6aa6d5a302637029c3b866b4157b1), compiling.
+LogMaterial: Display: Missing cached shadermap for M_VolumeRenderSphereTracePP in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 5a4041f73f50689e74fc64736cd555eee0c78cc0), compiling.
+LogMaterial: Display: Missing cached shadermap for HairDebugMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 56f3b8e051aa130e5342b40043d44b3e7770e789), compiling.
+LogMaterial: Display: Missing cached shadermap for TransformGizmoMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 3d9b2b1e4d3c85aeba1d54801054cdcfb1c28f55), compiling.
+LogMaterial: Display: Missing cached shadermap for PreviewShadowIndicatorMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 88d76331f3c170b1115c8cb3d3d7458bc6337cda), compiling.
+LogCook: Display: Cooked packages 444 Packages Remain 471 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Teeth/Textures/T_Teeth_Normal.T_Teeth_Normal (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EditorResources/SequenceRecorder/Countdown.Countdown (ASTC_RGBAuto, 1152x128 x1x1x1) (Required Memory Estimate: 7.270833 MB), EncodeSpeed: Final
+LogMaterial: Display: Missing cached shadermap for DefaultRibbonMaterial_NoGradient in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: e51f83ff87cadadac89eb5377b2a4e4c17e52056), compiling.
+LogTexture: Display: Building textures: /Engine/EditorResources/SequenceRecorder/RecordingIndicator.RecordingIndicator (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogMaterial: Display: Missing cached shadermap for M_VRCursor in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 1526fc5edf1165445c540d138bfa810b623a0dbe), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Glass in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 4e4f963e444c88ce8f102b8ab51830388878aa3f), compiling.
+LogMaterial: Display: Missing cached shadermap for M_MorningSunDisc in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: e324799a6ce564ba033a7e0c622bda85a658a11a), compiling.
+LogMaterial: Display: Missing cached shadermap for M_MorningSkyDome in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 99b8420541633d1858fed246de339ca9b1be655d), compiling.
+LogMaterial: Display: Missing cached shadermap for DefaultLightFunctionMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 50fdce7e1087886d25e4ebf24aed164ec490101f), compiling.
+LogCook: Display: Cooked packages 454 Packages Remain 461 Total 915
+LogMaterial: Display: Missing cached shadermap for CineMat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: f0d9cff3e9c9d0918955b606d8c69b3c20309560), compiling.
+LogMaterial: Display: Missing cached shadermap for SplineEditorMeshMat in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 99249a6a9341099c389cf58e963ae84dadbdd1a3), compiling.
+LogMaterial: Display: Missing cached shadermap for HairDefaultMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: a9c8e61c27bf5a5979cd9cd51719b217ae360c0f), compiling.
+LogMaterial: Display: Missing cached shadermap for HairCardsDefaultMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 5970c53124ec579ddb9a9382e8b5e9f3fce7a88c), compiling.
+LogMaterial: Display: Missing cached shadermap for HairMeshesDefaultMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 5f1d97c04ab8139de23da005322a9be7db1ba830), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Wireframe in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 6014afbdb825e61d23008afbc24717c3b080c704), compiling.
+LogMaterial: Display: Missing cached shadermap for TranslucentTransformGizmoMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 2b16bad95333b48604b34482ffe100650b5d07ec), compiling.
+LogMaterial: Display: Missing cached shadermap for M_SimpleUnlitTranslucent in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 8d42be61af043a0e681da8db308e8b65ad85dfba), compiling.
+LogMaterial: Display: Missing cached shadermap for M_PokeHole in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 239b1735aa77d90fb00b9f81fd5560f6875ea689), compiling.
+LogMaterial: Display: Missing cached shadermap for ControlRigXRayMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 8e738143a24439f924ed7964bd29bc90e9389313), compiling.
+LogMaterial: Display: Missing cached shadermap for BasicShapeMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: d5fa75303dfc192362ab37f742a73ca37eb4bedc), compiling.
+LogMaterial: Display: Missing cached shadermap for DataflowVertexMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: b904dd4e6b5036e793badaad6416343ea2312f2b), compiling.
+LogMaterial: Display: Missing cached shadermap for DataflowTwoSidedVertexMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 87ab2bbed2b06cbd85a502a9e7d90434e64ac834), compiling.
+LogMaterial: Display: Missing cached shadermap for SculptMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 15aa9719c65853149da21bfb663d458a0f42fed3), compiling.
+LogMaterial: Display: Missing cached shadermap for NaniteHiddenSectionMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 425e970337677330618617f8674fe50eed78e82e), compiling.
+LogMaterial: Display: Missing cached shadermap for RemoveSurfaceMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: a4f3709493bae42704c9f1b3709c252052c75c36), compiling.
+LogMaterial: Display: Missing cached shadermap for DebugMeshMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 4abdfe7c137933a0d103342f32b2a558c5a9d241), compiling.
+LogMaterial: Display: Missing cached shadermap for GizmoMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: c1b9c782d3dae695e522e9c6ea3d5f2a53a3e829), compiling.
+LogMaterial: Display: Missing cached shadermap for PhAT_UnselectedMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 9750dc2a2cd9ba8312a22ff6533fc07bec81b257), compiling.
+LogMaterial: Display: Missing cached shadermap for PhAT_NoCollisionMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: f2d3bc871d7d37d3a12beff3344a60f53b33f0ed), compiling.
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_Shared_Eye_AO.T_Shared_Eye_AO (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 11.398138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_iris_color_picker.T_iris_color_picker (ASTC_RGBAuto, 512x256 x1x1x1) (Required Memory Estimate: 6.574055 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_Iris001_01_D.T_Iris001_01_D (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_Eye_N.T_Eye_N (ASTC_NormalLA, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_EyeSclera_D.T_EyeSclera_D (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogMaterial: Display: Missing cached shadermap for M_RigControlActor_Black in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 69e1ee73573475cf31dfa2a2a5bfef735c2a8b39), compiling.
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_EyeSclera_N.T_EyeSclera_N (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 195.37036 MB), EncodeSpeed: Final
+LogMaterial: Display: Missing cached shadermap for M_eye_occlusion_unified in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 47fde2b302a0313402a984866ab1100fb532cebc), compiling.
+LogMaterial: Display: Missing cached shadermap for NiagaraHairMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: d39ec0d67ef6cf910f7b2fb29a04328e1083a27d), compiling.
+LogMaterial: Display: Missing cached shadermap for M_Hide in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 96c4d63abb58aaa956385fef2bf231795e80302a), compiling.
+LogMaterial: Display: Missing cached shadermap for GenericHMDMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: c455d745856e5770b9f3927146bdd7189ae9b329), compiling.
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_EV_DustPanner_01.T_EV_DustPanner_01 (ASTC_RGBAuto, 256x256 x1x1x1) (Required Memory Estimate: 3.787027 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_EyeMidPlaneDisplacement.T_EyeMidPlaneDisplacement (RGBA16F, 1024x1024 x1x1x1) (Required Memory Estimate: 46.333324 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_Base_Tile_DetailNormal.T_Base_Tile_DetailNormal (ASTC_NormalLA, 256x256 x1x1x1) (Required Memory Estimate: 3.787027 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 470 Packages Remain 445 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/T_TilingNoise_001.T_TilingNoise_001 (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 11.398138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_alice_sun_painted.T_alice_sun_painted (RGBA16F, 512x256 x1x1x1) (Required Memory Estimate: 15.500 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Micros/micro_weave_denim_diffuse.micro_weave_denim_diffuse (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 42.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Wrinkles/memory_wrinkles_normal.memory_wrinkles_normal (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Macros/macro_linen_rbess3s_4K.macro_linen_rbess3s_4K (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 167.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Micros/micro_weave_denim_N.micro_weave_denim_N (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 477 Packages Remain 438 Total 915
+LogCook: Display: Cooked packages 480 Packages Remain 435 Total 915
+LogCook: Display: Cooked packages 482 Packages Remain 433 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/DefaultMaps/WhiteSquareTexture.WhiteSquareTexture (G8, 32x32 x1x1x1) (Required Memory Estimate: 1.031243 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/DefaultMaps/black_masks.black_masks (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/DefaultMaps/color_spectrum.color_spectrum (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/DefaultMaps/Clothing_Default_Mask.Clothing_Default_Mask (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/clothing_N.clothing_N (ASTC_NormalLA, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/clothing_AO.clothing_AO (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/BlendFunc_DefBlend.BlendFunc_DefBlend (ASTC_RGBAuto, 16x16 x1x1x1) (Required Memory Estimate: 1.010877 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/BlendFunc_DefBase.BlendFunc_DefBase (ASTC_RGBAuto, 16x16 x1x1x1) (Required Memory Estimate: 1.010877 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Textures/T_Skin_Bar_Color_Picker.T_Skin_Bar_Color_Picker (BGRA8, 512x128 x1x1x1) (Required Memory Estimate: 3.249992 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Materials/T_Black_Linear.T_Black_Linear (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm_small__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm_small__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_HighQuality_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_HighQuality -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Fast_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Fast -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Balanced_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNED_Oidn2-3_Balanced -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDT_Oidn2-3_Balanced_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDT_Oidn2-3_Balanced -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTOM_Output_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTOM_Output_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTIM_ColorAlbedoNormal_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDTIM_ColorAlbedoNormal_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDOM_Output_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDOM_Output_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooked packages 498 Packages Remain 417 Total 915
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_HighQuality_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_HighQuality_Alpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_ColorAlbedoNormal_Default -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNEDIM_ColorAlbedoNormal_Alpha -> Rejected PlatformSpecificNeverCook
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Textures/T_TilingNoise_005.T_TilingNoise_005 (G8, 512x512 x1x1x1) (Required Memory Estimate: 8.999993 MB), EncodeSpeed: Final
+LogMaterial: Display: Missing cached shadermap for PPM_DefaultCalibrationGrayscale in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: f7f174cc818ed0c6d0e334a5fb87f31c8eecf107), compiling.
+LogMaterial: Display: Missing cached shadermap for PPM_DefaultCalibrationColor in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 35499c5dac689c0490f348b25cedda211d43ecd5), compiling.
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Textures/T_Black_Linear.T_Black_Linear (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFSceneAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultSceneLevelPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultSceneAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultAudioPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultTexturePipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultMaterialPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultGLTFAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultMaterialXPipeline -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /Interchange/Pipelines/DefaultAssetsPipeline -> Rejected PlatformSpecificNeverCook
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Textures/Eyelashes/T_Eyelashes_S_Sparse_Coverage.T_Eyelashes_S_Sparse_Coverage (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/Iris/T_iris_I_N.T_iris_I_N (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 49.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/Iris/T_Iris_I_M.T_Iris_I_M (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_calb_cnrm_large__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_calb_cnrm_large__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm__dyn__fp16_opset11_ForwardAlpha -> Rejected PlatformSpecificNeverCook
+LogCook: Display: Cooking /NNEDenoiser/NNE_oidn2-3-0_rt_hdr_alb_nrm__dyn__fp16_opset11_DenoiseAlpha -> Rejected PlatformSpecificNeverCook
+LogTexture: Display: Building textures: /Engine/MapTemplates/TilingNoise05.TilingNoise05 (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_01_Tan.T_Manny_01_Tan (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_01_N.T_Manny_01_N (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogMaterial: Display: Missing cached shadermap for DebugEditorMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: a030301eb6d32a563bcbd5fd2dfdb5dcbf8b5786), compiling.
+LogMaterial: Display: Missing cached shadermap for ControlRigGizmoMaterial in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 85902f6e0a2602389dc2ced5a7cdb507e7fdc118), compiling.
+LogCook: Display: Cooked packages 555 Packages Remain 360 Total 915
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_01_MSR_MSK.T_Manny_01_MSR_MSK (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_01_D.T_Manny_01_D (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_01_CCRCCPlastic_MSK.T_Manny_01_CCRCCPlastic_MSK (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_01_BN.T_Manny_01_BN (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_01_ASAOPMASK_MSK.T_Manny_01_ASAOPMASK_MSK (ASTC_RGB, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Micros/micro_poplin_N.micro_poplin_N (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Crewneckt/Male/M_top_crewneckt_Mask.M_top_crewneckt_Mask (ASTC_RGBAuto, 4096x4096 x1x1x1) (Required Memory Estimate: 714.481471 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 563 Packages Remain 352 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Crewneckt/Male/M_top_crewneckt_customstitches.M_top_crewneckt_customstitches (ASTC_RGBAuto, 8192x8192 x1x1x1) (Required Memory Estimate: 2662.925916 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Teeth_SRM.T_Teeth_SRM (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Crewneckt/Male/M_top_crewneckt_AO.M_top_crewneckt_AO (ASTC_RGBAuto, 4096x4096 x1x1x1) (Required Memory Estimate: 714.481471 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Crewneckt/Male/M_m_top_crewneckt_N.M_m_top_crewneckt_N (ASTC_NormalLA, 4096x4096 x1x1x1) (Required Memory Estimate: 714.481471 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 568 Packages Remain 347 Total 915
+LogCook: Display: Cooked packages 569 Packages Remain 346 Total 915
+LogCook: Display: Cooked packages 570 Packages Remain 345 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Teeth_Scatter.T_Teeth_Scatter (ASTC_RGBAuto, 256x256 x1x1x1) (Required Memory Estimate: 3.787027 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Teeth_BC.T_Teeth_BC (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Teeth_N.T_Teeth_N (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 573 Packages Remain 342 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_EyeScleraR_BC.T_EyeScleraR_BC (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_EyeIrisR_N.T_EyeIrisR_N (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_EyeIrisR_BC.T_EyeIrisR_BC (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_EyeScleraR_N.T_EyeScleraR_N (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_EyeScleraL_N.T_EyeScleraL_N (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogCook: Display: Cook Diagnostics: OpenFileHandles=5102, VirtualMemory=3803MiB, VirtualMemoryAvailable=12899MiB
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.001. CurrentTimeBudget == 1.579. ExpectedDuration == 0.102.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 576 Packages Remain 339 Total 915
+LogCook: Display: Cooked packages 577 Packages Remain 338 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_EyeIrisL_N.T_EyeIrisL_N (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_EyeScleraL_BC.T_EyeScleraL_BC (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 578 Packages Remain 337 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Body/Baked/T_Body_SRMF.T_Body_SRMF (ASTC_RGBAuto, 8192x8192 x1x1x1) (Required Memory Estimate: 1537.000 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 580 Packages Remain 335 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Body/Baked/T_Body_Scatter.T_Body_Scatter (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_02_Tan.T_Manny_02_Tan (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Body/Baked/T_Body_BC.T_Body_BC (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_02_N.T_Manny_02_N (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Body/Baked/T_Body_N.T_Body_N (ASTC_NormalLA, 8192x8192 x1x1x1) (Required Memory Estimate: 1537.000 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 581 Packages Remain 334 Total 915
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_02_MSR_MSK.T_Manny_02_MSR_MSK (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_02_CCRCCPlastic_MSK.T_Manny_02_CCRCCPlastic_MSK (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_02_D.T_Manny_02_D (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 588 Packages Remain 327 Total 915
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_02_BN.T_Manny_02_BN (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/XRMannequins/Textures/Manny/T_Manny_02_ASAOPMASK_MSK.T_Manny_02_ASAOPMASK_MSK (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_White_C_VT.T_Flat_White_C_VT (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.040607 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_White_C.T_Flat_White_C (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.040607 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_N_VT.T_Flat_N_VT (ASTC_NormalLA, 16x16 x1x1x1) (Required Memory Estimate: 1.010877 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 589 Packages Remain 326 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Grey_HDR_C.T_Flat_Grey_HDR_C (RGBA16F, 32x32 x1x1x1) (Required Memory Estimate: 1.040356 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Grey_linear.T_Flat_Grey_linear (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Grey_C_VT.T_Flat_Grey_C_VT (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.040607 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Grey_C.T_Flat_Grey_C (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.040607 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Black_M_VT.T_Flat_Black_M_VT (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Black_M.T_Flat_Black_M (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Skin/Textures/T_SkinMicro3_N.T_SkinMicro3_N (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_White_C_VT.T_Flat_White_C_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_White_C_VT.T_Flat_White_C_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_N_VT.T_Flat_N_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_N_VT.T_Flat_N_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Grey_C_VT.T_Flat_Grey_C_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Grey_C_VT.T_Flat_Grey_C_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Black_M_VT.T_Flat_Black_M_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Black_M_VT.T_Flat_Black_M_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Skin/Textures/T_skinMicro3_CAV.T_skinMicro3_CAV (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/T_MH_BentNormal_AO.T_MH_BentNormal_AO (ASTC_RGBA_HQ, 1024x1024 x1x1x1) (Required Memory Estimate: 46.333323 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/Functions/Engine_MaterialFunctions02/ExampleContent/Textures/DebugNumberPeriod.DebugNumberPeriod (ASTC_RGBAuto, 128x128 x1x1x1) (Required Memory Estimate: 1.696749 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Micros/micro_knit_front_H.micro_knit_front_H (G8, 1024x1024 x1x1x1) (Required Memory Estimate: 32.999993 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/DefaultGarment/ClothAssets/bodyShapeB/Textures/DG_bodyShapeB_Shirt_StitchMask.DG_bodyShapeB_Shirt_StitchMask (ASTC_RGBAuto, 4096x4096 x1x1x1) (Required Memory Estimate: 666.481471 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/DefaultGarment/ClothAssets/bodyShapeB/Textures/DG_bodyShapeB_Shirt_Normal.DG_bodyShapeB_Shirt_Normal (ASTC_NormalLA, 4096x4096 x1x1x1) (Required Memory Estimate: 714.481471 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 600 Packages Remain 315 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Wrinkles/crease_a_tileable_N.crease_a_tileable_N (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/DefaultGarment/ClothAssets/bodyShapeB/Textures/DG_bodyShapeB_Shirt_Mask.DG_bodyShapeB_Shirt_Mask (ASTC_RGBAuto, 4096x4096 x1x1x1) (Required Memory Estimate: 714.481471 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/DefaultGarment/ClothAssets/bodyShapeB/Textures/DG_bodyShapeB_Shirt_AO.DG_bodyShapeB_Shirt_AO (ASTC_RGBAuto, 4096x4096 x1x1x1) (Required Memory Estimate: 714.481471 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 608 Packages Remain 307 Total 915
+LogCook: Display: Cooked packages 609 Packages Remain 306 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Micros/micro_weave_plain.micro_weave_plain (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 42.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Micros/micro_poplin_height.micro_poplin_height (G8, 1024x1024 x1x1x1) (Required Memory Estimate: 29.999993 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Micros/micro_weave_plain_normal.micro_weave_plain_normal (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Micros/micro_knit_front_N.micro_knit_front_N (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 611 Packages Remain 304 Total 915
+LogCook: Display: Cooked packages 615 Packages Remain 300 Total 915
+LogCook: Display: Cooked packages 616 Packages Remain 299 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Macros/macro_pilling_A.macro_pilling_A (G8, 2048x2048 x1x1x1) (Required Memory Estimate: 116.999993 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Macros/macro_heather_04.macro_heather_04 (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 167.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Macros/macro_fibers_distort_h_A.macro_fibers_distort_h_A (G8, 1024x1024 x1x1x1) (Required Memory Estimate: 29.999993 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/Common/Materials/Textures/Clothing/Macros/macro_pilling_N.macro_pilling_N (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/DefaultGarment/ClothAssets/bodyShapeB/Textures/DG_bodyShapeB_Short_StitchMask.DG_bodyShapeB_Short_StitchMask (ASTC_RGBAuto, 4096x4096 x1x1x1) (Required Memory Estimate: 666.481471 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 618 Packages Remain 297 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.005. CurrentTimeBudget == 1.579. ExpectedDuration == 0.095.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 622 Packages Remain 293 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=4995, VirtualMemory=3201MiB, VirtualMemoryAvailable=13727MiB
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/DefaultGarment/ClothAssets/bodyShapeA/Textures/white.white (ASTC_RGBAuto, 64x64 x1x1x1) (Required Memory Estimate: 1.17418 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Grooms/GroomAssets/Eyebrows/Eyebrows_S_FlatThin/Eyebrows_S_FlatThin_CardsAtlas_Tangent.Eyebrows_S_FlatThin_CardsAtlas_Tangent (ASTC_RGBAuto, 256x256 x1x1x1) (Required Memory Estimate: 3.787027 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Grooms/GroomAssets/Eyebrows/Eyebrows_S_FlatThin/Eyebrows_S_FlatThin_CardsAtlas_Attribute.Eyebrows_S_FlatThin_CardsAtlas_Attribute (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/DefaultGarment/ClothAssets/bodyShapeB/Textures/DG_bodyShapeB_Short_Normal.DG_bodyShapeB_Short_Normal (ASTC_NormalLA, 4096x4096 x1x1x1) (Required Memory Estimate: 714.481471 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/DefaultGarment/ClothAssets/bodyShapeB/Textures/DG_bodyShapeB_Short_Mask.DG_bodyShapeB_Short_Mask (ASTC_RGBAuto, 4096x4096 x1x1x1) (Required Memory Estimate: 714.481471 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/Clothing/DefaultGarment/ClothAssets/bodyShapeB/Textures/DG_bodyShapeB_Short_AO.DG_bodyShapeB_Short_AO (ASTC_RGBAuto, 4096x4096 x1x1x1) (Required Memory Estimate: 714.481471 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Teeth/Textures/T_Teeth_Masks_002.T_Teeth_Masks_002 (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /DatasmithContent/Materials/_common/Textures/T_Noise01_N.T_Noise01_N (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 623 Packages Remain 292 Total 915
+LogCook: Display: Cooked packages 626 Packages Remain 289 Total 915
+LogCook: Display: Cooked packages 630 Packages Remain 285 Total 915
+LogTexture: Display: Building textures: /Game/Fab/Modular_3D_hospital_environment/Wheelchair/hospital_Wheel_chair_BaseColor.hospital_Wheel_chair_BaseColor (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/Fab/Modular_3D_hospital_environment/Walls/hospital_Walls_1_OcclusionRoughnessMetallic.hospital_Walls_1_OcclusionRoughnessMetallic (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/Fab/Modular_3D_hospital_environment/Walls/hospital_Walls_1_Normal.hospital_Walls_1_Normal (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/Fab/Modular_3D_hospital_environment/Walls/Doorway_1_BaseColor.Doorway_1_BaseColor (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 632 Packages Remain 283 Total 915
+LogCook: Display: Cooked packages 635 Packages Remain 280 Total 915
+LogTexture: Display: Building textures: /Game/Fab/Modular_3D_hospital_environment/IVPole/IV_pole_bag_Base_color.IV_pole_bag_Base_color (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/Fab/Modular_3D_hospital_environment/Floor/Floors_1_BaseColor.Floors_1_BaseColor (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/Fab/Modular_3D_hospital_environment/Door/Door_1_BaseColor.Door_1_BaseColor (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/Fab/Modular_3D_hospital_environment/Bed/hospital_Bed_BaseColor.hospital_Bed_BaseColor (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/Fab/Modular_3D_hospital_environment/Table/Chairs_tables_1_BaseColor.Chairs_tables_1_BaseColor (ASTC_RGBAuto, 4096x4096 x1x1x1) (Required Memory Estimate: 714.481471 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_LOD5to7_Scatter.T_Head_LOD5to7_Scatter (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 637 Packages Remain 278 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_BakedNormal_LOD5.T_BakedNormal_LOD5 (ASTC_NormalLA, 256x256 x1x1x1) (Required Memory Estimate: 3.870359 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_BakedNormal_LOD4.T_BakedNormal_LOD4 (ASTC_NormalLA, 256x256 x1x1x1) (Required Memory Estimate: 3.870359 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_LOD5to7_BC.T_Head_LOD5to7_BC (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_BakedNormal_LOD3.T_BakedNormal_LOD3 (ASTC_NormalLA, 256x256 x1x1x1) (Required Memory Estimate: 3.870359 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_LOD5to7_SRMF.T_Head_LOD5to7_SRMF (ASTC_RGBAuto, 8192x8192 x1x1x1) (Required Memory Estimate: 1537.000 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_LOD5to7_N.T_Head_LOD5to7_N (ASTC_NormalLA, 8192x8192 x1x1x1) (Required Memory Estimate: 1537.000 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_LOD2_Scatter.T_Head_LOD2_Scatter (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 643 Packages Remain 272 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_LOD2_BC.T_Head_LOD2_BC (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Textures/T_Face_Normal_Animated_WM3.T_Face_Normal_Animated_WM3 (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Textures/T_Face_Normal_Animated_WM2.T_Face_Normal_Animated_WM2 (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_LOD2_SRMF.T_Head_LOD2_SRMF (ASTC_RGBAuto, 8192x8192 x1x1x1) (Required Memory Estimate: 1537.000 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_LOD2_N.T_Head_LOD2_N (ASTC_NormalLA, 8192x8192 x1x1x1) (Required Memory Estimate: 1537.000 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 650 Packages Remain 265 Total 915
+LogCook: Display: Cooked packages 652 Packages Remain 263 Total 915
+LogCook: Display: Cooked packages 652 Packages Remain 263 Total 915
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Textures/T_Face_Basecolor_Animated_CM3.T_Face_Basecolor_Animated_CM3 (ASTC_RGB, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Textures/T_Face_Normal_Animated_WM1.T_Face_Normal_Animated_WM1 (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Textures/T_Face_Basecolor_Animated_CM2.T_Face_Basecolor_Animated_CM2 (ASTC_RGB, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Textures/T_Face_Basecolor_Animated_CM1.T_Face_Basecolor_Animated_CM1 (ASTC_RGB, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_Scatter.T_Head_Scatter (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_BC.T_Head_BC (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Optional/BodyTextures/T_Skin_Microtiling_M.T_Skin_Microtiling_M (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 49.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_SRMF.T_Head_SRMF (ASTC_RGBAuto, 8192x8192 x1x1x1) (Required Memory Estimate: 1537.000 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/Fab/Modular_3D_hospital_environment/Walls/hospital_Walls_1_BaseColor.hospital_Walls_1_BaseColor (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Maria/Face/Baked/T_Head_N.T_Head_N (ASTC_NormalLA, 8192x8192 x1x1x1) (Required Memory Estimate: 1537.000 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 662 Packages Remain 253 Total 915
+LogTexture: Display: Building textures: /Engine/EditorMaterials/PreviewShadowIndicator.PreviewShadowIndicator (G8, 512x512 x1x1x1) (Required Memory Estimate: 8.999993 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 670 Packages Remain 245 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.002. CurrentTimeBudget == 1.579. ExpectedDuration == 0.085.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 671 Packages Remain 244 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=5080, VirtualMemory=3189MiB, VirtualMemoryAvailable=13609MiB
+LogTexture: Display: Building textures: /Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Teeth/Textures/T_Teeth_Masks_001.T_Teeth_Masks_001 (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineResources/Black.Black (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/T_Default_Material_Grid_M.T_Default_Material_Grid_M (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Teeth/Textures/T_Teeth_DetailNormal.T_Teeth_DetailNormal (ASTC_NormalLA, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 672 Packages Remain 243 Total 915
+LogTexture: Display: Building textures: /Engine/EngineMaterials/T_Default_Material_Grid_N.T_Default_Material_Grid_N (ASTC_NormalLA, 256x256 x1x1x1) (Required Memory Estimate: 3.787027 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Common/Textures/T_MicroDetail001_N.T_MicroDetail001_N (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineResources/DefaultTexture.DefaultTexture (ASTC_RGB, 128x128 x1x1x1) (Required Memory Estimate: 1.696749 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/DefaultDiffuse.DefaultDiffuse (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Teeth/Textures/T_Teeth_BaseColor.T_Teeth_BaseColor (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_lacrimal_N.T_lacrimal_N (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 676 Packages Remain 239 Total 915
+LogTexture: Display: Building textures: /Engine/EngineResources/DefaultTextureCube.DefaultTextureCube (ASTC_RGB, 128x128 x6x1x1) (Required Memory Estimate: 5.180555 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineResources/DefaultVolumeTexture2D.DefaultVolumeTexture2D (ASTC_RGBAuto, 8x8 x1x1x1) (Required Memory Estimate: 1.002711 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/Iris/T_iris_H_N.T_iris_H_N (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 49.592583 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 682 Packages Remain 233 Total 915
+LogTexture: Display: Building textures: /Engine/VREditor/LaserPointer/VR_LaserPower_01.VR_LaserPower_01 (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EditorMaterials/ParticleSystems/PSysThumbnail_NoImage.PSysThumbnail_NoImage (ASTC_RGBAuto, 256x256 x1x1x1) (Required Memory Estimate: 3.787027 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EditorMaterials/ParticleSystems/PSysThumbnail_OOD.PSysThumbnail_OOD (ASTC_RGBAuto, 128x128 x1x1x1) (Required Memory Estimate: 1.696749 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EditorResources/MatineeCam_D.MatineeCam_D (ASTC_RGBAuto, 64x64 x1x1x1) (Required Memory Estimate: 1.17418 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/FlatNormal.FlatNormal (ASTC_NormalLA, 16x16 x1x1x1) (Required Memory Estimate: 1.010877 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Paper2D/PlaceholderTextures/DummySpriteTexture.DummySpriteTexture (ASTC_RGBAuto, 128x128 x1x1x1) (Required Memory Estimate: 1.696749 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/MicrosoftMixedReality/BaseTexture.BaseTexture (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/MicrosoftMixedReality/EmissiveTexture.EmissiveTexture (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/HTCVive/BaseTexture.BaseTexture (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/MicrosoftMixedReality/MRTexture.MRTexture (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/MicrosoftMixedReality/NormalTexture.NormalTexture (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/OculusGo/BaseTexture.BaseTexture (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 702 Packages Remain 213 Total 915
+LogTexture: Display: Building textures: /OpenXR/Devices/OculusTouch/MRTexture.MRTexture (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/OculusTouch/BaseTexture.BaseTexture (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/ValveIndex/MRTexture.MRTexture (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/ValveIndex/BaseTexture.BaseTexture (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/OculusTouch_v3/BaseTexture.BaseTexture (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/OculusTouch_v2/BaseTexture.BaseTexture (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/OculusTouch_v2/MRTexture.MRTexture (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /OpenXR/Devices/OculusTouch_v3/MRTexture.MRTexture (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /SpeedTreeImporter/SpeedTree9/Empty.Empty (ASTC_RGBAuto, 4x4 x1x1x1) (Required Memory Estimate: 1.00067 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /SpeedTreeImporter/SpeedTree9/EmptyNormal.EmptyNormal (ASTC_RGBAuto, 4x4 x1x1x1) (Required Memory Estimate: 1.00067 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EditorLandscapeResources/WhiteSquareTexture.WhiteSquareTexture (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/Functions/Engine_MaterialFunctions02/ExampleContent/DebugNumberStrip.DebugNumberStrip (ASTC_RGBAuto, 128x1024 x1x1x1) (Required Memory Estimate: 6.574055 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/InvalidLightmapSettings.InvalidLightmapSettings (ASTC_RGBAuto, 512x512 x1x1x1) (Required Memory Estimate: 12.148138 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/BaseFlattenDiffuseMap.BaseFlattenDiffuseMap (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/BaseFlattenEmissiveMap.BaseFlattenEmissiveMap (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor (ASTC_RGBAuto, 32x32 x1x1x1) (Required Memory Estimate: 1.043537 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/BaseFlattenNormalMap_VT.BaseFlattenNormalMap_VT (ASTC_NormalLA, 16x16 x1x1x1) (Required Memory Estimate: 1.010877 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/Iris/T_Iris_H_M.T_Iris_H_M (ASTC_RGBAuto, 1024x1024 x1x1x1) (Required Memory Estimate: 45.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/MiniFont.MiniFont (ASTC_RGBAuto, 512x8 x1x1x1) (Required Memory Estimate: 1.17418 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/DefaultWhiteGrid.DefaultWhiteGrid (ASTC_RGBAuto, 128x128 x1x1x1) (Required Memory Estimate: 1.696749 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/LTC/GGX_LTCAmp.GGX_LTCAmp (ASTC_RGB, 64x64 x1x1x1) (Required Memory Estimate: 1.189805 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/LTC/GGX_LTCMat.GGX_LTCMat (ASTC_RGB, 64x64 x1x1x1) (Required Memory Estimate: 1.189805 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/EnergyConservation/GGX_ReflectionEnergy.GGX_ReflectionEnergy (ASTC_RGB, 32x32 x1x1x1) (Required Memory Estimate: 1.047443 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/EnergyConservation/GGX_TransmissionEnergyArray.GGX_TransmissionEnergyArray (ASTC_RGB, 32x1024 x1x1x1) (Required Memory Estimate: 2.768498 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/EnergyConservation/SheenLegacy_Energy.SheenLegacy_Energy (ASTC_RGB, 32x32 x1x1x1) (Required Memory Estimate: 1.047443 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/Iris/feather_N.feather_N (ASTC_NormalLA, 1024x1024 x1x1x1) (Required Memory Estimate: 49.592583 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Game/MetaHumans/Common/Lookdev_UHM/Eye/Textures/T_Veins_D.T_Veins_D (ASTC_RGBAuto, 2048x2048 x1x1x1) (Required Memory Estimate: 179.37036 MB), EncodeSpeed: Final
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenDiffuseMap_VT.BaseFlattenDiffuseMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenDiffuseMap_VT.BaseFlattenDiffuseMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenEmissiveMap_VT.BaseFlattenEmissiveMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenEmissiveMap_VT.BaseFlattenEmissiveMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenGrayscaleMap_VT.BaseFlattenGrayscaleMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenGrayscaleMap_VT.BaseFlattenGrayscaleMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenLinearColor_VT.BaseFlattenLinearColor_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenLinearColor_VT.BaseFlattenLinearColor_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenNormalMap_VT.BaseFlattenNormalMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/BaseFlattenNormalMap_VT.BaseFlattenNormalMap_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/Black_1x1_EXR_Texture_VT.Black_1x1_EXR_Texture_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: /Engine/EngineMaterials/Black_1x1_EXR_Texture_VT.Black_1x1_EXR_Texture_VT is marked for virtual streaming but virtual texture streaming is not available.
+LogTexture: Display: Building textures: /Engine/EngineMaterials/DefaultCalibrationGrayscale.DefaultCalibrationGrayscale (G8, 1920x1080 x1x1x1) (Required Memory Estimate: 58.348633 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/DefaultCalibrationColor.DefaultCalibrationColor (ASTC_RGBAuto, 1920x1080 x1x1x1) (Required Memory Estimate: 89.183594 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 744 Packages Remain 171 Total 915
+LogTexture: Display: Building textures: /Engine/EngineMaterials/EnergyConservation/Diffuse_Energy.Diffuse_Energy (ASTC_RGB, 32x32 x1x1x1) (Required Memory Estimate: 1.047443 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/EnergyConservation/Sheen_Energy.Sheen_Energy (ASTC_RGB, 32x32 x1x1x1) (Required Memory Estimate: 1.047443 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineMaterials/LTC/Sheen_LTC.Sheen_LTC (ASTC_RGB, 32x32 x1x1x1) (Required Memory Estimate: 1.047443 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineResources/Development/ZenLogo_64.ZenLogo_64 (ASTC_RGBAuto, 64x64 x1x1x1) (Required Memory Estimate: 1.17418 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EngineResources/FilmGrains/Marcie_Grain_v3_128_M2_000.Marcie_Grain_v3_128_M2_000 (ASTC_RGBA_HQ, 128x128 x1x1x1) (Required Memory Estimate: 1.770823 MB), EncodeSpeed: Final
+LogTexture: Display: Building textures: /Engine/EditorResources/BSPVertex.BSPVertex (ASTC_RGBAuto, 16x16 x1x1x1) (Required Memory Estimate: 1.010877 MB), EncodeSpeed: Final
+LogCook: Display: Cooked packages 766 Packages Remain 149 Total 915
+LogCook: Display: Cooked packages 766 Packages Remain 149 Total 915
+LogCook: Display: Cooked packages 767 Packages Remain 148 Total 915
+LogCook: Display: Cooked packages 768 Packages Remain 147 Total 915
+LogShaderCompilers: Display: ================================================
+LogShaderCompilers: Display: === FShaderJobCache stats ===
+LogShaderCompilers: Display: Total job queries 7,087, among them cache hits 6 (0.08%), DDC hits 0 (0.00%), Duplicates 2,358 (33.27%)
+LogShaderCompilers: Display: Tracking 4,723 distinct input hashes that result in 2,488 distinct outputs (52.68%)
+LogShaderCompilers: Display: RAM used: 12.44 MiB of 1.40 GiB budget. Usage: 0.87%
+LogShaderCompilers: Display: === Shader Compilation stats ===
+LogShaderCompilers: Display: Shaders Compiled: 2,654
+LogShaderCompilers: Display: Jobs assigned 2,784, completed 2,654 (95.33%)
+LogShaderCompilers: Display: Average time worker was idle: 0.13 s
+LogShaderCompilers: Display: Time job spent in pending queue: average 31.39 s, longest 151.45 s
+LogShaderCompilers: Display: Job execution time: average 10.82 s, max 111.86 s
+LogShaderCompilers: Display: Job life time (pending + execution): average 38.93 s, max 151.48
+LogShaderCompilers: Display: Shader code size: total 35.547 MiB, numShaders 2,654, average 13.715 KiB, min 315 B, max 458.847 KiB
+LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 261.53 s
+LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.04%
+LogShaderCompilers: Display: Jobs were issued in 371 batches (only local compilation was used), average 7.50 jobs/batch
+LogShaderCompilers: Display: Average processing rate: 10.15 jobs/sec
+LogShaderCompilers: Display: Total thread time: 3,069.288 s
+LogShaderCompilers: Display: Total thread preprocess time: 42.212 s
+LogShaderCompilers: Display: Percentage time preprocessing: 1.38%
+LogShaderCompilers: Display: Effective parallelization: 11.74 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.977991
+LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDistanceFieldShadowsLightMapAndCSMLightingPolicyLOCAL_LIGHTS_ENABLED (compiled    6 times, average 15.96 sec, max 28.30 sec, min 8.24 sec)
+LogShaderCompilers: Display:                                      FHairDebugPrintMemoryCS (compiled    1 times, average 15.81 sec, max 15.81 sec, min 15.81 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightCSMAndLightMapPolicyLOCAL_LIGHTS_ENABLED (compiled    5 times, average 12.80 sec, max 25.13 sec, min 4.88 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndSHIndirectPolicyLOCAL_LIGHTS_DISABLEDThinTranslGrey (compiled    1 times, average 12.56 sec, max 12.56 sec, min 12.56 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndSHIndirectPolicyLOCAL_LIGHTS_ENABLEDThinTranslGrey (compiled    1 times, average 11.52 sec, max 11.52 sec, min 11.52 sec)
+LogShaderCompilers: Display: Top 5 shader types by total compile time:
+LogShaderCompilers: Display:                                    FDistanceFieldShadowingCS - 12.67% of total time (compiled  432 times, average 0.90 sec, max 1.28 sec, min 0.51 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndCSMPolicyLOCAL_LIGHTS_ENABLED - 8.18% of total time (compiled   25 times, average 10.05 sec, max 25.90 sec, min 3.82 sec)
+LogShaderCompilers: Display:                                                 FMobileFogPS - 8.08% of total time (compiled  204 times, average 1.22 sec, max 1.59 sec, min 0.86 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightCSMAndSHIndirectPolicyLOCAL_LIGHTS_ENABLED - 7.24% of total time (compiled   22 times, average 10.09 sec, max 21.93 sec, min 4.52 sec)
+LogShaderCompilers: Display:       TMobileBasePassPSFNoLightMapPolicyLOCAL_LIGHTS_ENABLED - 7.23% of total time (compiled   23 times, average 9.64 sec, max 21.57 sec, min 1.18 sec)
+LogShaderCompilers: Display: === Material stats ===
+LogShaderCompilers: Display: Materials Cooked:        59
+LogShaderCompilers: Display: Materials Translated:    154
+LogShaderCompilers: Display: Material Total Translate Time: 0.64 s
+LogShaderCompilers: Display: Material Translation Only: 0.51 s (80%)
+LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+LogShaderCompilers: Display: ================================================
+LogCook: Display: Cooked packages 768 Packages Remain 147 Total 915
+LogCook: Display: Cooked packages 769 Packages Remain 146 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.009. CurrentTimeBudget == 1.579. ExpectedDuration == 0.088.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 770 Packages Remain 145 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2182, VirtualMemory=3039MiB, VirtualMemoryAvailable=13861MiB
+LogCook: Display: Cooked packages 770 Packages Remain 145 Total 915
+LogCook: Display: Cooked packages 770 Packages Remain 145 Total 915
+LogCook: Display: Cooked packages 770 Packages Remain 145 Total 915
+LogCook: Display: Cooked packages 771 Packages Remain 144 Total 915
+LogCook: Display: Cooked packages 771 Packages Remain 144 Total 915
+LogCook: Display: Cooked packages 774 Packages Remain 141 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.003. CurrentTimeBudget == 1.579. ExpectedDuration == 0.091.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2186, VirtualMemory=3040MiB, VirtualMemoryAvailable=13924MiB
+LogCook: Display: Cooked packages 774 Packages Remain 141 Total 915
+LogCook: Display: Cooked packages 774 Packages Remain 141 Total 915
+LogCook: Display: Cooked packages 774 Packages Remain 141 Total 915
+LogCook: Display: Cooked packages 774 Packages Remain 141 Total 915
+LogCook: Display: Cooked packages 775 Packages Remain 140 Total 915
+LogCook: Display: Cooked packages 777 Packages Remain 138 Total 915
+LogCook: Display: Cooked packages 778 Packages Remain 137 Total 915
+LogCook: Display: Cooked packages 779 Packages Remain 136 Total 915
+LogCook: Display: Cooked packages 780 Packages Remain 135 Total 915
+LogCook: Display: Cooked packages 781 Packages Remain 134 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.007. CurrentTimeBudget == 1.579. ExpectedDuration == 0.055.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2198, VirtualMemory=3041MiB, VirtualMemoryAvailable=13833MiB
+LogCook: Display: Cooked packages 782 Packages Remain 133 Total 915
+LogCook: Display: Cooked packages 783 Packages Remain 132 Total 915
+LogCook: Display: Cooked packages 784 Packages Remain 131 Total 915
+LogCook: Display: Cooked packages 784 Packages Remain 131 Total 915
+LogCook: Display: Cooked packages 785 Packages Remain 130 Total 915
+LogCook: Display: Cooked packages 787 Packages Remain 128 Total 915
+LogCook: Display: Cooked packages 788 Packages Remain 127 Total 915
+LogCook: Display: Cooked packages 789 Packages Remain 126 Total 915
+LogCook: Display: Cooked packages 794 Packages Remain 121 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Teeth_Baked in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: 873c2e7a028e6f51fe7d40056836ce85b9a1990b), compiling.
+LogCook: Display: Cooked packages 801 Packages Remain 114 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Teeth_Baked in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 3b5f316e9357aaedf54f974f94d43ab2f9586ae1), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Teeth_Baked in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 371dda1f438b3180104532e4f76b5acf4728fb87), compiling.
+LogCook: Display: Cooked packages 802 Packages Remain 113 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.000. CurrentTimeBudget == 1.579. ExpectedDuration == 0.043.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 803 Packages Remain 112 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2230, VirtualMemory=2997MiB, VirtualMemoryAvailable=14053MiB
+LogCook: Display: Cooked packages 804 Packages Remain 111 Total 915
+LogCook: Display: Cooked packages 806 Packages Remain 109 Total 915
+LogCook: Display: Cooked packages 807 Packages Remain 108 Total 915
+LogCook: Display: Cooked packages 809 Packages Remain 106 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD0 in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 1840f4ceca45205e781cdef0a7918007f3c4499f), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Head_Baked_LOD0 in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 1840f4ceca45205e781cdef0a7918007f3c4499f), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD0 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 174b6f3480df2ea985254dc63ae717caf7c644b2), compiling.
+LogCook: Display: Cooked packages 812 Packages Remain 103 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Head_Baked_LOD0 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 174b6f3480df2ea985254dc63ae717caf7c644b2), compiling.
+LogCook: Display: Cooked packages 813 Packages Remain 102 Total 915
+LogCook: Display: Cooked packages 814 Packages Remain 101 Total 915
+LogCook: Display: Cooked packages 815 Packages Remain 100 Total 915
+LogCook: Display: Cooked packages 815 Packages Remain 100 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.007. CurrentTimeBudget == 1.579. ExpectedDuration == 0.038.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 815 Packages Remain 100 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2251, VirtualMemory=2978MiB, VirtualMemoryAvailable=13353MiB
+LogCook: Display: Cooked packages 815 Packages Remain 100 Total 915
+LogCook: Display: Cooked packages 816 Packages Remain 99 Total 915
+LogCook: Display: Cooked packages 816 Packages Remain 99 Total 915
+LogCook: Display: Cooked packages 817 Packages Remain 98 Total 915
+LogCook: Display: Cooked packages 817 Packages Remain 98 Total 915
+LogCook: Display: Cooked packages 817 Packages Remain 98 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.003. CurrentTimeBudget == 1.579. ExpectedDuration == 0.037.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 817 Packages Remain 98 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2255, VirtualMemory=2979MiB, VirtualMemoryAvailable=13718MiB
+LogCook: Display: Cooked packages 818 Packages Remain 97 Total 915
+LogCook: Display: Cooked packages 819 Packages Remain 96 Total 915
+LogCook: Display: Cooked packages 820 Packages Remain 95 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD3 in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: c417eee9ddf9c7123a04f5c0fbdde079fd59537d), compiling.
+LogCook: Display: Cooked packages 821 Packages Remain 94 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD4 in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: a5b02cb0baefe08c4a925ace19c9b4d93f84e9fa), compiling.
+LogCook: Display: Cooked packages 821 Packages Remain 94 Total 915
+LogShaderCompilers: Display: ================================================
+LogShaderCompilers: Display: === FShaderJobCache stats ===
+LogShaderCompilers: Display: Total job queries 7,327, among them cache hits 198 (2.70%), DDC hits 0 (0.00%), Duplicates 2,388 (32.59%)
+LogShaderCompilers: Display: Tracking 4,741 distinct input hashes that result in 3,127 distinct outputs (65.96%)
+LogShaderCompilers: Display: RAM used: 16.41 MiB of 1.40 GiB budget. Usage: 1.14%
+LogShaderCompilers: Display: === Shader Compilation stats ===
+LogShaderCompilers: Display: Shaders Compiled: 3,464
+LogShaderCompilers: Display: Jobs assigned 3,594, completed 3,464 (96.38%)
+LogShaderCompilers: Display: Average time worker was idle: 0.11 s
+LogShaderCompilers: Display: Time job spent in pending queue: average 70.84 s, longest 332.53 s
+LogShaderCompilers: Display: Job execution time: average 15.41 s, max 111.86 s
+LogShaderCompilers: Display: Job life time (pending + execution): average 79.38 s, max 332.59
+LogShaderCompilers: Display: Shader code size: total 50.693 MiB, numShaders 3,464, average 14.985 KiB, min 315 B, max 458.847 KiB
+LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 442.93 s
+LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.03%
+LogShaderCompilers: Display: Jobs were issued in 452 batches (only local compilation was used), average 7.95 jobs/batch
+LogShaderCompilers: Display: Average processing rate: 7.82 jobs/sec
+LogShaderCompilers: Display: Total thread time: 5,529.483 s
+LogShaderCompilers: Display: Total thread preprocess time: 66.328 s
+LogShaderCompilers: Display: Percentage time preprocessing: 1.20%
+LogShaderCompilers: Display: Effective parallelization: 12.48 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 1.040315
+LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+LogShaderCompilers: Display:                                      FHairDebugPrintMemoryCS (compiled    1 times, average 15.81 sec, max 15.81 sec, min 15.81 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndSHIndirectPolicyLOCAL_LIGHTS_DISABLEDThinTranslGrey (compiled    1 times, average 12.56 sec, max 12.56 sec, min 12.56 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndSHIndirectPolicyLOCAL_LIGHTS_ENABLEDThinTranslGrey (compiled    1 times, average 11.52 sec, max 11.52 sec, min 11.52 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDistanceFieldShadowsLightMapAndCSMLightingPolicyLOCAL_LIGHTS_ENABLED (compiled   19 times, average 8.47 sec, max 28.30 sec, min 4.48 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightCSMAndLightMapPolicyLOCAL_LIGHTS_ENABLED (compiled   15 times, average 7.49 sec, max 25.13 sec, min 4.37 sec)
+LogShaderCompilers: Display: Top 5 shader types by total compile time:
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndCSMPolicyLOCAL_LIGHTS_ENABLED - 9.18% of total time (compiled   76 times, average 6.68 sec, max 25.90 sec, min 3.82 sec)
+LogShaderCompilers: Display:       TMobileBasePassPSFNoLightMapPolicyLOCAL_LIGHTS_ENABLED - 9.00% of total time (compiled   80 times, average 6.22 sec, max 21.57 sec, min 1.18 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightCSMAndSHIndirectPolicyLOCAL_LIGHTS_ENABLED - 8.80% of total time (compiled   72 times, average 6.76 sec, max 21.93 sec, min 4.42 sec)
+LogShaderCompilers: Display: TMobileBasePassPSFMobileDirectionalLightAndSHIndirectPolicyLOCAL_LIGHTS_ENABLED - 8.66% of total time (compiled   80 times, average 5.98 sec, max 20.47 sec, min 1.46 sec)
+LogShaderCompilers: Display:                                    FDistanceFieldShadowingCS - 7.04% of total time (compiled  432 times, average 0.90 sec, max 1.28 sec, min 0.51 sec)
+LogShaderCompilers: Display: === Material stats ===
+LogShaderCompilers: Display: Materials Cooked:        113
+LogShaderCompilers: Display: Materials Translated:    163
+LogShaderCompilers: Display: Material Total Translate Time: 0.69 s
+LogShaderCompilers: Display: Material Translation Only: 0.55 s (80%)
+LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+LogShaderCompilers: Display: Material Cache Hits: 2 (1%)
+LogShaderCompilers: Display: ================================================
+LogCook: Display: Cooked packages 821 Packages Remain 94 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.000. CurrentTimeBudget == 1.579. ExpectedDuration == 0.026.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 821 Packages Remain 94 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2263, VirtualMemory=2978MiB, VirtualMemoryAvailable=13761MiB
+LogCook: Display: Cooked packages 821 Packages Remain 94 Total 915
+LogCook: Display: Cooked packages 821 Packages Remain 94 Total 915
+LogCook: Display: Cooked packages 821 Packages Remain 94 Total 915
+LogCook: Display: Cooked packages 821 Packages Remain 94 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD2 in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: 7069671564c75d29988acefdcd67ac764b6c1470), compiling.
+LogCook: Display: Cooked packages 821 Packages Remain 94 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD4 in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: fd3ede54a85382e44ca89358e9855741fb853539), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD3 in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 4ac5d70d7acd60b408c56b1785c3d3aab4268eaa), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD4 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 38ac3f769ef4641f5c961f898907d8b764f273e1), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD3 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: d4414b692309d2104425c7f5d60849f7f4ef0544), compiling.
+LogCook: Display: Cooked packages 822 Packages Remain 93 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.002. CurrentTimeBudget == 1.579. ExpectedDuration == 0.030.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 824 Packages Remain 91 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2264, VirtualMemory=2979MiB, VirtualMemoryAvailable=13912MiB
+LogCook: Display: Cooked packages 824 Packages Remain 91 Total 915
+LogCook: Display: Cooked packages 824 Packages Remain 91 Total 915
+LogCook: Display: Cooked packages 824 Packages Remain 91 Total 915
+LogCook: Display: Cooked packages 824 Packages Remain 91 Total 915
+LogCook: Display: Cooked packages 825 Packages Remain 90 Total 915
+LogCook: Display: Cooked packages 825 Packages Remain 90 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.008. CurrentTimeBudget == 1.579. ExpectedDuration == 0.030.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 825 Packages Remain 90 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2266, VirtualMemory=2978MiB, VirtualMemoryAvailable=13566MiB
+LogCook: Display: Cooked packages 825 Packages Remain 90 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD2 in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 9f1f0adc349e5a7325b6c83bdad1017035320162), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_Face_Skin_Baked_LOD2 in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: b07f57dfa9f97f2bdf7c3c72535b85d22177c2e3), compiling.
+LogCook: Display: Cooked packages 826 Packages Remain 89 Total 915
+LogCook: Display: Cooked packages 826 Packages Remain 89 Total 915
+LogCook: Display: Cooked packages 826 Packages Remain 89 Total 915
+LogCook: Display: Cooked packages 827 Packages Remain 88 Total 915
+LogMaterial: Display: Missing cached shadermap for MI_teeth_unified_MH_preset in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: cd15b938972b822efa38c110079ef67095e71332), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_teeth_unified_MH_preset in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: 7070aea6200e38d5b8821ea2f34900d828843cac), compiling.
+LogMaterial: Display: Missing cached shadermap for MI_teeth_unified_MH_preset in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 823b61fb8be05b842c231ecc7a2d028b378a9aa0), compiling.
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.003. CurrentTimeBudget == 1.579. ExpectedDuration == 0.029.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 828 Packages Remain 87 Total 915
+LogCook: Display: Cooked packages 829 Packages Remain 86 Total 915
+LogCook: Display: Cooked packages 831 Packages Remain 84 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2273, VirtualMemory=2981MiB, VirtualMemoryAvailable=13741MiB
+LogCook: Display: Cooked packages 833 Packages Remain 82 Total 915
+LogCook: Display: Cooked packages 834 Packages Remain 81 Total 915
+LogCook: Display: Cooked packages 836 Packages Remain 79 Total 915
+LogCook: Display: Cooked packages 837 Packages Remain 78 Total 915
+LogCook: Display: Cooked packages 838 Packages Remain 77 Total 915
+LogCook: Display: Cooked packages 839 Packages Remain 76 Total 915
+LogCook: Display: Cooked packages 840 Packages Remain 75 Total 915
+LogCook: Display: Cooked packages 841 Packages Remain 74 Total 915
+LogCook: Display: Cooked packages 849 Packages Remain 66 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.006. CurrentTimeBudget == 1.579. ExpectedDuration == 0.029.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 852 Packages Remain 63 Total 915
+LogCook: Display: Cooked packages 858 Packages Remain 57 Total 915
+LogCook: Display: Cooked packages 859 Packages Remain 56 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2309, VirtualMemory=2981MiB, VirtualMemoryAvailable=13628MiB
+LogMaterial: Display: Missing cached shadermap for M_teeth_unified in VULKAN_ES3_1_ANDROID, High, ES3_1, Game (DDC key hash: 4146580a18e9921c9287a26cfdfee7e829758126), compiling.
+LogCook: Display: Cooked packages 860 Packages Remain 55 Total 915
+LogMaterial: Display: Missing cached shadermap for M_teeth_unified in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: b4cb61e3be6b083dbe7e2629ae3fd858c306243d), compiling.
+LogMaterial: Display: Missing cached shadermap for M_teeth_unified in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 8e1a69d4768198bc058ff2e9c6b90dc5e7e36919), compiling.
+LogCook: Display: Cooked packages 861 Packages Remain 54 Total 915
+LogCook: Display: Cooked packages 863 Packages Remain 52 Total 915
+LogCook: Display: Cooked packages 863 Packages Remain 52 Total 915
+LogCook: Display: Cooked packages 864 Packages Remain 51 Total 915
+LogCook: Display: Cooked packages 866 Packages Remain 49 Total 915
+LogMaterial: Display: Missing cached shadermap for M_StdTranslucentFrostedGlass in VULKAN_ES3_1_ANDROID, Medium, ES3_1, Game (DDC key hash: f378db624596651d5291c63d6a3c532db128fd6b), compiling.
+LogMaterial: Display: Missing cached shadermap for M_StdTranslucentFrostedGlass in VULKAN_ES3_1_ANDROID, Default, ES3_1, Game (DDC key hash: 6264e15dca5481c88ecb54300c023fe53035aa25), compiling.
+LogCook: Display: Cooked packages 867 Packages Remain 48 Total 915
+LogCook: Display: Garbage collection triggered (Soft). Triggered by conditions:
+  CookSettings.SoftGCTimeTrigger: Periodic triggering of SoftGC: SoftGCTimeFractionBudget == 0.050. TimeSinceLastGCSeconds == 30.008. CurrentTimeBudget == 1.579. ExpectedDuration == 0.025.
+LogCookCommandlet: Display: GarbageCollection... (Periodic GC)
+LogCook: Display: Cooked packages 867 Packages Remain 48 Total 915
+LogCook: Display: Cooked packages 870 Packages Remain 45 Total 915
+LogCook: Display: Cooked packages 870 Packages Remain 45 Total 915
+LogCook: Display: Cook Diagnostics: OpenFileHandles=2316, VirtualMemory=2974MiB, VirtualMemoryAvailable=13716MiB
+BUILD FAILED

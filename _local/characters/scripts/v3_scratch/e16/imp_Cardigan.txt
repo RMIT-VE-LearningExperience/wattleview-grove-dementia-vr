@@ -1,0 +1,3 @@
+queued skel=/MetaHumanCharacter/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel
+imported ['/Game/_Local/Garments/v16/SKM_Maria_Cardigan_v16.SKM_Maria_Cardigan_v16']
+done
