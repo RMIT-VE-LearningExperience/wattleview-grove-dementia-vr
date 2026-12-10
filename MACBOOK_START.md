@@ -1,6 +1,7 @@
 # MacBook start — read this first
+See also `CHARACTER_DESIGN.md` for a summary of the work on this branch.
 
-This branch (`macbook-handoff`) is the Windows PC project **plus** the character work that was
+This branch (`character-design`) is the Windows PC project **plus** the character work that was
 never committed to `main`. A Claude session on the MacBook should read this file, then `BRIEF.md`,
 then the latest handoff, before it does anything.
 
@@ -44,7 +45,7 @@ every round, `.npy`/large solver data, caches. Ask the user if one of them is ne
 
 ```bash
 gh auth login            # an account that can read the RMIT-VE-LearningExperience repo
-git clone --branch macbook-handoff https://github.com/RMIT-VE-LearningExperience/wattleview-grove-dementia-vr.git WattleviewGrove
+git clone --branch character-design https://github.com/RMIT-VE-LearningExperience/wattleview-grove-dementia-vr.git WattleviewGrove
 cd WattleviewGrove
 git lfs pull
 ```
