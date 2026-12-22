@@ -1,5 +1,7 @@
 # Wattleview Grove | Cast and performance
 
+Read the [22 December handoff](HANDOFF-2026-12-22.md) for the latest cast status and unresolved checks.
+
 ## Scope
 
 The first release tells one story in two first-person views. Both use the same clock. The film also has an observer camera. Prioritise smooth seated playback on PICO 4 Ultra Enterprise. Increase visual detail only after a device test.
