@@ -1,3 +1,6 @@
+> **Astra cast handoff • 22 December 2026**
+> Astra (OpenAI Codex) created this branch for Claude Code. Read [the handoff](Docs/Production/Cast/HANDOFF-2026-12-22.md) before work on the cast. Production is paused.
+
 # Wattleview Grove — machine setup & build
 
 Getting this project building and deploying to a **PICO 4 Ultra Enterprise** from a clean Windows
