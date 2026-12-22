@@ -1,0 +1,45 @@
+Name,Performer,Layer,Playback,StartPose,EndPose,SourceOrMethod,Acceptance,State
+M_StandIdle,Maria82,Body,Loop,Stand,Stand,RT_AS_RelaxedIdle_R3_v3n,Quiet breath and natural knees with no drift,Source candidate
+M_Walk,Maria82,Body,Loop,Step,Step,MF_Unarmed_Walk_Fwd,Short unhurried steps and no foot slide,Source candidate
+M_StartWalk,Maria82,Body,Once,Stand,Step,Control Rig,Transfer weight before lifting foot,To author
+M_StopTurn,Maria82,Body,Once,Step,Stand,Control Rig,Face the chair with stable feet,To author
+M_Sit,Maria82,Body,Once,Stand,Seated,Control Rig,Left hand supports her and knit clears the chair,To author
+M_SeatedIdle,Maria82,Body,Loop,Seated,Seated,Control Rig,Weight stays on the seat with clear breathing,To author
+M_PhotoTurn,Maria82,Gaze,Once,Photo,David,Eye aim and neck,Look for recognition then glance towards the photograph,To author
+M_Window,Maria82,Gaze,Hold,David,Garden,Eye aim and neck,Keep focus on the gardener when the TV stops,To author
+M_WristGuard,Maria82,UpperBody,Once,Free,Guard,Control Rig,Draw right wrist in and keep fingers natural,To author
+M_BrushBlock,Maria82,UpperBody,Once,Free,Guard,Control Rig,Withdraw then intercept the brush without contact with scalp,To author
+M_Wince,Maria82,Face,Once,Alert,Guarded,Facial Control Rig,Brief pain follows wrist motion instead of preceding it,To author
+M_Refuse,Maria82,Face,Once,Guarded,Guarded,Facial performance,Read fear and urgency through the eyes and voice,To author
+M_ChairGrip,Maria82,LeftHand,Hold,Free,Grip,Control Rig,Lock fingers to the armrest without penetration,To author
+M_GlassAway,Maria82,UpperBody,Once,Free,Free,Prop contact rig,Move glass only while fingers touch it,To author
+M_DoorGlance,Maria82,Gaze,Once,Garden,Door,Eye aim and neck,Respond to corridor voices before head turn,To author
+M_Rock,Maria82,Body,Loop,Seated,Seated,Control Rig,Small irregular weight changes without hip slide,To author
+M_Settle,Maria82,Body,Once,Seated,Seated,Control Rig,Shoulders relax then fingers release before face changes,To author
+M_Recognise,Maria82,Face,Once,Guarded,Calm,Facial performance,Focus on Enzo before the Italian line,To author
+D_StandIdle,David,Body,Loop,Stand,Stand,MM_Idle,Relax shoulders and avoid a combat stance,Source candidate
+D_Walk,David,Body,Loop,Step,Step,MF_Unarmed_Walk_Fwd,Match natural pace and maintain hand prop position,Source candidate
+D_StartWalk,David,Body,Once,Stand,Step,Control Rig,Start without root snap,To author
+D_StopTurn,David,Body,Once,Step,Stand,Control Rig,Clear the chair and stop beside Maria,To author
+D_PocketSheet,David,UpperBody,Once,Free,Free,Prop contact rig,Read then stow folded sheet with personal details hidden,To author
+D_Guide,David,UpperBody,Once,Free,Free,Control Rig,Offer space without pulling Maria by the sore arm,To author
+D_TVOff,David,UpperBody,Once,Free,Free,Prop contact rig,Look towards TV then operate the control,To author
+D_BrushOffer,David,UpperBody,Once,Free,Brush,Prop contact rig,Pick up brush and slow before the block,To author
+D_BrushWithdraw,David,UpperBody,Once,Brush,Free,Prop contact rig,Stop at refusal and put brush within view,To author
+D_Pour,David,UpperBody,Once,Free,Glass,Prop contact rig,Match the jug spout and water level,To author
+D_GlassOffer,David,UpperBody,Once,Glass,Free,Prop contact rig,Slide glass then release before Maria reacts,To author
+D_ChairPull,David,Body,Once,Stand,Stand,Prop contact rig,Move chair only while hand holds it,To author
+D_Sit,David,Body,Once,Stand,Seated,Control Rig,Keep fingers outside the chair and feet on floor,To author
+D_SeatedIdle,David,Body,Loop,Seated,Seated,Control Rig,Maintain eye level and listening posture,To author
+D_HandOffer,David,UpperBody,Once,Free,Contact,Paired control rig,Pause for assent before hand contact pending clinical review,To author
+D_HandRelease,David,UpperBody,Once,Contact,Free,Paired control rig,Release before standing with no fingertip jump,To author
+D_Rise,David,Body,Once,Seated,Stand,Control Rig,Shift weight to feet before exit,To author
+D_Attend,David,Face,Once,Busy,Present,Facial performance,Attention changes from the task to Maria,To author
+E_Match,Enzo,Body,Sync,David,David,Bind to David body time,Use the exact same body tracks and chair contacts,To bind
+E_Recognised,Enzo,Face,Sync,David,David,Retarget David face time,Preserve speech and eye contact through identity change,To bind
+E_Photo,Enzo,Body,Still,Photo,Photo,Control Rig,Pair gaze and hand position with young Maria,To author
+Y_Photo,Maria40,Body,Still,Photo,Photo,Control Rig,Match the photograph and retain the family resemblance,To author
+G_StandIdle,Gardener,Body,Loop,Stand,Stand,MM_Idle,Maintain a clear silhouette at window distance,Source candidate
+G_Walk,Gardener,Body,Loop,Step,Step,MF_Unarmed_Walk_Fwd,Shift one or two steps along the garden bed,Source candidate
+G_Tend,Gardener,Body,Loop,Stand,Stand,Control Rig,Reach to the plant then recover with varied timing,To author
+G_Inspect,Gardener,Body,Once,Stand,Stand,Control Rig,Pause to inspect leaves without looking into the room,To author

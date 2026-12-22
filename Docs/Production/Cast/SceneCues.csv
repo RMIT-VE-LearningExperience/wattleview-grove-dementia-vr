@@ -1,0 +1,8 @@
+Start,End,Maria,David,Other,Dialogue,Continuity
+00:00,00:45,M_StandIdle M_PhotoTurn M_StartWalk M_Walk M_StopTurn M_Sit M_WristGuard M_Wince M_ChairGrip M_SeatedIdle,D_Walk D_StopTurn D_PocketSheet D_StandIdle D_Guide,G_StandIdle Y_Photo E_Photo,D01 D02 M01,Show the family photograph and a brief pain response
+00:45,01:40,M_SeatedIdle M_Window,D_StandIdle D_TVOff,G_Walk G_Tend E_Match,M02 D03,Keep garden eyeline after the TV stops
+01:40,02:30,M_SeatedIdle M_BrushBlock M_Wince M_Refuse M_ChairGrip M_Window,D_BrushOffer D_BrushWithdraw,G_Tend E_Match,D04 M03 M04,Return the wrist to rest before the block and leave hair unbrushed
+02:30,03:15,M_SeatedIdle M_GlassAway,D_Pour D_GlassOffer,G_Inspect E_Match,M05 D05 M06,Release the armrest before the free hand reaches the glass
+03:15,04:00,M_DoorGlance M_WristGuard M_Rock,D_StandIdle,G_Tend E_Match,M07 D06 M08,Direct the glance to the corridor and hold the wrist again
+04:00,04:30,M_SeatedIdle,D_Attend D_ChairPull D_Sit D_SeatedIdle,G_StandIdle E_Match,D07,David puts the task aside and sits at eye level
+04:30,05:00,M_Settle M_Recognise M_SeatedIdle,D_HandOffer D_HandRelease D_Rise D_StartWalk D_Walk D_StopTurn,E_Match E_Recognised G_StandIdle,M09 D08 M10 D09,Maintain hand contact across the change then release before the exit
