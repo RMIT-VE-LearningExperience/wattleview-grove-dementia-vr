@@ -1,0 +1,7 @@
+faces used 29, pixel error median 1.9, vertex vote spread median 0.19 cm
+prior blend       mean 2.36 mm, 95% 5.17 mm
+face blend        mean 1.45 mm, 95% 3.19 mm
+with smooth step  mean 0.60 mm, 95% 1.27 mm
+camera [-3.75 -2.37 -1.51  7.4   4.16  1.57  0.99] sigma max 1.72 largest smooth move 0.28 cm
+blend extra {'Bruce': 0.22, 'Trey': 0.21, 'Walter': 0.2, 'Dominic': 0.15, 'Kelvin': -0.11, 'Omari': 0.1, 'Asha': -0.08, 'Cameron': 0.08}
+saved Enzo

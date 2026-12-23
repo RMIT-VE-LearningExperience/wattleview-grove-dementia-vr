@@ -1,0 +1,3 @@
+"""drapebody.py: Blender -b --factory-startup -P drapebody.py -- IN.blend OUT.npz MESH [MESH..] : drapedump.py of the garments and of Body (+ the neck of FaceHead), and the joints of the armature"""
+import bpy,sys,os,runpy,numpy as np
+A=sys.argv[sys.argv.index('--')+1:]; runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)),'drapedump.py')); D=dict(np.load(A[1],allow_pickle=True)); ar=[o for o in bpy.data.objects if o.type=='ARMATURE']; print('Q armatures',[(a.name,len(a.data.bones)) for a in ar]); a=max(ar,key=lambda a:len(a.data.bones)); D['bn']=np.array([b.name for b in a.data.bones]); D['bh']=np.array([(a.matrix_world@b.head_local)[:] for b in a.data.bones]); np.savez(A[1],**D)

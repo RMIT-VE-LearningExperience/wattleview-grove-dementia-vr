@@ -1,0 +1,4 @@
+# dv2.sh TAG FRAME : drape at FRAME, seen test, near pictures of waist side and right sleeve
+cd /path/to/CharacterDesign; T=$1; PY=~/Documents/Unreal-Projects/_facefit/.venv/bin/python; PT=.004 PS=.004 $PY garments/posedrape.py david $2 /tmp/s15/$T.npz 2>&1 | grep -E "rror|line|taut" 
+B=(/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup -P garments/drapepic.py -- /tmp/s15/$T.npz)
+./garments/newdrape.sh david sf /tmp/s15/$T.npz | grep SEEN & $B /tmp/s15/k1.png 1.02 1.25 0,-25,-60 2>&1 | grep -i error & $B /tmp/s15/k2.png 1.15 1.42 -12,10,-150 2>&1 | grep -i error & $B /tmp/s15/k3.png .0 1.75 0,40,-40 2>&1 | grep -i error; wait; $PY garments/girth.py david /tmp/s15/$T.npz David_Polo David_Trousers | head -12; cd /tmp/s15; ffmpeg -v error -y -i k1.png -i k2.png -i k3.png -filter_complex "[0]scale=1500:-1[a];[1]scale=1500:-1[b];[2]scale=1500:-1[c];[a][b][c]vstack=3" kk.png; cp $T.npz /path/to/CharacterDesign/Saved/star15/drape/

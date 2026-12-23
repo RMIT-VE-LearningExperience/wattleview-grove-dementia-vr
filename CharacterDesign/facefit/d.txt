@@ -1,0 +1,7 @@
+faces used 29, pixel error median 1.9, vertex vote spread median 0.19 cm
+prior blend       mean 1.92 mm, 95% 4.57 mm
+face blend        mean 1.23 mm, 95% 2.71 mm
+with smooth step  mean 0.54 mm, 95% 1.14 mm
+camera [ 1.43 -0.19 -2.32  7.66  4.04  1.57  1.03] sigma max 1.17 largest smooth move 0.30 cm
+blend extra {'Dominic': 0.13, 'Lorenzo': 0.1, 'Walter': 0.09, 'Sunita': 0.07, 'Mateo': 0.07, 'Celeste': 0.05, 'Trey': 0.05, 'Vivian': 0.05}
+saved David

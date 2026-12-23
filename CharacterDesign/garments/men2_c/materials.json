@@ -1,0 +1,371 @@
+{
+ "_note": "repeat_m = size of one tile in metres (U,V); UV units are metres, so scale = 1/repeat. tint multiplies the colour map (linear). set = path without _Colour/_NormalDX/_Surface. masked = opacity in the alpha of _Colour.",
+ "M_polo": {
+  "set": "/path/to/cast-review/Wardrobe/Study 05/Fabrics/Navy",
+  "repeat_m": [
+   0.058,
+   0.058
+  ],
+  "tint": [
+   0.42,
+   0.34,
+   0.36
+  ],
+  "roughness": 0.88,
+  "sheen": 0.1
+ },
+ "M_polo_rib": {
+  "set": "fabrics/Rib",
+  "repeat_m": [
+   0.024,
+   0.024
+  ],
+  "tint": [
+   0.013,
+   0.018,
+   0.042
+  ],
+  "roughness": 0.9,
+  "sheen": 0.1
+ },
+ "M_polo_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.022,
+   0.03,
+   0.065
+  ],
+  "roughness": 0.7,
+  "masked": true
+ },
+ "M_polo_button": {
+  "tint": [
+   0.02,
+   0.025,
+   0.045
+  ],
+  "roughness": 0.28
+ },
+ "M_trousers": {
+  "set": "/path/to/cast-review/Wardrobe/Study 05/Fabrics/Charcoal",
+  "repeat_m": [
+   0.061,
+   0.061
+  ],
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "roughness": 0.9,
+  "sheen": 0.06
+ },
+ "M_trousers_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.06,
+   0.06,
+   0.065
+  ],
+  "roughness": 0.75,
+  "masked": true
+ },
+ "M_trousers_button": {
+  "tint": [
+   0.02,
+   0.02,
+   0.02
+  ],
+  "roughness": 0.35
+ },
+ "M_shirt": {
+  "set": "fabrics/Plaid2",
+  "repeat_m": [
+   0.066,
+   0.066
+  ],
+  "tint": [
+   1,
+   1,
+   1
+  ],
+  "roughness": 0.88,
+  "sheen": 0.1
+ },
+ "M_shirt_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.4,
+   0.37,
+   0.3
+  ],
+  "roughness": 0.75,
+  "masked": true
+ },
+ "M_shirt_button": {
+  "tint": [
+   0.5,
+   0.44,
+   0.34
+  ],
+  "roughness": 0.22
+ },
+ "M_badge_card": {
+  "tint": [
+   0.86,
+   0.86,
+   0.85
+  ],
+  "roughness": 0.35
+ },
+ "M_badge_photo": {
+  "tint": [
+   0.36,
+   0.42,
+   0.48
+  ],
+  "roughness": 0.4
+ },
+ "M_badge_line": {
+  "tint": [
+   0.1,
+   0.12,
+   0.16
+  ],
+  "roughness": 0.5
+ },
+ "M_badge_clip": {
+  "tint": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "roughness": 0.3,
+  "metallic": 1.0
+ },
+ "M_lanyard": {
+  "tint": [
+   0.7,
+   0.71,
+   0.72
+  ],
+  "roughness": 0.75
+ },
+ "M_leather": {
+  "set": "fabrics/Leather",
+  "repeat_m": [
+   0.04,
+   0.04
+  ],
+  "tint": [
+   0.135,
+   0.055,
+   0.026
+  ],
+  "roughness": 0.38,
+  "normal": 0.5
+ },
+ "M_leather_dark": {
+  "set": "fabrics/Leather",
+  "repeat_m": [
+   0.04,
+   0.04
+  ],
+  "tint": [
+   0.05,
+   0.024,
+   0.014
+  ],
+  "roughness": 0.42,
+  "normal": 0.6
+ },
+ "M_welt": {
+  "tint": [
+   0.1636,
+   0.0658,
+   0.0231
+  ],
+  "roughness": 0.55
+ },
+ "M_sole": {
+  "tint": [
+   0.0119,
+   0.009,
+   0.0078
+  ],
+  "roughness": 0.78
+ },
+ "M_lace": {
+  "tint": [
+   0.0303,
+   0.0127,
+   0.006
+  ],
+  "roughness": 0.72
+ },
+ "M_lining": {
+  "tint": [
+   0.2,
+   0.12,
+   0.07
+  ],
+  "roughness": 0.75
+ },
+ "M_shoe_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.3112,
+   0.139,
+   0.0511
+  ],
+  "roughness": 0.7,
+  "masked": true
+ },
+ "M_sock": {
+  "tint": [
+   0.018,
+   0.019,
+   0.024
+  ],
+  "roughness": 0.95
+ },
+ "M_trousers_dark": {
+  "set": "/path/to/cast-review/Wardrobe/Study 05/Fabrics/Charcoal",
+  "repeat_m": [
+   0.061,
+   0.061
+  ],
+  "tint": [
+   0.42,
+   0.36,
+   0.31
+  ],
+  "roughness": 0.9,
+  "sheen": 0.06
+ },
+ "M_polo_mark": {
+  "tint": [
+   0.6,
+   0.58,
+   0.5
+  ],
+  "roughness": 0.7
+ },
+ "M_belt": {
+  "set": "fabrics/Belt",
+  "repeat_m": [
+   0.3,
+   0.04
+  ],
+  "tint": [
+   1,
+   1,
+   1
+  ],
+  "roughness": 0.4,
+  "normal": 0.7
+ },
+ "M_belt_edge": {
+  "tint": [
+   0.02,
+   0.0105,
+   0.007
+  ],
+  "roughness": 0.42
+ },
+ "M_belt_stitch": {
+  "tint": [
+   0.26,
+   0.115,
+   0.05
+  ],
+  "roughness": 0.62
+ },
+ "M_buckle": {
+  "tint": [
+   0.6,
+   0.585,
+   0.555
+  ],
+  "roughness": 0.27,
+  "metallic": 1.0
+ },
+ "M_shoe": {
+  "set": "fabrics/Shoe",
+  "repeat_m": [
+   0.64,
+   0.64
+  ],
+  "tint": [
+   1,
+   1,
+   1
+  ],
+  "roughness": 0.44,
+  "normal": 1.0,
+  "rough_map": 1
+ },
+ "M_shoe_edge": {
+  "tint": [
+   0.0231,
+   0.0072,
+   0.0029
+  ],
+  "roughness": 0.6
+ },
+ "M_eyelet": {
+  "tint": [
+   0.1166,
+   0.0781,
+   0.0385
+  ],
+  "roughness": 0.38,
+  "metallic": 1.0
+ },
+ "M_welt_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.68,
+   0.4995,
+   0.2758
+  ],
+  "roughness": 0.7,
+  "masked": true
+ },
+ "M_midsole": {
+  "tint": [
+   0.0658,
+   0.0242,
+   0.0097
+  ],
+  "roughness": 0.55
+ },
+ "M_heel": {
+  "tint": [
+   0.0511,
+   0.0189,
+   0.0084
+  ],
+  "roughness": 0.5
+ }
+}

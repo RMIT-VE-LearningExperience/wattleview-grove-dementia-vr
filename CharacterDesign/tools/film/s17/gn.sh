@@ -1,0 +1,2 @@
+cd /path/to/CharacterDesign; PY=~/Documents/Unreal-Projects/_facefit/.venv/bin/python
+./garments/newdrape.sh garden n $PWD/Saved/star17/pg2.npz | tail -2; (cd garments; $PY cuffmask.py garden $PWD/../Saved/star17/pg2.npz $PWD/gardener_c/unreal/n .07); IMPONLY=1 ./garments/newdrape.sh garden n $PWD/Saved/star17/pg2.npz | tail -1; ./idle.sh Gardener_R1 SGn 1.6 R1_Gardener_R1 "('front_body',)"; rm -f /tmp/s17/gst/*.png; zsh /tmp/s17/go.sh /tmp/s17/gs2.py 150; ./mem.sh | tail -1; echo ALLDONE

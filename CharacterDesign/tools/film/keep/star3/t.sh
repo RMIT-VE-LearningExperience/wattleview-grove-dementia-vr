@@ -1,0 +1,3 @@
+cd /path/to/CharacterDesign/garments; PY=~/Documents/Unreal-Projects/_facefit/.venv/bin/python
+t(){ $PY men2/collarfix.py gardener enzo gardener/work_m/Enzo_Shirt.npz /tmp/star3/$1 gardener/work/Enzo_Apron.npz; $PY men2/gap.py gardener enzo ../motion/data/live_G.json /tmp/star3/$1/Enzo_Shirt.npz /tmp/star3/$1/Enzo_Apron.npz 2>/dev/null | grep -E "^(i|r1|w0)" | sed 's/change of clearance//;s/of points,//'; }
+(IT=8 t ca > /tmp/star3/ca.txt 2>&1 & IT=3 K=3 t cb > /tmp/star3/cb.txt 2>&1 & IT=20 Z0=30 Z1=20 X0=2 t cc > /tmp/star3/cc.txt 2>&1 & wait); for x in ca cb cc; do echo "## "$x; cat /tmp/star3/$x.txt; done

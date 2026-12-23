@@ -1,0 +1,1 @@
+import runpy; runpy.run_path('/path/to/CharacterDesign/motion/dumpskin.py')['go']('Maria82_R2','Maria1',[12,60,120,180,210,240,268,300,360,430],'/tmp/s17/truem2',['G_Trousers','G_Shoes','G_Cardigan'])

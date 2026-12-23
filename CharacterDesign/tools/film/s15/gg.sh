@@ -1,0 +1,4 @@
+cd /path/to/CharacterDesign; PY=~/Documents/Unreal-Projects/_facefit/.venv/bin/python; P="/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup -P garments/drapepic.py --"; T=$1
+$PY garments/posedrape.py garden 120 /tmp/s15/$T.npz 2>&1 | grep -E "moved|rror|line"
+C=garments/gardener_c/unreal/h; OLD=$C/body.png MARGIN=.016 $PY garments/masks.py garden /tmp/s15/$T.npz $C/face4.png /tmp/s15/mg; ./garments/seen.sh garden /tmp/s15/$T.npz $T & 
+${=P} /tmp/s15/$T.npz /tmp/s15/$T.png 0 1.8 2>&1 | grep -i error&  ${=P} /tmp/s15/$T.npz /tmp/s15/${T}b.png .85 1.65 0,-40,40,180 2>&1 | grep -i error; wait; cd /tmp/s15; ffmpeg -v error -y -i $T.png -i ${T}b.png -filter_complex vstack=2,scale=1700:-1 ${T}v.png; cd /tmp/seen/$T;  $PY ~/Documents/Unreal-Projects/_facefit/sheet.py /tmp/seen/$T.jpg 8 230 f030_*.png f120_*.png f240_*.png

@@ -1,0 +1,452 @@
+{
+ "_note": "repeat_m = size of one tile in metres (U,V); UV units are metres, so scale = 1/repeat. tint multiplies the colour map (linear). set = path without _Colour/_NormalDX/_Surface. masked = opacity in the alpha of _Colour.",
+ "M_polo": {
+  "set": "/path/to/cast-review/Wardrobe/Study 05/Fabrics/Navy",
+  "repeat_m": [
+   0.058,
+   0.058
+  ],
+  "tint": [
+   0.42,
+   0.34,
+   0.36
+  ],
+  "roughness": 0.88,
+  "sheen": 0.1
+ },
+ "M_polo_rib": {
+  "set": "fabrics/Rib",
+  "repeat_m": [
+   0.024,
+   0.024
+  ],
+  "tint": [
+   0.013,
+   0.018,
+   0.042
+  ],
+  "roughness": 0.9,
+  "sheen": 0.1
+ },
+ "M_polo_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.022,
+   0.03,
+   0.065
+  ],
+  "roughness": 0.7,
+  "masked": true
+ },
+ "M_polo_button": {
+  "tint": [
+   0.02,
+   0.025,
+   0.045
+  ],
+  "roughness": 0.28
+ },
+ "M_trousers": {
+  "set": "/path/to/cast-review/Wardrobe/Study 05/Fabrics/Charcoal",
+  "repeat_m": [
+   0.061,
+   0.061
+  ],
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "roughness": 0.9,
+  "sheen": 0.06
+ },
+ "M_trousers_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.26225065752969623,
+   0.21586050011389926,
+   0.14995978981060856
+  ],
+  "roughness": 0.75,
+  "masked": true
+ },
+ "M_trousers_button": {
+  "tint": [
+   0.02,
+   0.02,
+   0.02
+  ],
+  "roughness": 0.35
+ },
+ "M_shirt": {
+  "set": "/path/to/CharacterDesign/garments/gardener/tex/Chambray",
+  "repeat_m": [
+   0.24,
+   0.24
+  ],
+  "tint": [
+   0.45044689415724654,
+   0.46087987913038864,
+   0.5079049173546936
+  ],
+  "roughness": 0.9,
+  "sheen": 0.08
+ },
+ "M_shirt_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.3049873140698863,
+   0.3419144249086609,
+   0.38132601143253014
+  ],
+  "roughness": 0.75,
+  "masked": true
+ },
+ "M_shirt_button": {
+  "tint": [
+   0.18782077230067787,
+   0.162029375639111,
+   0.12213877222960187
+  ],
+  "roughness": 0.22
+ },
+ "M_badge_card": {
+  "tint": [
+   0.86,
+   0.86,
+   0.85
+  ],
+  "roughness": 0.35
+ },
+ "M_badge_photo": {
+  "tint": [
+   0.36,
+   0.42,
+   0.48
+  ],
+  "roughness": 0.4
+ },
+ "M_badge_line": {
+  "tint": [
+   0.1,
+   0.12,
+   0.16
+  ],
+  "roughness": 0.5
+ },
+ "M_badge_clip": {
+  "tint": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "roughness": 0.3,
+  "metallic": 1.0
+ },
+ "M_lanyard": {
+  "tint": [
+   0.7,
+   0.71,
+   0.72
+  ],
+  "roughness": 0.75
+ },
+ "M_leather": {
+  "set": "fabrics/Leather",
+  "repeat_m": [
+   0.04,
+   0.04
+  ],
+  "tint": [
+   0.07618538148130785,
+   0.03433980680868217,
+   0.017641954488384078
+  ],
+  "roughness": 0.6,
+  "normal": 0.5
+ },
+ "M_leather_dark": {
+  "set": "fabrics/Leather",
+  "repeat_m": [
+   0.04,
+   0.04
+  ],
+  "tint": [
+   0.042311410620809675,
+   0.021219010376003555,
+   0.011612245179743885
+  ],
+  "roughness": 0.6,
+  "normal": 0.6
+ },
+ "M_welt": {
+  "tint": [
+   0.05,
+   0.026,
+   0.014
+  ],
+  "roughness": 0.55
+ },
+ "M_sole": {
+  "tint": [
+   0.018,
+   0.013,
+   0.01
+  ],
+  "roughness": 0.7
+ },
+ "M_lace": {
+  "tint": [
+   0.03,
+   0.016,
+   0.01
+  ],
+  "roughness": 0.75
+ },
+ "M_lining": {
+  "tint": [
+   0.2,
+   0.12,
+   0.07
+  ],
+  "roughness": 0.75
+ },
+ "M_shoe_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.22,
+   0.12,
+   0.06
+  ],
+  "roughness": 0.7,
+  "masked": true
+ },
+ "M_sock": {
+  "tint": [
+   0.018,
+   0.019,
+   0.024
+  ],
+  "roughness": 0.95
+ },
+ "M_trousers_dark": {
+  "set": "/path/to/CharacterDesign/garments/gardener/tex/Canvas",
+  "repeat_m": [
+   0.42,
+   0.42
+  ],
+  "tint": [
+   0.6405587144037883,
+   0.5252748824328543,
+   0.3857968678870767
+  ],
+  "roughness": 0.9,
+  "sheen": 0.08
+ },
+ "M_polo_mark": {
+  "tint": [
+   0.6,
+   0.58,
+   0.5
+  ],
+  "roughness": 0.7
+ },
+ "M_apron": {
+  "set": "/path/to/CharacterDesign/garments/gardener/tex/Canvas",
+  "repeat_m": [
+   0.42,
+   0.42
+  ],
+  "tint": [
+   1.069372245476763,
+   0.7292940854135155,
+   0.3678945831254274
+  ],
+  "roughness": 0.9,
+  "sheen": 0.08
+ },
+ "M_rag": {
+  "set": "/path/to/CharacterDesign/garments/gardener/tex/Canvas",
+  "repeat_m": [
+   0.42,
+   0.42
+  ],
+  "tint": [
+   0.7968222694269159,
+   0.7968222694269159,
+   0.6904421862906762
+  ],
+  "roughness": 0.9,
+  "sheen": 0.08
+ },
+ "M_apron_strap": {
+  "set": "/path/to/CharacterDesign/garments/gardener/tex/Canvas",
+  "repeat_m": [
+   0.42,
+   0.42
+  ],
+  "tint": [
+   0.48285722641126977,
+   0.2561899472749293,
+   0.11684848993985979
+  ],
+  "roughness": 0.9,
+  "sheen": 0.08
+ },
+ "M_apron_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.43415363617474895,
+   0.31398871337571754,
+   0.16826940018969075
+  ],
+  "roughness": 0.75,
+  "masked": true
+ },
+ "M_hat": {
+  "set": "/path/to/CharacterDesign/garments/gardener/tex/Canvas",
+  "repeat_m": [
+   0.42,
+   0.42
+  ],
+  "tint": [
+   1.1363540268870742,
+   0.8824980827940881,
+   0.48285722641126977
+  ],
+  "roughness": 0.9,
+  "sheen": 0.08
+ },
+ "M_hat_in": {
+  "set": "/path/to/CharacterDesign/garments/gardener/tex/Canvas",
+  "repeat_m": [
+   0.42,
+   0.42
+  ],
+  "tint": [
+   0.7425211136480374,
+   0.5697901854997723,
+   0.3171369683284467
+  ],
+  "roughness": 0.9,
+  "sheen": 0.08
+ },
+ "M_hat_band": {
+  "set": "/path/to/CharacterDesign/garments/gardener/tex/Canvas",
+  "repeat_m": [
+   0.42,
+   0.42
+  ],
+  "tint": [
+   0.3857968678870767,
+   0.28571586836055923,
+   0.15634008048512849
+  ],
+  "roughness": 0.9,
+  "sheen": 0.08
+ },
+ "M_hat_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.4019777798321958,
+   0.32314320911295075,
+   0.18782077230067787
+  ],
+  "roughness": 0.75,
+  "masked": true
+ },
+ "M_hat_metal": {
+  "tint": [
+   0.18782077230067787,
+   0.13843161503245183,
+   0.06480326669290577
+  ],
+  "roughness": 0.4,
+  "metallic": 1.0
+ },
+ "M_hat_hole": {
+  "tint": [
+   0.01,
+   0.01,
+   0.01
+  ],
+  "roughness": 0.9
+ },
+ "M_metal": {
+  "tint": [
+   0.3049873140698863,
+   0.26225065752969623,
+   0.1946178304415758
+  ],
+  "roughness": 0.35,
+  "metallic": 1.0
+ },
+ "M_wood": {
+  "tint": [
+   0.17464740365558504,
+   0.06847816984440017,
+   0.027320891639074894
+  ],
+  "roughness": 0.6
+ },
+ "M_pen": {
+  "tint": [
+   0.012983032342173012,
+   0.014443843596092545,
+   0.019382360956935723
+  ],
+  "roughness": 0.3
+ },
+ "M_glove": {
+  "set": "fabrics/Leather",
+  "repeat_m": [
+   0.06,
+   0.06
+  ],
+  "tint": [
+   0.3049873140698863,
+   0.21586050011389926,
+   0.12213877222960187
+  ],
+  "roughness": 0.85,
+  "normal": 0.5
+ },
+ "M_glove_stitch": {
+  "set": "fabrics/Stitch",
+  "repeat_m": [
+   0.0032,
+   0.0009
+  ],
+  "tint": [
+   0.5149176653765214,
+   0.4019777798321958,
+   0.24620132670783548
+  ],
+  "roughness": 0.75,
+  "masked": true
+ }
+}
